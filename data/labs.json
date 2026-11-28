@@ -1735,5 +1735,16 @@
   "episodes": [
    "hs12"
   ]
+ },
+ {
+  "id": "B17",
+  "slug": "seasnake",
+  "title": "口渴的海蛇找淡水",
+  "question": "住在海裡的海蛇其實不喝海水！牠要怎麼在一大片鹹鹹的海裡，找到一口能喝的淡水？",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/seasnake/",
+  "episodes": [
+   "258"
+  ]
  }
 ]

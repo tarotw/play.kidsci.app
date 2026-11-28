@@ -3699,7 +3699,14 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/55/57/5c/55575cd7-ff08-449a-2117-318489e3240f/6ae7779e-4c8d-4999-8d87-a602016c53ff.jpg/600x600bb.jpg",
    "intro": "你知道住在海裡的海蛇，其實也會「渴」到乾巴巴嗎？🦎🌊 本集帶你揭開黃唇青斑海蛇的祕密：牠們竟然不喝海水，還會把身體捲成「碗」來接雨水喝！快來聽聽這些海中蛟(jiāo)龍如何在重重挑戰下，展開一場驚心動魄的極限尋水記！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B17",
+     "title": "口渴的海蛇找淡水",
+     "question": "住在海裡的海蛇其實不喝海水！牠要怎麼在一大片鹹鹹的海裡，找到一口能喝的淡水？",
+     "url": "https://lab.kidsci.app/seasnake/"
+    }
+   ],
    "artworkLocal": "assets/episode-covers/a1be13ce0ef561246de6.jpg"
   },
   {
