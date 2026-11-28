@@ -1369,6 +1369,18 @@
      "title": "極光的磁力線旅程",
      "question": "粒子轉著彎，為什麼天空會發光？",
      "url": "https://lab.kidsci.app/aurorlab/"
+    },
+    {
+     "id": "J11",
+     "title": "地球的隱形斗篷",
+     "question": "太陽不停吹出帶電的粒子，地球靠肚子裡的發電機撐開一件看不見的斗篷。攪動地心、撐過三次太陽風暴，再用手指把地球轉扁！",
+     "url": "https://lab.kidsci.app/magshield/"
+    },
+    {
+     "id": "K10",
+     "title": "陽光擠出迷宮：太陽大廚的火熱廚房",
+     "question": "太陽中心做出來的光，要在太陽裡擠多久才出得來？帶一顆光子闖出彈來彈去的迷宮，再拿太陽望遠鏡看看大廚的米粒粥、雀斑和頭髮！",
+     "url": "https://lab.kidsci.app/sunmaze/"
     }
    ],
    "artworkLocal": "assets/episode-covers/9ad6e345762605af6135.jpg"
@@ -1544,7 +1556,14 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/93/d7/38/93d738d0-066f-3a5a-188d-0003d107af7c/mza_13508808726403475951.jpg/600x600bb.jpg",
    "intro": "你知道看起來冷冰冰的月球，肚子裡竟然藏著一顆超級燙的大火球嗎？而且她還很害羞，永遠只敢用正臉面對地球喔！快來聽聽月球還有哪些不可告人的秘密吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "K09",
+     "title": "月亮變臉秀：永遠看不到的背面",
+     "question": "月亮為什麼一下圓、一下彎？我們為什麼永遠看不到月亮的背面？拖著月亮繞地球走一圈，再讓它一邊繞一邊轉，就知道了！",
+     "url": "https://lab.kidsci.app/moonface/"
+    }
+   ],
    "artworkLocal": "assets/episode-covers/11fd0500f0925c20de32.jpg"
   },
   {

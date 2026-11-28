@@ -1607,7 +1607,8 @@
   "url": "https://lab.kidsci.app/magshield/",
   "episodes": [
    "122",
-   "hs1"
+   "hs1",
+   "104"
   ]
  },
  {
@@ -1631,7 +1632,8 @@
   "url": "https://lab.kidsci.app/earthcore/",
   "episodes": [
    "123",
-   "121"
+   "121",
+   "129"
   ]
  },
  {
@@ -1654,7 +1656,8 @@
   "url": "https://lab.kidsci.app/moonface/",
   "episodes": [
    "hs2",
-   "112"
+   "112",
+   "111"
   ]
  },
  {
@@ -1691,7 +1694,8 @@
   "url": "https://lab.kidsci.app/sunmaze/",
   "episodes": [
    "hs3",
-   "103"
+   "103",
+   "104"
   ]
  },
  {
