@@ -1757,5 +1757,27 @@
   "episodes": [
    "c38"
   ]
+ },
+ {
+  "id": "B15",
+  "slug": "angler",
+  "title": "深海釣魚高手鮟鱇魚",
+  "question": "在一片漆黑的深海裡，牠頭上提著細菌點亮的小燈籠釣魚。燈要多亮才剛剛好？小不點爸爸又要怎麼在黑暗中找到巨人媽媽？",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/angler/",
+  "episodes": [
+   "s66"
+  ]
+ },
+ {
+  "id": "K16",
+  "slug": "chopsticks",
+  "title": "用筷子夾火箭",
+  "question": "火箭從天上掉回來，發射塔要用一雙巨大的「筷子」把它夾在半空中！點火減速、對準、夾！再算算看：火箭用一次就丟和回收再飛，哪一個省？",
+  "topic": "space",
+  "url": "https://lab.kidsci.app/chopsticks/",
+  "episodes": [
+   "c37"
+  ]
  }
 ]
