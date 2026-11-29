@@ -731,3 +731,10 @@ body.isle-page .guide.paged { width: min(520px, calc(100vw - 32px)); }
   .episode-player .episode-profile { grid-template-columns: 72px minmax(0, 1fr); gap: 8px; }
   .episode-player .episode-cover { width: 72px; height: 72px; }
 }
+
+/* ---------- 實驗遊戲（頻道卡和單集頁） ---------- */
+.actions.games { align-items: center; }
+.actions.games .game-cap { flex-basis: 100%; font-size: 13px; color: var(--muted); }
+.btn.game { flex: 1 1 220px; min-height: 52px; justify-content: center; border: 0; color: #2a1406; font-weight: 800; background: linear-gradient(90deg, #ff8a3d, #ffc46b); box-shadow: 0 4px 12px #0005; }
+.btn.game:hover, .btn.game:focus-visible { filter: brightness(1.08); }
+.badge.lab.game { border-color: #ff8a3d; color: #ffb37a; font-weight: 800; }

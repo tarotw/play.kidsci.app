@@ -62,7 +62,9 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
     const embed = embedUrl ? '<div class="embed" data-podcast-host></div>' : '';
     const cap = embedUrl ? '📱 到 App 收聽，按「追蹤」新的一集就會自己出現' : '🎧 收聽這一集';
     const platforms = pf ? `<div class="platforms" aria-label="收聽這一集"><span class="pf-cap">${cap}</span>${pf}</div>` : '';
-    const labs = e.labs.map((lab) => `<button class="btn alt" type="button" data-lab="${esc(lab.url)}" data-lab-title="${esc(lab.title)}" data-code="${esc(code)}">🧪 ${esc(lab.title)}</button>`).join('');
+    // 新版的實驗遊戲用橘色大按鈕；還沒重做的舊實驗維持原本的樣子
+    const labs = e.labs.map((lab) => `<button class="btn ${lab.game ? 'game' : 'alt'}" type="button" data-lab="${esc(lab.url)}" data-lab-title="${esc(lab.title)}" data-code="${esc(code)}">${lab.game ? '🎮' : '🧪'} ${esc(lab.title)}</button>`).join('');
+    const hasGame = e.labs.some((lab) => lab.game);
     const takeaways = content?.takeaways?.length
       ? `<h3>重點句</h3><ol class="takeaways" id="takeaways">${content.takeaways.map((t) =>
         `<li>${esc(t.emoji)} ${esc(t.text)}</li>`).join('')}</ol>` : '';
@@ -91,7 +93,7 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
         </div>
       </header>
       ${embed}</section>
-      ${intro}${platforms}${labs ? `<div class="actions">${labs}</div>` : ''}${takeaways}${card}${question}</div>`;
+      ${intro}${platforms}${labs ? (hasGame ? `<div class="actions games" aria-label="實驗遊戲"><span class="game-cap">🎮 聽完來玩實驗遊戲</span>${labs}</div>` : `<div class="actions">${labs}</div>`) : ''}${takeaways}${card}${question}</div>`;
     watchArtwork($('#channel'));
     if (!$('#channel').open) $('#channel').showModal();
     mountPodcast(); // 故事卡保持安靜；介紹只由孩子點隊長圖像播放。
@@ -183,7 +185,7 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
     else playTalk();
   }
 
-  // ---------- 實驗 ----------
+  // ---------- 實驗遊戲 ----------
   function openLab(url, title, code) {
     stopTalk();
     unmountPodcast();
@@ -209,7 +211,7 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
       <h2 id="journal-title">📔 航行日誌</h2>
       <p>👂 耳朵章 ${st.ear.length} 枚 · ✋ 小手章 ${st.hand.length} 枚 · 🏅 任務勳章 ${st.missions.length} 枚 · 🧠 猜對 ${st.guess} 題 · 🔭 拜訪過 ${st.seen.length} 台</p>
       <h3>去聽過的故事</h3><ul>${st.ear.map(line).join('') || '<li class="hint">還沒有，找一個發光的東西聽聽看！</li>'}</ul>
-      <h3>做過的實驗</h3><ul>${st.hand.map(line).join('') || '<li class="hint">還沒有</li>'}</ul>
+      <h3>玩過的實驗遊戲和實驗</h3><ul>${st.hand.map(line).join('') || '<li class="hint">還沒有</li>'}</ul>
       <button class="btn alt" type="button" id="clear-stamps">清除航行日誌</button></div>`;
     $('#journal').showModal();
   }

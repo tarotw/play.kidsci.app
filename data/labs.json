@@ -141,7 +141,8 @@
   "url": "https://lab.kidsci.app/beaver/",
   "episodes": [
    "259"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "H07",
@@ -493,7 +494,8 @@
   "url": "https://lab.kidsci.app/filter/",
   "episodes": [
    "260"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "C02",
@@ -1076,7 +1078,8 @@
   "url": "https://lab.kidsci.app/spotid/",
   "episodes": [
    "260"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "H09",
@@ -1307,7 +1310,8 @@
   "url": "https://lab.kidsci.app/seisloc/",
   "episodes": [
    "129"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "J02",
@@ -1319,7 +1323,8 @@
   "episodes": [
    "128",
    "hs1"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "J03",
@@ -1331,7 +1336,8 @@
   "episodes": [
    "126",
    "127"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "J04",
@@ -1596,7 +1602,8 @@
   "url": "https://lab.kidsci.app/barnacle/",
   "episodes": [
    "s65"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "J11",
@@ -1609,7 +1616,8 @@
    "122",
    "hs1",
    "104"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "J09",
@@ -1621,7 +1629,8 @@
   "episodes": [
    "124",
    "hs1"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "J10",
@@ -1634,7 +1643,8 @@
    "123",
    "121",
    "129"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "B14",
@@ -1645,7 +1655,8 @@
   "url": "https://lab.kidsci.app/dinotrack/",
   "episodes": [
    "hd1"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "K09",
@@ -1658,7 +1669,8 @@
    "hs2",
    "112",
    "111"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "K12",
@@ -1670,7 +1682,8 @@
   "episodes": [
    "hs6",
    "108"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "K11",
@@ -1683,7 +1696,8 @@
    "hs4",
    "hs5",
    "107"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "K10",
@@ -1696,7 +1710,8 @@
    "hs3",
    "103",
    "104"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "K13",
@@ -1709,7 +1724,8 @@
    "hs7",
    "hs8",
    "109"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "K14",
@@ -1723,7 +1739,8 @@
    "hs10",
    "hs11",
    "110"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "K15",
@@ -1734,7 +1751,8 @@
   "url": "https://lab.kidsci.app/cometchase/",
   "episodes": [
    "hs12"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "B17",
@@ -1745,7 +1763,8 @@
   "url": "https://lab.kidsci.app/seasnake/",
   "episodes": [
    "258"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "B16",
@@ -1756,7 +1775,8 @@
   "url": "https://lab.kidsci.app/sawfish/",
   "episodes": [
    "c38"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "B15",
@@ -1767,7 +1787,8 @@
   "url": "https://lab.kidsci.app/angler/",
   "episodes": [
    "s66"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "K16",
@@ -1778,7 +1799,8 @@
   "url": "https://lab.kidsci.app/chopsticks/",
   "episodes": [
    "c37"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "K18",
@@ -1791,7 +1813,8 @@
    "116",
    "119",
    "120"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "K17",
@@ -1802,7 +1825,8 @@
   "url": "https://lab.kidsci.app/minimoon/",
   "episodes": [
    "c39"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "B18",
@@ -1814,7 +1838,8 @@
   "episodes": [
    "c35",
    "c36"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "K19",
@@ -1826,7 +1851,8 @@
   "episodes": [
    "117",
    "118"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "B19",
@@ -1837,7 +1863,8 @@
   "url": "https://lab.kidsci.app/titanoboa/",
   "episodes": [
    "s63"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "K20",
@@ -1849,7 +1876,8 @@
   "episodes": [
    "114",
    "113"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "B20",
@@ -1865,6 +1893,7 @@
    "hd5",
    "hd6",
    "hd7"
-  ]
+  ],
+  "game": true
  }
 ]

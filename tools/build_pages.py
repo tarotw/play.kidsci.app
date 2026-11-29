@@ -179,6 +179,9 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
                       'sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"></iframe>') if embed else ""
             buttons = "".join(f'<a class="btn" href="{esc(listen[k])}" rel="noopener">{label}</a>' for k, label in (("apple", "🍎 Apple Podcasts"), ("spotify", "🟢 Spotify")) if listen.get(k))
             how = "訂閱後就能在 App 裡收聽這一集。" if vip else "直接在這裡播放，或到 App 按「追蹤」，新的一集就會自己出現。"
+            games = (f'<section class="card"><h2>🎮 聽完來玩實驗遊戲</h2><p class="meta">闖關、收集、破案！動手玩，就知道故事裡的科學是怎麼回事。</p><div class="buttons">'
+                     + "".join(f'<a class="btn go" href="{esc(lab["url"])}">🎮 {esc(lab["title"])}</a>' for lab in e.get("labs") or [] if lab.get("game"))
+                     + '</div></section>\n') if any(lab.get("game") for lab in e.get("labs") or []) else ""
             others = sorted((x for x in eps if x["code"] != code), key=newest)[:12]
             more = (f'<section class="card"><h2>{esc(isl["emoji"])} {esc(isl["name"])}的其他故事</h2><ul class="eps">'
                     + "".join(ep_item(x, False) for x in others)
@@ -193,7 +196,7 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
 </article>
 <section class="card"><div class="captain"><img src="/assets/avatar-captain.png" alt="科學隊長" width="56" height="56"><div><p class="label">科學隊長的小介紹</p><p>{esc(intro)}</p></div></div></section>
 <section class="card"><h2>🎧 收聽這一集</h2><p class="meta">{how}</p>{player}<div class="buttons">{buttons}</div></section>
-<section class="card"><h2>🚀 到宇宙島找這位小居民</h2><p class="meta">每一集故事都住在浮空島上。坐火箭到{esc(isl['name'])}，拖曳轉動畫面，還能拜訪其他故事。</p>
+{games}<section class="card"><h2>🚀 到宇宙島找這位小居民</h2><p class="meta">每一集故事都住在浮空島上。坐火箭到{esc(isl['name'])}，拖曳轉動畫面，還能拜訪其他故事。</p>
 <div class="buttons"><a class="btn go" href="/?ch={code}">到宇宙島看這一集</a></div></section>
 {more}
 </main>"""

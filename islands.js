@@ -145,7 +145,7 @@ function openPeople() {
   const rows = x.eps.map((e) => `
     <li><button type="button" class="ep ${e.state}" data-ep="${esc(e.code)}">
       <span class="ic">${iconMarkup(e.icon)}</span><span class="tt">${esc(e.title)}</span>
-      <span class="tg">${stateBadge(e)}${e.pick && e.homeName ? `<span class="badge home">住在${esc(e.homeName)}</span>` : ''}${e.labs.length ? '<span class="badge lab">實驗</span>' : ''}${stamps.seen.includes(e.code) ? '<span class="badge seen">✓ 拜訪過</span>' : ''}</span></button></li>`).join('');
+      <span class="tg">${stateBadge(e)}${e.pick && e.homeName ? `<span class="badge home">住在${esc(e.homeName)}</span>` : ''}${e.labs.length ? (e.labs.some((l) => l.game) ? '<span class="badge lab game">🎮 實驗遊戲</span>' : '<span class="badge lab">實驗</span>') : ''}${stamps.seen.includes(e.code) ? '<span class="badge seen">✓ 拜訪過</span>' : ''}</span></button></li>`).join('');
   $('#people').innerHTML = `<div class="inner">
     <button class="close" type="button" data-close aria-label="關閉">✕</button>
     <p class="hero" aria-hidden="true">${def.emoji}</p>

@@ -150,7 +150,8 @@
      "id": "J08",
      "title": "聖嬰的海洋蹺蹺板",
      "question": "信風變弱，東邊的冷水還能把海面降溫嗎？",
-     "url": "https://lab.kidsci.app/ensolab/"
+     "url": "https://lab.kidsci.app/ensolab/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/378c366382f3d98302cf.jpg"
@@ -174,7 +175,8 @@
      "id": "G05",
      "title": "水熊蟲的休眠不是無敵",
      "question": "先按逐步，看慢慢變乾與復水後的等待。",
-     "url": "https://lab.kidsci.app/tunlab/"
+     "url": "https://lab.kidsci.app/tunlab/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/1f50a00b946ba1d34699.jpg"
@@ -198,7 +200,8 @@
      "id": "G04",
      "title": "蠑螈再生的步驟排序",
      "question": "先放「蓋住傷口」，再看看下一張卡需要誰幫忙。",
-     "url": "https://lab.kidsci.app/regrow/"
+     "url": "https://lab.kidsci.app/regrow/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/acf59796bdc2c4b8d70c.jpg"
@@ -223,7 +226,8 @@
      "id": "X05",
      "title": "翻車魚的深潛與回溫",
      "question": "同樣的深潛時間，大魚和小魚一樣快變冷嗎？",
-     "url": "https://lab.kidsci.app/sunwarm/"
+     "url": "https://lab.kidsci.app/sunwarm/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/fc2caebcf3937fd443cb.jpg"
@@ -250,13 +254,15 @@
      "id": "I02",
      "title": "阿基米德的排水秤",
      "question": "同樣一公升的物體，為什麼有的浮、有的沉？",
-     "url": "https://lab.kidsci.app/buoy/"
+     "url": "https://lab.kidsci.app/buoy/",
+     "game": false
     },
     {
      "id": "archi",
      "title": "阿基米德實驗室",
      "question": "把皇冠放進水裡，再用槓桿試試力臂與平衡。",
-     "url": "https://lab.kidsci.app/archi/"
+     "url": "https://lab.kidsci.app/archi/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/e432061891cedec3a76f.jpg"
@@ -317,7 +323,8 @@
      "id": "newton",
      "title": "牛頓大砲",
      "question": "改變速度，看落地、繞地球與逃逸的差別。",
-     "url": "https://lab.kidsci.app/newton/"
+     "url": "https://lab.kidsci.app/newton/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/23071f5875ade5681f96.jpg"
@@ -344,7 +351,8 @@
      "id": "rainbow",
      "title": "光的彩虹實驗室",
      "question": "換光源與元件，立即觀察折射、反射與色散。",
-     "url": "https://lab.kidsci.app/rainbow/"
+     "url": "https://lab.kidsci.app/rainbow/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/82eeac4dfd6e952a0a4b.jpg"
@@ -404,7 +412,8 @@
      "id": "parker",
      "title": "帕克探日實驗室",
      "question": "試日心軌道、金星助推與隔熱盾的陰影。",
-     "url": "https://lab.kidsci.app/parker/"
+     "url": "https://lab.kidsci.app/parker/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/79dda152f8baf74eb9c6.jpg"
@@ -463,7 +472,8 @@
      "id": "roadster",
      "title": "Roadster 超跑動力實驗室",
      "question": "輪胎、吸地風扇與馬達，改一個零件，看車子的反應。",
-     "url": "https://lab.kidsci.app/tesla-roaster/"
+     "url": "https://lab.kidsci.app/tesla-roaster/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/446ce093fefba53b8368.jpg"
@@ -505,7 +515,8 @@
      "id": "B18",
      "title": "帝王蟹偵探：假螃蟹與消失的雪蟹",
      "question": "帝王蟹只看得到 8 隻腳，肚子還歪一邊——牠真的是螃蟹嗎？當偵探找線索、幫牠脫殼長大，再到白令海查出上百億隻雪蟹去哪裡了！",
-     "url": "https://lab.kidsci.app/kingcrab/"
+     "url": "https://lab.kidsci.app/kingcrab/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/203fd38a4d34d3527b8c.jpg"
@@ -529,7 +540,8 @@
      "id": "B18",
      "title": "帝王蟹偵探：假螃蟹與消失的雪蟹",
      "question": "帝王蟹只看得到 8 隻腳，肚子還歪一邊——牠真的是螃蟹嗎？當偵探找線索、幫牠脫殼長大，再到白令海查出上百億隻雪蟹去哪裡了！",
-     "url": "https://lab.kidsci.app/kingcrab/"
+     "url": "https://lab.kidsci.app/kingcrab/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/55edd5cfb68b512196ad.jpg"
@@ -553,7 +565,8 @@
      "id": "K16",
      "title": "用筷子夾火箭",
      "question": "火箭從天上掉回來，發射塔要用一雙巨大的「筷子」把它夾在半空中！點火減速、對準、夾！再算算看：火箭用一次就丟和回收再飛，哪一個省？",
-     "url": "https://lab.kidsci.app/chopsticks/"
+     "url": "https://lab.kidsci.app/chopsticks/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/de2ab739073b43e70207.jpg"
@@ -578,7 +591,8 @@
      "id": "K17",
      "title": "迷你月亮偵探：石頭還是火箭殼？",
      "question": "地球偷偷多了一顆迷你月亮！它是真的小石頭，還是被陽光推著走的空火箭殼？當一次太空偵探，再看它被地球抓住、繞圈圈、說再見。",
-     "url": "https://lab.kidsci.app/minimoon/"
+     "url": "https://lab.kidsci.app/minimoon/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/3fda3b27277afc6bf8b2.jpg"
@@ -603,25 +617,29 @@
      "id": "A01",
      "title": "獵豹的釘鞋",
      "question": "爪子伸出去，就一定抓得住嗎？",
-     "url": "https://lab.kidsci.app/claw/"
+     "url": "https://lab.kidsci.app/claw/",
+     "game": false
     },
     {
      "id": "A02",
      "title": "獵豹急轉彎",
      "question": "同一個彎道，為什麼放慢就能轉過去？",
-     "url": "https://lab.kidsci.app/turnlab/"
+     "url": "https://lab.kidsci.app/turnlab/",
+     "game": false
     },
     {
      "id": "A03",
      "title": "獵豹尾巴反向旋轉",
      "question": "尾巴轉了，身體和整體重心會怎麼動？",
-     "url": "https://lab.kidsci.app/tailspin/"
+     "url": "https://lab.kidsci.app/tailspin/",
+     "game": false
     },
     {
      "id": "X01",
      "title": "獵豹的脊椎與步幅",
      "question": "背部會彎，腳印一定更遠嗎？",
-     "url": "https://lab.kidsci.app/backrun/"
+     "url": "https://lab.kidsci.app/backrun/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/baa94e65b70a58c127f7.jpg"
@@ -846,7 +864,8 @@
      "id": "L08",
      "title": "科學新聞的證據階梯",
      "question": "沒有找到證據，和找到反例，是同一件事嗎？",
-     "url": "https://lab.kidsci.app/evsteps/"
+     "url": "https://lab.kidsci.app/evsteps/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/937b7705c1d33133a581.jpg"
@@ -871,7 +890,8 @@
      "id": "A05",
      "title": "馬腳的配重實驗",
      "question": "同樣重的配重，放在腳端會更難擺嗎？",
-     "url": "https://lab.kidsci.app/legmass/"
+     "url": "https://lab.kidsci.app/legmass/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/d10849f008df48c84596.jpg"
@@ -896,7 +916,8 @@
      "id": "A04",
      "title": "馬腿的回收彈簧",
      "question": "彈回來的能量，和一開始存的一樣多嗎？",
-     "url": "https://lab.kidsci.app/hoofspr/"
+     "url": "https://lab.kidsci.app/hoofspr/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/8141b507bf9c87679e5f.jpg"
@@ -1010,7 +1031,8 @@
      "id": "G09",
      "title": "箭毒蛙送蝌蚪：小水池的選擇",
      "question": "先選水池、送一隻，再走一天；水夠不夠，路遠不遠？",
-     "url": "https://lab.kidsci.app/tadpool/"
+     "url": "https://lab.kidsci.app/tadpool/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/9a81ff1e3150d9108d33.jpg"
@@ -1034,7 +1056,8 @@
      "id": "G12",
      "title": "蟻蛛餵奶？營養來源追蹤",
      "question": "小蜘蛛的營養點，從哪裡來？",
-     "url": "https://lab.kidsci.app/milkpath/"
+     "url": "https://lab.kidsci.app/milkpath/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/44c3cddda55bee62c902.jpg"
@@ -1058,7 +1081,8 @@
      "id": "G11",
      "title": "負子蟾的育幼空間",
      "question": "小小背包裡，空間和媽媽的投入夠嗎？",
-     "url": "https://lab.kidsci.app/pipaback/"
+     "url": "https://lab.kidsci.app/pipaback/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/f98f59948863da0437bf.jpg"
@@ -1082,7 +1106,8 @@
      "id": "G08",
      "title": "口孵魚：保護與進食的兩難",
      "question": "先看幼魚，再分配護幼和覓食；看看媽媽的資源帳。",
-     "url": "https://lab.kidsci.app/brood/"
+     "url": "https://lab.kidsci.app/brood/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/df5c5c1b8ef03d6fa2fc.jpg"
@@ -1123,7 +1148,8 @@
      "id": "G10",
      "title": "狼蛛媽媽的背包：照顧也要付成本",
      "question": "多背幾隻小蜘蛛，媽媽與孩子的帳會怎麼變？",
-     "url": "https://lab.kidsci.app/wolfcare/"
+     "url": "https://lab.kidsci.app/wolfcare/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/2ee67699ebc8017a6fb2.jpg"
@@ -1336,7 +1362,8 @@
      "id": "B19",
      "title": "泰坦巨蟒：比公車還長的化石溫度計",
      "question": "六千萬年前有一條比公車還長的蛇。科學家只拿到幾節脊椎骨，怎麼知道牠有多長，還算出那時候的熱帶有多熱？",
-     "url": "https://lab.kidsci.app/titanoboa/"
+     "url": "https://lab.kidsci.app/titanoboa/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/56b82616cc90b378e7ba.jpg"
@@ -1378,7 +1405,8 @@
      "id": "K10",
      "title": "陽光擠出迷宮：太陽大廚的火熱廚房",
      "question": "太陽中心做出來的光，要在太陽裡擠多久才出得來？帶一顆光子闖出彈來彈去的迷宮，再拿太陽望遠鏡看看大廚的米粒粥、雀斑和頭髮！",
-     "url": "https://lab.kidsci.app/sunmaze/"
+     "url": "https://lab.kidsci.app/sunmaze/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/9815efa4dcf98402a9a5.jpg"
@@ -1403,19 +1431,22 @@
      "id": "K08",
      "title": "極光的磁力線旅程",
      "question": "粒子轉著彎，為什麼天空會發光？",
-     "url": "https://lab.kidsci.app/aurorlab/"
+     "url": "https://lab.kidsci.app/aurorlab/",
+     "game": false
     },
     {
      "id": "J11",
      "title": "地球的隱形斗篷",
      "question": "太陽不停吹出帶電的粒子，地球靠肚子裡的發電機撐開一件看不見的斗篷。攪動地心、撐過三次太陽風暴，再用手指把地球轉扁！",
-     "url": "https://lab.kidsci.app/magshield/"
+     "url": "https://lab.kidsci.app/magshield/",
+     "game": true
     },
     {
      "id": "K10",
      "title": "陽光擠出迷宮：太陽大廚的火熱廚房",
      "question": "太陽中心做出來的光，要在太陽裡擠多久才出得來？帶一顆光子闖出彈來彈去的迷宮，再拿太陽望遠鏡看看大廚的米粒粥、雀斑和頭髮！",
-     "url": "https://lab.kidsci.app/sunmaze/"
+     "url": "https://lab.kidsci.app/sunmaze/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/9ad6e345762605af6135.jpg"
@@ -1440,7 +1471,8 @@
      "id": "solar",
      "title": "太陽系探索",
      "question": "走近行星與衛星，觀察大小、自轉與公轉。",
-     "url": "https://lab.kidsci.app/solar-system/"
+     "url": "https://lab.kidsci.app/solar-system/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/9aa10f30d09d6730de40.jpg"
@@ -1465,7 +1497,8 @@
      "id": "solar",
      "title": "太陽系探索",
      "question": "走近行星與衛星，觀察大小、自轉與公轉。",
-     "url": "https://lab.kidsci.app/solar-system/"
+     "url": "https://lab.kidsci.app/solar-system/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/fe3bbedcfb05e75447fb.jpg"
@@ -1490,13 +1523,15 @@
      "id": "K03",
      "title": "水星的三比二節拍",
      "question": "繞太陽兩圈，為什麼才過一個水星太陽日？",
-     "url": "https://lab.kidsci.app/mercbeat/"
+     "url": "https://lab.kidsci.app/mercbeat/",
+     "game": false
     },
     {
      "id": "K11",
      "title": "最熱的行星是誰？",
      "question": "水星離太陽最近，為什麼最熱的卻是金星？拖動行星、幫它蓋上二氧化碳毯子，做出水星、金星和地球，再派著陸器下去；最後幫小博在飆車的雲底下找回著陸器！",
-     "url": "https://lab.kidsci.app/hotplanet/"
+     "url": "https://lab.kidsci.app/hotplanet/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/bd45f79dc856f6b347b9.jpg"
@@ -1521,7 +1556,8 @@
      "id": "K12",
      "title": "遙控毅力號：火星上的豹紋石頭",
      "question": "訊號從地球飛到火星要好幾分鐘，沒辦法用搖桿開車！先排好一串指令再送出，帶毅力號找到豹紋石頭；再到火星上大喊、看夕陽，聽聽看、看看哪裡和地球不一樣。",
-     "url": "https://lab.kidsci.app/marsrover/"
+     "url": "https://lab.kidsci.app/marsrover/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/47e18b0d402092d27c13.jpg"
@@ -1546,7 +1582,8 @@
      "id": "K13",
      "title": "閃不到的小行星帶，排隊跑步的土星環",
      "question": "開好奇號穿過小行星帶，要怎麼左閃右躲？大紅斑放得下地球嗎？土星環的冰塊，誰先跑完一圈？",
-     "url": "https://lab.kidsci.app/ringrace/"
+     "url": "https://lab.kidsci.app/ringrace/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/79cf4651cfa751cfbe96.jpg"
@@ -1571,7 +1608,8 @@
      "id": "K14",
      "title": "用筆尖找行星",
      "question": "天王星走得一下快、一下慢，好像有看不見的東西在拉它。用紙和筆算出神祕行星在哪裡、用望遠鏡找到它，再找出冥王星和卡戎一起轉圈的平衡點！",
-     "url": "https://lab.kidsci.app/penplanet/"
+     "url": "https://lab.kidsci.app/penplanet/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/10db79e0e4bdd7763810.jpg"
@@ -1596,7 +1634,8 @@
      "id": "K09",
      "title": "月亮變臉秀：永遠看不到的背面",
      "question": "月亮為什麼一下圓、一下彎？我們為什麼永遠看不到月亮的背面？拖著月亮繞地球走一圈，再讓它一邊繞一邊轉，就知道了！",
-     "url": "https://lab.kidsci.app/moonface/"
+     "url": "https://lab.kidsci.app/moonface/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/11fd0500f0925c20de32.jpg"
@@ -1621,13 +1660,15 @@
      "id": "K02",
      "title": "月相的三點觀察台",
      "question": "月球都只亮半邊，為什麼我們看到的亮面會改變？",
-     "url": "https://lab.kidsci.app/moonview/"
+     "url": "https://lab.kidsci.app/moonview/",
+     "game": false
     },
     {
      "id": "K09",
      "title": "月亮變臉秀：永遠看不到的背面",
      "question": "月亮為什麼一下圓、一下彎？我們為什麼永遠看不到月亮的背面？拖著月亮繞地球走一圈，再讓它一邊繞一邊轉，就知道了！",
-     "url": "https://lab.kidsci.app/moonface/"
+     "url": "https://lab.kidsci.app/moonface/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/7e3a42a0b7175033b6a5.jpg"
@@ -1652,7 +1693,8 @@
      "id": "K20",
      "title": "太空站過一天，衛星住幾樓？",
      "question": "在太空站裡，移動、喝水、洗頭、上廁所和睡覺全都不一樣！先幫太空人過完一天，再把衛星送到對的高度，最後幫太空站閃開太空垃圾！",
-     "url": "https://lab.kidsci.app/orbitlife/"
+     "url": "https://lab.kidsci.app/orbitlife/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/8a3b56bc09d6e8b5b79c.jpg"
@@ -1677,7 +1719,8 @@
      "id": "K20",
      "title": "太空站過一天，衛星住幾樓？",
      "question": "在太空站裡，移動、喝水、洗頭、上廁所和睡覺全都不一樣！先幫太空人過完一天，再把衛星送到對的高度，最後幫太空站閃開太空垃圾！",
-     "url": "https://lab.kidsci.app/orbitlife/"
+     "url": "https://lab.kidsci.app/orbitlife/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/7b3620f93c02cee4acc1.jpg"
@@ -1702,7 +1745,8 @@
      "id": "K05",
      "title": "給火星發訊息要多久？",
      "question": "先把火星移近，發訊息；再移遠，等回覆會差多少？",
-     "url": "https://lab.kidsci.app/marsmsg/"
+     "url": "https://lab.kidsci.app/marsmsg/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/d7362c2e61573fcac319.jpg"
@@ -1727,7 +1771,8 @@
      "id": "K18",
      "title": "星光偵探：看見看不見的宇宙",
      "question": "宇宙裡有眼睛看不見的光，而且每一道星光都是從過去寄來的信。戴上四副宇宙眼鏡找出藏起來的東西，再用北斗七星找北極星、打開星星的時光膠囊！",
-     "url": "https://lab.kidsci.app/starlight/"
+     "url": "https://lab.kidsci.app/starlight/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/a4737460ab3062aea3ac.jpg"
@@ -1752,7 +1797,8 @@
      "id": "K19",
      "title": "登月大冒險：阿波羅 11 號",
      "question": "比 30 層樓還高的火箭分成三節，要在對的時候一節一節丟掉，才飛得到月球！到了月球，氧氣有限，你要先做哪些任務，還能平安回家？",
-     "url": "https://lab.kidsci.app/apollo/"
+     "url": "https://lab.kidsci.app/apollo/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/50ddfa093197d7d0b355.jpg"
@@ -1777,7 +1823,8 @@
      "id": "K19",
      "title": "登月大冒險：阿波羅 11 號",
      "question": "比 30 層樓還高的火箭分成三節，要在對的時候一節一節丟掉，才飛得到月球！到了月球，氧氣有限，你要先做哪些任務，還能平安回家？",
-     "url": "https://lab.kidsci.app/apollo/"
+     "url": "https://lab.kidsci.app/apollo/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/d678ed826affffcc3476.jpg"
@@ -1802,7 +1849,8 @@
      "id": "K18",
      "title": "星光偵探：看見看不見的宇宙",
      "question": "宇宙裡有眼睛看不見的光，而且每一道星光都是從過去寄來的信。戴上四副宇宙眼鏡找出藏起來的東西，再用北斗七星找北極星、打開星星的時光膠囊！",
-     "url": "https://lab.kidsci.app/starlight/"
+     "url": "https://lab.kidsci.app/starlight/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/2b266d6f37e79b3ed625.jpg"
@@ -1827,7 +1875,8 @@
      "id": "K18",
      "title": "星光偵探：看見看不見的宇宙",
      "question": "宇宙裡有眼睛看不見的光，而且每一道星光都是從過去寄來的信。戴上四副宇宙眼鏡找出藏起來的東西，再用北斗七星找北極星、打開星星的時光膠囊！",
-     "url": "https://lab.kidsci.app/starlight/"
+     "url": "https://lab.kidsci.app/starlight/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/cd4a584643f8c31be90e.jpg"
@@ -1854,7 +1903,8 @@
      "id": "J10",
      "title": "地心探險記：切開洋蔥地球",
      "question": "地球像洋蔥一樣一層一層的，可是人類最深的洞只鑽了大約 12 公里。開想像的鑽地船衝到地心，再用地震波幫神祕星球照 CT！",
-     "url": "https://lab.kidsci.app/earthcore/"
+     "url": "https://lab.kidsci.app/earthcore/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/cfdd521de8aa4f8dd797.jpg"
@@ -1879,7 +1929,8 @@
      "id": "J11",
      "title": "地球的隱形斗篷",
      "question": "太陽不停吹出帶電的粒子，地球靠肚子裡的發電機撐開一件看不見的斗篷。攪動地心、撐過三次太陽風暴，再用手指把地球轉扁！",
-     "url": "https://lab.kidsci.app/magshield/"
+     "url": "https://lab.kidsci.app/magshield/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/c366c48d5372c9a8582f.jpg"
@@ -1904,7 +1955,8 @@
      "id": "J10",
      "title": "地心探險記：切開洋蔥地球",
      "question": "地球像洋蔥一樣一層一層的，可是人類最深的洞只鑽了大約 12 公里。開想像的鑽地船衝到地心，再用地震波幫神祕星球照 CT！",
-     "url": "https://lab.kidsci.app/earthcore/"
+     "url": "https://lab.kidsci.app/earthcore/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/4ecdde8aa99e3ed3d989.jpg"
@@ -1929,7 +1981,8 @@
      "id": "J09",
      "title": "地球的五件空氣衣",
      "question": "地球穿了五件看不見的空氣衣！搭氣球和火箭一路飛上太空，看溫度計忽冷忽熱，再丟石頭試試看：哪一件是「流星終結者」？",
-     "url": "https://lab.kidsci.app/atmos/"
+     "url": "https://lab.kidsci.app/atmos/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/fada13e117ef417c3708.jpg"
@@ -1954,7 +2007,8 @@
      "id": "J03",
      "title": "火山為什麼會爆炸？",
      "question": "岩漿裡的小泡泡，怎麼把一座山炸開？拉拉泡泡、調一鍋岩漿，自己噴一次！",
-     "url": "https://lab.kidsci.app/gasrise/"
+     "url": "https://lab.kidsci.app/gasrise/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/9fe9326169b4ecd4111f.jpg"
@@ -2141,13 +2195,15 @@
      "id": "B01",
      "title": "魚尾任務：直游與轉彎",
      "question": "同一條尾巴，在兩種任務都最好嗎？",
-     "url": "https://lab.kidsci.app/fintask/"
+     "url": "https://lab.kidsci.app/fintask/",
+     "game": false
     },
     {
      "id": "B02",
      "title": "鯊魚的三種垂直力",
      "question": "停游之後，浮力也會消失嗎？",
-     "url": "https://lab.kidsci.app/sharkup/"
+     "url": "https://lab.kidsci.app/sharkup/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/8304604c87f1c1fa86fe.jpg"
@@ -2172,13 +2228,15 @@
      "id": "B03",
      "title": "盾鱗靈感：細槽的尺度",
      "question": "粗糙面，在任何方向與速度都減阻嗎？",
-     "url": "https://lab.kidsci.app/riblets/"
+     "url": "https://lab.kidsci.app/riblets/",
+     "game": false
     },
     {
      "id": "C05",
      "title": "鯊魚鼻子的電場線索",
      "question": "轉動電源，鼻子的正負訊號會改變嗎？",
-     "url": "https://lab.kidsci.app/sharkel/"
+     "url": "https://lab.kidsci.app/sharkel/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/52d186e9feb8d0736f05.jpg"
@@ -2221,13 +2279,15 @@
      "id": "C06",
      "title": "蛇的分叉舌：左右聞聞看",
      "question": "左邊氣味多一點，示例蛇會怎麼走？",
-     "url": "https://lab.kidsci.app/forktong/"
+     "url": "https://lab.kidsci.app/forktong/",
+     "game": false
     },
     {
      "id": "E10",
      "title": "變色龍的結構色調音盤",
      "question": "晶體間距一樣，換照明還會看到一樣的顏色嗎？",
-     "url": "https://lab.kidsci.app/chamcol/"
+     "url": "https://lab.kidsci.app/chamcol/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/e1aac455bb3a78798ec9.jpg"
@@ -2252,7 +2312,8 @@
      "id": "C03",
      "title": "鱷魚的兩道進光控制",
      "question": "瞳孔和保護膜，怎麼改變進光量？",
-     "url": "https://lab.kidsci.app/croceye/"
+     "url": "https://lab.kidsci.app/croceye/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/c161b86ddff31b920db5.jpg"
@@ -2295,7 +2356,8 @@
      "id": "H03",
      "title": "候鳥與食物高峰",
      "question": "鳥到了，毛毛蟲也正多嗎？",
-     "url": "https://lab.kidsci.app/birdtime/"
+     "url": "https://lab.kidsci.app/birdtime/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/6deee326cc9dbdde60ee.jpg"
@@ -2356,19 +2418,22 @@
      "id": "D06",
      "title": "北極狐的空氣保溫層",
      "question": "毛皮保暖，是自己發熱嗎？",
-     "url": "https://lab.kidsci.app/foxfur/"
+     "url": "https://lab.kidsci.app/foxfur/",
+     "game": false
     },
     {
      "id": "B06",
      "title": "海豹鬍鬚的水流足跡",
      "question": "魚已離開，還能從水流找到舊路線嗎？",
-     "url": "https://lab.kidsci.app/whisker/"
+     "url": "https://lab.kidsci.app/whisker/",
+     "game": false
     },
     {
      "id": "D07",
      "title": "冬眠的電量條：還要留力氣醒來",
      "question": "慢慢用能量，醒來那天還夠嗎？",
-     "url": "https://lab.kidsci.app/hibern/"
+     "url": "https://lab.kidsci.app/hibern/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/62b3f1ea6064eef220ca.jpg"
@@ -2393,7 +2458,8 @@
      "id": "C04",
      "title": "鴨嘴獸：閉眼找食物",
      "question": "看不見，嘴巴還能收到什麼線索？",
-     "url": "https://lab.kidsci.app/platbill/"
+     "url": "https://lab.kidsci.app/platbill/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/6a8ef59585826e6d4b68.jpg"
@@ -2418,7 +2484,8 @@
      "id": "E09",
      "title": "穿山甲的重疊鱗片",
      "question": "保護得密密的，還能彎嗎？",
-     "url": "https://lab.kidsci.app/scales/"
+     "url": "https://lab.kidsci.app/scales/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/92458be867e3d3a57431.jpg"
@@ -2443,7 +2510,8 @@
      "id": "D08",
      "title": "樹懶的一天：時間與能量",
      "question": "多走幾小時，兩本帳會怎麼變？",
-     "url": "https://lab.kidsci.app/slothday/"
+     "url": "https://lab.kidsci.app/slothday/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/65a485e1a2112e784a2d.jpg"
@@ -2468,7 +2536,8 @@
      "id": "B08",
      "title": "深潛鯨魚的氧氣預算",
      "question": "留在深處前，要替上浮留下多少氧？",
-     "url": "https://lab.kidsci.app/diveoxy/"
+     "url": "https://lab.kidsci.app/diveoxy/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/f2bc135bfecdc30557ab.jpg"
@@ -2547,13 +2616,15 @@
      "id": "B07",
      "title": "藍鯨的磷蝦能量帳",
      "question": "一大口水，真的每次都划算嗎？",
-     "url": "https://lab.kidsci.app/krill/"
+     "url": "https://lab.kidsci.app/krill/",
+     "game": false
     },
     {
      "id": "B09",
      "title": "鯨魚聲音：距離與噪聲",
      "question": "聲音還在，為什麼更難分辨？",
-     "url": "https://lab.kidsci.app/whalsnd/"
+     "url": "https://lab.kidsci.app/whalsnd/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/288a13cce25a0502b6d1.jpg"
@@ -2578,7 +2649,8 @@
      "id": "B10",
      "title": "抹香鯨節奏：五段間隔",
      "question": "兩段節奏很像，就知道牠們說什麼嗎？",
-     "url": "https://lab.kidsci.app/codalab/"
+     "url": "https://lab.kidsci.app/codalab/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/5e962107e39080269fb2.jpg"
@@ -2603,13 +2675,15 @@
      "id": "C01",
      "title": "蝙蝠回聲測距",
      "question": "聲音飛出去又回來，要花多久？",
-     "url": "https://lab.kidsci.app/batecho/"
+     "url": "https://lab.kidsci.app/batecho/",
+     "game": false
     },
     {
      "id": "C02",
      "title": "蝙蝠與蛾：回聲被打亂",
      "question": "聽到一聲響，就一定是自己的回聲嗎？",
-     "url": "https://lab.kidsci.app/mothjam/"
+     "url": "https://lab.kidsci.app/mothjam/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/b90ba8a9b066c2ea259e.jpg"
@@ -2652,7 +2726,8 @@
      "id": "D09",
      "title": "無尾熊葉子餐：三本小帳",
      "question": "能量多的葉子，其他帳也更好嗎？",
-     "url": "https://lab.kidsci.app/leafmeal/"
+     "url": "https://lab.kidsci.app/leafmeal/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/94f8b50facf38ad5ba25.jpg"
@@ -2677,13 +2752,15 @@
      "id": "A07",
      "title": "袋鼠的六跳能量帳",
      "question": "不補能量，下一跳會跟上一跳一樣高嗎？",
-     "url": "https://lab.kidsci.app/hopbank/"
+     "url": "https://lab.kidsci.app/hopbank/",
+     "game": false
     },
     {
      "id": "A08",
      "title": "袋鼠尾巴：第五個支點",
      "question": "尾巴接地與抬起，受力有什麼不同？",
-     "url": "https://lab.kidsci.app/tailfoot/"
+     "url": "https://lab.kidsci.app/tailfoot/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/5f5b5d019bfdb693e766.jpg"
@@ -2726,7 +2803,8 @@
      "id": "X08",
      "title": "袋熊的方形便便",
      "question": "圓形腸道裡，軟硬不同的管壁能怎樣改變形狀？",
-     "url": "https://lab.kidsci.app/wombcube/"
+     "url": "https://lab.kidsci.app/wombcube/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/d7db52548be69af04751.jpg"
@@ -2751,7 +2829,8 @@
      "id": "X07",
      "title": "長頸鹿低頭的壓力",
      "question": "頭比心臟低時，液柱壓差往哪邊變？",
-     "url": "https://lab.kidsci.app/headpres/"
+     "url": "https://lab.kidsci.app/headpres/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/8ad5ec779f1eddd02375.jpg"
@@ -2794,7 +2873,8 @@
      "id": "D11",
      "title": "麝雉的食物工廠",
      "question": "發酵囊變大，就沒有代價嗎？",
-     "url": "https://lab.kidsci.app/crop/"
+     "url": "https://lab.kidsci.app/crop/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/2b89bf0a423e1dd33a8e.jpg"
@@ -2873,13 +2953,15 @@
      "id": "A11",
      "title": "大象腳掌緩衝墊",
      "question": "腳墊越軟，就一定越能緩衝嗎？",
-     "url": "https://lab.kidsci.app/footpad/"
+     "url": "https://lab.kidsci.app/footpad/",
+     "game": false
     },
     {
      "id": "D02",
      "title": "大象搧耳：熱往哪裡走？",
      "question": "搧得更快，一定能帶走更多熱嗎？",
-     "url": "https://lab.kidsci.app/earfan/"
+     "url": "https://lab.kidsci.app/earfan/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/29adc1c7b3a908475699.jpg"
@@ -2922,13 +3004,15 @@
      "id": "C12",
      "title": "候鳥羅盤：線索一起看",
      "question": "關掉磁場，另外的線索還能指路嗎？",
-     "url": "https://lab.kidsci.app/birdnav/"
+     "url": "https://lab.kidsci.app/birdnav/",
+     "game": false
     },
     {
      "id": "F12",
      "title": "蜜蜂的搖擺舞解碼器",
      "question": "舞角和搖多久，能告訴同伴花在哪裡？",
-     "url": "https://lab.kidsci.app/waggle/"
+     "url": "https://lab.kidsci.app/waggle/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/c57deb5919168f0092d9.jpg"
@@ -2952,7 +3036,8 @@
      "id": "F08",
      "title": "蝦虎魚與槍蝦：一起比較安全？",
      "question": "斷開觸角，誰會晚點躲？",
-     "url": "https://lab.kidsci.app/roompair/"
+     "url": "https://lab.kidsci.app/roompair/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/a03cb95acb603543f8c2.jpg"
@@ -3010,7 +3095,8 @@
      "id": "A12",
      "title": "鴕鳥快跑：兩腳的節奏",
      "question": "一步走更遠，或每秒多走幾步，速度會怎麼變？",
-     "url": "https://lab.kidsci.app/stridel/"
+     "url": "https://lab.kidsci.app/stridel/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/b17cf042fa3c1684a930.jpg"
@@ -3034,7 +3120,8 @@
      "id": "H05",
      "title": "犀鳥的種子運送地圖",
      "question": "離開果樹的種子，落到了哪裡？",
-     "url": "https://lab.kidsci.app/seedride/"
+     "url": "https://lab.kidsci.app/seedride/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/d19f224045310062b2b0.jpg"
@@ -3058,13 +3145,15 @@
      "id": "D01",
      "title": "巨嘴鳥的散熱器",
      "question": "讓血流到大嘴巴，熱會去哪裡？",
-     "url": "https://lab.kidsci.app/toucan/"
+     "url": "https://lab.kidsci.app/toucan/",
+     "game": false
     },
     {
      "id": "E08",
      "title": "巨嘴鳥的輕量夾層喙",
      "question": "外殼裡放一個多孔內芯，重量和彎曲會怎樣？",
-     "url": "https://lab.kidsci.app/beakcore/"
+     "url": "https://lab.kidsci.app/beakcore/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/682921f1a1d03e5b72a3.jpg"
@@ -3088,7 +3177,8 @@
      "id": "C09",
      "title": "奇異鳥：喙尖探探看",
      "question": "看不到地下，還能找到線索嗎？",
-     "url": "https://lab.kidsci.app/kiwitip/"
+     "url": "https://lab.kidsci.app/kiwitip/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/eaf5d8574ba618be3a3f.jpg"
@@ -3112,7 +3202,8 @@
      "id": "A06",
      "title": "飛鼠滑翔：高度換距離",
      "question": "多一點起飛高度，能滑到更遠的樹嗎？",
-     "url": "https://lab.kidsci.app/glide/"
+     "url": "https://lab.kidsci.app/glide/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/0cd5c4f3dd9734b83b0a.jpg"
@@ -3136,13 +3227,15 @@
      "id": "D04",
      "title": "企鵝腳的逆流熱交換",
      "question": "兩條血管反向流，能把熱帶回去嗎？",
-     "url": "https://lab.kidsci.app/pengheat/"
+     "url": "https://lab.kidsci.app/pengheat/",
+     "game": false
     },
     {
      "id": "D05",
      "title": "企鵝抱團：換誰站外面？",
      "question": "換個位置，能把散掉的熱變回來嗎？",
-     "url": "https://lab.kidsci.app/huddle/"
+     "url": "https://lab.kidsci.app/huddle/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/4b01d34d503c407a1a51.jpg"
@@ -3217,13 +3310,15 @@
      "id": "A09",
      "title": "雪豹的雪地靴",
      "question": "腳掌變大，雪地上的壓力怎麼變？",
-     "url": "https://lab.kidsci.app/snowpaw/"
+     "url": "https://lab.kidsci.app/snowpaw/",
+     "game": false
     },
     {
      "id": "A10",
      "title": "雪豹走窄岩：找重心",
      "question": "身體偏出去，用尾巴能把重心帶回來嗎？",
-     "url": "https://lab.kidsci.app/rockbal/"
+     "url": "https://lab.kidsci.app/rockbal/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/c432a618f66dc4b0a978.jpg"
@@ -3247,7 +3342,8 @@
      "id": "C08",
      "title": "指猴：敲敲木頭",
      "question": "哪一段敲起來不一樣？",
-     "url": "https://lab.kidsci.app/tapwood/"
+     "url": "https://lab.kidsci.app/tapwood/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/2a63a74e69047fa58154.jpg"
@@ -3271,13 +3367,15 @@
      "id": "D03",
      "title": "傑克兔大耳：散熱也有代價",
      "question": "耳朵大一點，冷暖環境都更好嗎？",
-     "url": "https://lab.kidsci.app/hareear/"
+     "url": "https://lab.kidsci.app/hareear/",
+     "game": false
     },
     {
      "id": "L04",
      "title": "仙人掌的用水時間表",
      "question": "晚上收碳，白天用碳：同一天的兩種時間表，誰失水較多？",
-     "url": "https://lab.kidsci.app/camday/"
+     "url": "https://lab.kidsci.app/camday/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/bde9c78455bf15e99756.jpg"
@@ -3301,13 +3399,15 @@
      "id": "C07",
      "title": "響尾蛇：熱訊號",
      "question": "關燈後，暖老鼠還有線索嗎？",
-     "url": "https://lab.kidsci.app/pitheat/"
+     "url": "https://lab.kidsci.app/pitheat/",
+     "game": false
     },
     {
      "id": "D12",
      "title": "沙漠袋鼠鼠的水帳",
      "question": "不喝水時，水收入從哪裡來？",
-     "url": "https://lab.kidsci.app/waterbal/"
+     "url": "https://lab.kidsci.app/waterbal/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/a11603eb784ce718ad71.jpg"
@@ -3331,7 +3431,8 @@
      "id": "F07",
      "title": "切葉蟻的真菌農場",
      "question": "只搬葉，食物就會一直增加嗎？",
-     "url": "https://lab.kidsci.app/antfarm/"
+     "url": "https://lab.kidsci.app/antfarm/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/57c2fb283f96ae0115b6.jpg"
@@ -3355,7 +3456,8 @@
      "id": "E11",
      "title": "蝴蝶翅膀的角度變色",
      "question": "翅片不換材料，只轉一個角度，反射峰會去哪裡？",
-     "url": "https://lab.kidsci.app/wingcol/"
+     "url": "https://lab.kidsci.app/wingcol/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/ad28a10dcddfb8c0024b.jpg"
@@ -3464,25 +3566,29 @@
      "id": "E01",
      "title": "螳螂蝦的彈簧拳",
      "question": "慢慢存能量，怎麼快速出拳？",
-     "url": "https://lab.kidsci.app/shrimp/"
+     "url": "https://lab.kidsci.app/shrimp/",
+     "game": false
     },
     {
      "id": "C10",
      "title": "螳螂蝦的偏振訊息",
      "question": "顏色相同，光的振動方向也相同嗎？",
-     "url": "https://lab.kidsci.app/poleye/"
+     "url": "https://lab.kidsci.app/poleye/",
+     "game": false
     },
     {
      "id": "E02",
      "title": "螳螂蝦的空化泡",
      "question": "槌速相同，水壓更高還會起泡嗎？",
-     "url": "https://lab.kidsci.app/cavibub/"
+     "url": "https://lab.kidsci.app/cavibub/",
+     "game": false
     },
     {
      "id": "E03",
      "title": "螳螂蝦的旋轉纖維層",
      "question": "同樣點數，轉向最多就一定最好嗎？",
-     "url": "https://lab.kidsci.app/twistply/"
+     "url": "https://lab.kidsci.app/twistply/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/45ffd2f8bd509f85807d.jpg"
@@ -3523,13 +3629,15 @@
      "id": "F05",
      "title": "糞金龜的星空指南針",
      "question": "遮住天空，直走會變難嗎？",
-     "url": "https://lab.kidsci.app/dungnav/"
+     "url": "https://lab.kidsci.app/dungnav/",
+     "game": false
     },
     {
      "id": "F06",
      "title": "糞金龜的養分搬運站",
      "question": "糞不見了，裡面的氮去了哪裡？",
-     "url": "https://lab.kidsci.app/dungflow/"
+     "url": "https://lab.kidsci.app/dungflow/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/9a99b318907c7ae0f013.jpg"
@@ -3553,7 +3661,8 @@
      "id": "F02",
      "title": "白蟻丘的通風實驗室",
      "question": "風不大，丘內的氣流怎麼轉向？",
-     "url": "https://lab.kidsci.app/mound/"
+     "url": "https://lab.kidsci.app/mound/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/85873d71c4eb3ac0058c.jpg"
@@ -3577,7 +3686,8 @@
      "id": "F11",
      "title": "蝗蟲的接觸累積工作台",
      "question": "擠在一起，會立刻全部變群居嗎？",
-     "url": "https://lab.kidsci.app/locust/"
+     "url": "https://lab.kidsci.app/locust/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/8f70c81fd6f41884af84.jpg"
@@ -3618,7 +3728,8 @@
      "id": "B04",
      "title": "仿魟鰭的離床挑戰",
      "question": "貼近底部，一定會多一股向上的力嗎？",
-     "url": "https://lab.kidsci.app/rayfin/"
+     "url": "https://lab.kidsci.app/rayfin/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/910867dfdd462e7aa5ac.jpg"
@@ -3676,7 +3787,8 @@
      "id": "H09",
      "title": "斑馬條紋與虻的降落",
      "question": "同一批示例虻，換個花紋會停下來嗎？",
-     "url": "https://lab.kidsci.app/flyland/"
+     "url": "https://lab.kidsci.app/flyland/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/61261d5db9a22222f779.jpg"
@@ -3717,13 +3829,15 @@
      "id": "F09",
      "title": "小丑魚與海葵的交換",
      "question": "合作的好處和成本，兩邊都一樣嗎？",
-     "url": "https://lab.kidsci.app/reefpair/"
+     "url": "https://lab.kidsci.app/reefpair/",
+     "game": false
     },
     {
      "id": "F10",
      "title": "小丑魚的條紋分類工作台",
      "question": "同樣三條白紋，就一定是同一種？",
-     "url": "https://lab.kidsci.app/fishsort/"
+     "url": "https://lab.kidsci.app/fishsort/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/a4b8e32f6ea2fb60b2e4.jpg"
@@ -3764,7 +3878,8 @@
      "id": "B05",
      "title": "海蛇尾巴的推水帳",
      "question": "尾巴擺得更快，肌肉供能就不用增加嗎？",
-     "url": "https://lab.kidsci.app/seapadd/"
+     "url": "https://lab.kidsci.app/seapadd/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/c47481755f16f7d92053.jpg"
@@ -3788,7 +3903,8 @@
      "id": "B17",
      "title": "口渴的海蛇找淡水",
      "question": "住在海裡的海蛇其實不喝海水！牠要怎麼在一大片鹹鹹的海裡，找到一口能喝的淡水？",
-     "url": "https://lab.kidsci.app/seasnake/"
+     "url": "https://lab.kidsci.app/seasnake/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/a1be13ce0ef561246de6.jpg"
@@ -3901,7 +4017,8 @@
      "id": "I07",
      "title": "物質狀態與能量台階",
      "question": "溫度沒上升，移入的能量去哪裡了？",
-     "url": "https://lab.kidsci.app/phase/"
+     "url": "https://lab.kidsci.app/phase/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/c96541d114eedba783c2.jpg"
@@ -4070,7 +4187,8 @@
      "id": "I03",
      "title": "液壓千斤頂的能量帳",
      "question": "省下力氣時，手是不是要走更遠？",
-     "url": "https://lab.kidsci.app/hydjack/"
+     "url": "https://lab.kidsci.app/hydjack/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/5e03fdfbbdf2d9a72b50.jpg"
@@ -4151,7 +4269,8 @@
      "id": "K04",
      "title": "換顆星球，質量會變嗎？",
      "question": "同一個包包，月球上的公斤與牛頓會怎麼變？",
-     "url": "https://lab.kidsci.app/masslab/"
+     "url": "https://lab.kidsci.app/masslab/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/f52916b2a5d1a3dfd9f3.jpg"
@@ -4196,7 +4315,8 @@
      "id": "I04",
      "title": "翼形與攻角的小風洞",
      "question": "把機翼抬得更高，升力就一直變大嗎？",
-     "url": "https://lab.kidsci.app/windlab/"
+     "url": "https://lab.kidsci.app/windlab/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/673adbdf4cf8a42f22c1.jpg"
@@ -4349,7 +4469,8 @@
      "id": "rainbow",
      "title": "光的彩虹實驗室",
      "question": "換光源與元件，立即觀察折射、反射與色散。",
-     "url": "https://lab.kidsci.app/rainbow/"
+     "url": "https://lab.kidsci.app/rainbow/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/264fd87750dda4c8213d.jpg"
@@ -4374,7 +4495,8 @@
      "id": "rainbow",
      "title": "光的彩虹實驗室",
      "question": "換光源與元件，立即觀察折射、反射與色散。",
-     "url": "https://lab.kidsci.app/rainbow/"
+     "url": "https://lab.kidsci.app/rainbow/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/bb2848c0871568d933cb.jpg"
@@ -4453,7 +4575,8 @@
      "id": "I05",
      "title": "移動聲源的多普勒波圈",
      "question": "聲源不改音高，為什麼聽到的波峰間隔會改變？",
-     "url": "https://lab.kidsci.app/doppler/"
+     "url": "https://lab.kidsci.app/doppler/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/939dfaceb3cf5c69ccaa.jpg"
@@ -4496,7 +4619,8 @@
      "id": "I06",
      "title": "熱傳遞三種路徑",
      "question": "拆橋、抽走氣體、隔開輻射，哪條路還能傳熱？",
-     "url": "https://lab.kidsci.app/heatpath/"
+     "url": "https://lab.kidsci.app/heatpath/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/84ca402b0fd44ede7d02.jpg"
@@ -4521,7 +4645,8 @@
      "id": "I08",
      "title": "串並聯燈泡與電流路線",
      "question": "斷開一盞燈旁的開關，其他燈會怎樣？",
-     "url": "https://lab.kidsci.app/circuit/"
+     "url": "https://lab.kidsci.app/circuit/",
+     "game": false
     }
    ],
    "artworkLocal": "assets/episode-covers/e163859fd088f7d50f9f.jpg"
@@ -4618,7 +4743,8 @@
      "id": "B14",
      "title": "恐龍腳印偵探",
      "question": "泥地上一串大腳印：牠的腿有多高？是用走的還是用跑的？拿尺量一量就知道，再看看恐龍骨頭要過幾關才能變成化石！",
-     "url": "https://lab.kidsci.app/dinotrack/"
+     "url": "https://lab.kidsci.app/dinotrack/",
+     "game": true
     }
    ],
    "show": "curiosity",
@@ -4645,7 +4771,8 @@
      "id": "B20",
      "title": "好奇號時光機：恐龍時代大冒險",
      "question": "轉動時光轉盤，把每一集遇到的明星送回牠的年代：暴龍離劍龍比較近，還是離我們比較近？再到實驗室試試空氣骨頭、棘龍之謎和魚龍生寶寶！",
-     "url": "https://lab.kidsci.app/dinotime/"
+     "url": "https://lab.kidsci.app/dinotime/",
+     "game": true
     }
    ],
    "show": "curiosity",
@@ -4672,7 +4799,8 @@
      "id": "B20",
      "title": "好奇號時光機：恐龍時代大冒險",
      "question": "轉動時光轉盤，把每一集遇到的明星送回牠的年代：暴龍離劍龍比較近，還是離我們比較近？再到實驗室試試空氣骨頭、棘龍之謎和魚龍生寶寶！",
-     "url": "https://lab.kidsci.app/dinotime/"
+     "url": "https://lab.kidsci.app/dinotime/",
+     "game": true
     }
    ],
    "show": "curiosity",
@@ -4699,7 +4827,8 @@
      "id": "B20",
      "title": "好奇號時光機：恐龍時代大冒險",
      "question": "轉動時光轉盤，把每一集遇到的明星送回牠的年代：暴龍離劍龍比較近，還是離我們比較近？再到實驗室試試空氣骨頭、棘龍之謎和魚龍生寶寶！",
-     "url": "https://lab.kidsci.app/dinotime/"
+     "url": "https://lab.kidsci.app/dinotime/",
+     "game": true
     }
    ],
    "show": "curiosity",
@@ -4726,7 +4855,8 @@
      "id": "B20",
      "title": "好奇號時光機：恐龍時代大冒險",
      "question": "轉動時光轉盤，把每一集遇到的明星送回牠的年代：暴龍離劍龍比較近，還是離我們比較近？再到實驗室試試空氣骨頭、棘龍之謎和魚龍生寶寶！",
-     "url": "https://lab.kidsci.app/dinotime/"
+     "url": "https://lab.kidsci.app/dinotime/",
+     "game": true
     }
    ],
    "show": "curiosity",
@@ -4753,7 +4883,8 @@
      "id": "B20",
      "title": "好奇號時光機：恐龍時代大冒險",
      "question": "轉動時光轉盤，把每一集遇到的明星送回牠的年代：暴龍離劍龍比較近，還是離我們比較近？再到實驗室試試空氣骨頭、棘龍之謎和魚龍生寶寶！",
-     "url": "https://lab.kidsci.app/dinotime/"
+     "url": "https://lab.kidsci.app/dinotime/",
+     "game": true
     }
    ],
    "show": "curiosity",
@@ -4780,7 +4911,8 @@
      "id": "B20",
      "title": "好奇號時光機：恐龍時代大冒險",
      "question": "轉動時光轉盤，把每一集遇到的明星送回牠的年代：暴龍離劍龍比較近，還是離我們比較近？再到實驗室試試空氣骨頭、棘龍之謎和魚龍生寶寶！",
-     "url": "https://lab.kidsci.app/dinotime/"
+     "url": "https://lab.kidsci.app/dinotime/",
+     "game": true
     }
    ],
    "show": "curiosity",
@@ -4807,19 +4939,22 @@
      "id": "J02",
      "title": "推一推板塊，山就長出來",
      "question": "地球表面是一塊塊會動的大拼圖。把兩塊板塊推擠、拉開、擦肩而過，看看會長出高山、火山、海溝還是大裂谷！",
-     "url": "https://lab.kidsci.app/plates/"
+     "url": "https://lab.kidsci.app/plates/",
+     "game": true
     },
     {
      "id": "J11",
      "title": "地球的隱形斗篷",
      "question": "太陽不停吹出帶電的粒子，地球靠肚子裡的發電機撐開一件看不見的斗篷。攪動地心、撐過三次太陽風暴，再用手指把地球轉扁！",
-     "url": "https://lab.kidsci.app/magshield/"
+     "url": "https://lab.kidsci.app/magshield/",
+     "game": true
     },
     {
      "id": "J09",
      "title": "地球的五件空氣衣",
      "question": "地球穿了五件看不見的空氣衣！搭氣球和火箭一路飛上太空，看溫度計忽冷忽熱，再丟石頭試試看：哪一件是「流星終結者」？",
-     "url": "https://lab.kidsci.app/atmos/"
+     "url": "https://lab.kidsci.app/atmos/",
+     "game": true
     }
    ],
    "show": "curiosity",
@@ -4846,7 +4981,8 @@
      "id": "K09",
      "title": "月亮變臉秀：永遠看不到的背面",
      "question": "月亮為什麼一下圓、一下彎？我們為什麼永遠看不到月亮的背面？拖著月亮繞地球走一圈，再讓它一邊繞一邊轉，就知道了！",
-     "url": "https://lab.kidsci.app/moonface/"
+     "url": "https://lab.kidsci.app/moonface/",
+     "game": true
     }
    ],
    "show": "curiosity",
@@ -4873,7 +5009,8 @@
      "id": "K10",
      "title": "陽光擠出迷宮：太陽大廚的火熱廚房",
      "question": "太陽中心做出來的光，要在太陽裡擠多久才出得來？帶一顆光子闖出彈來彈去的迷宮，再拿太陽望遠鏡看看大廚的米粒粥、雀斑和頭髮！",
-     "url": "https://lab.kidsci.app/sunmaze/"
+     "url": "https://lab.kidsci.app/sunmaze/",
+     "game": true
     }
    ],
    "show": "curiosity",
@@ -4900,7 +5037,8 @@
      "id": "K11",
      "title": "最熱的行星是誰？",
      "question": "水星離太陽最近，為什麼最熱的卻是金星？拖動行星、幫它蓋上二氧化碳毯子，做出水星、金星和地球，再派著陸器下去；最後幫小博在飆車的雲底下找回著陸器！",
-     "url": "https://lab.kidsci.app/hotplanet/"
+     "url": "https://lab.kidsci.app/hotplanet/",
+     "game": true
     }
    ],
    "show": "curiosity",
@@ -4927,7 +5065,8 @@
      "id": "K11",
      "title": "最熱的行星是誰？",
      "question": "水星離太陽最近，為什麼最熱的卻是金星？拖動行星、幫它蓋上二氧化碳毯子，做出水星、金星和地球，再派著陸器下去；最後幫小博在飆車的雲底下找回著陸器！",
-     "url": "https://lab.kidsci.app/hotplanet/"
+     "url": "https://lab.kidsci.app/hotplanet/",
+     "game": true
     }
    ],
    "show": "curiosity",
@@ -4954,7 +5093,8 @@
      "id": "K12",
      "title": "遙控毅力號：火星上的豹紋石頭",
      "question": "訊號從地球飛到火星要好幾分鐘，沒辦法用搖桿開車！先排好一串指令再送出，帶毅力號找到豹紋石頭；再到火星上大喊、看夕陽，聽聽看、看看哪裡和地球不一樣。",
-     "url": "https://lab.kidsci.app/marsrover/"
+     "url": "https://lab.kidsci.app/marsrover/",
+     "game": true
     }
    ],
    "show": "curiosity",
@@ -4981,7 +5121,8 @@
      "id": "K13",
      "title": "閃不到的小行星帶，排隊跑步的土星環",
      "question": "開好奇號穿過小行星帶，要怎麼左閃右躲？大紅斑放得下地球嗎？土星環的冰塊，誰先跑完一圈？",
-     "url": "https://lab.kidsci.app/ringrace/"
+     "url": "https://lab.kidsci.app/ringrace/",
+     "game": true
     }
    ],
    "show": "curiosity",
@@ -5008,7 +5149,8 @@
      "id": "K13",
      "title": "閃不到的小行星帶，排隊跑步的土星環",
      "question": "開好奇號穿過小行星帶，要怎麼左閃右躲？大紅斑放得下地球嗎？土星環的冰塊，誰先跑完一圈？",
-     "url": "https://lab.kidsci.app/ringrace/"
+     "url": "https://lab.kidsci.app/ringrace/",
+     "game": true
     }
    ],
    "show": "curiosity",
@@ -5035,7 +5177,8 @@
      "id": "K14",
      "title": "用筆尖找行星",
      "question": "天王星走得一下快、一下慢，好像有看不見的東西在拉它。用紙和筆算出神祕行星在哪裡、用望遠鏡找到它，再找出冥王星和卡戎一起轉圈的平衡點！",
-     "url": "https://lab.kidsci.app/penplanet/"
+     "url": "https://lab.kidsci.app/penplanet/",
+     "game": true
     }
    ],
    "show": "curiosity",
@@ -5062,7 +5205,8 @@
      "id": "K14",
      "title": "用筆尖找行星",
      "question": "天王星走得一下快、一下慢，好像有看不見的東西在拉它。用紙和筆算出神祕行星在哪裡、用望遠鏡找到它，再找出冥王星和卡戎一起轉圈的平衡點！",
-     "url": "https://lab.kidsci.app/penplanet/"
+     "url": "https://lab.kidsci.app/penplanet/",
+     "game": true
     }
    ],
    "show": "curiosity",
@@ -5089,7 +5233,8 @@
      "id": "K14",
      "title": "用筆尖找行星",
      "question": "天王星走得一下快、一下慢，好像有看不見的東西在拉它。用紙和筆算出神祕行星在哪裡、用望遠鏡找到它，再找出冥王星和卡戎一起轉圈的平衡點！",
-     "url": "https://lab.kidsci.app/penplanet/"
+     "url": "https://lab.kidsci.app/penplanet/",
+     "game": true
     }
    ],
    "show": "curiosity",
@@ -5116,7 +5261,8 @@
      "id": "K15",
      "title": "追彗星！兩條尾巴和橡皮鴨",
      "question": "彗星靠近太陽會長出兩條方向不同的尾巴，有時候尾巴還跑在前面！再到像橡皮鴨的 67P 彗星上跳一跳：要多輕才不會飛進太空？",
-     "url": "https://lab.kidsci.app/cometchase/"
+     "url": "https://lab.kidsci.app/cometchase/",
+     "game": true
     }
    ],
    "show": "curiosity",

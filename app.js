@@ -208,7 +208,7 @@ function renderStops() {
     <li><button class="stop ${e.state === 'subscriber' ? 'vip' : ''} ${e.state}" type="button" data-code="${esc(e.code)}">
       <span class="ch">${esc(e.code)}<small>台</small></span>
       <span class="t">${iconMarkup(iconFor(e))} ${esc(e.title)}</span>
-      <span class="tags">${stateBadge(e)}${e.labs.length ? `<span class="badge lab">實驗 ${e.labs.length}</span>` : ''}<span class="stamps">${stampMarks(e.code)}</span></span>
+      <span class="tags">${stateBadge(e)}${e.labs.length ? (e.labs.some((l) => l.game) ? `<span class="badge lab game">🎮 實驗遊戲</span>` : `<span class="badge lab">實驗 ${e.labs.length}</span>`) : ''}<span class="stamps">${stampMarks(e.code)}</span></span>
     </button></li>`).join('') || '<li class="hint">這裡還沒有集數。</li>';
 }
 
