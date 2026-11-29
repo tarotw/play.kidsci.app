@@ -1,14 +1,23 @@
 {
- "generated": "2026-11-29T05:22:18Z",
+ "generated": "2026-11-29T14:40:58Z",
  "show": {
   "name": "科學好好聽：好奇號・宇宙大冒險",
   "apple": "https://podcasts.apple.com/tw/podcast/%E7%A7%91%E5%AD%B8%E5%A5%BD%E5%A5%BD%E8%81%BD-%E5%A5%BD%E5%A5%87%E8%99%9F-%E5%AE%87%E5%AE%99%E5%A4%A7%E5%86%92%E9%9A%AA/id6829081115",
   "feed": "https://feed.firstory.me/rss/user/cmvvmudw302dy01z7eo8vai9j",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/05/f5/7f/05f57fd1-5cb3-338a-88ab-f4b2af9904bb/mza_11012699215981608276.jpg/600x600bb.jpg",
-  "total": 19,
+  "total": 20,
   "spotify": "https://open.spotify.com/show/2DX3Emz7cUofgW5kjZN5mc"
  },
  "apple": [
+  {
+   "title": "〈第八集｜恐龍探險系列｜跟風神翼龍一起飛：穿過雷雨，被長嘴戳泡泡！〉",
+   "url": "https://podcasts.apple.com/tw/podcast/%E7%AC%AC%E5%85%AB%E9%9B%86-%E6%81%90%E9%BE%8D%E6%8E%A2%E9%9A%AA%E7%B3%BB%E5%88%97-%E8%B7%9F%E9%A2%A8%E7%A5%9E%E7%BF%BC%E9%BE%8D%E4%B8%80%E8%B5%B7%E9%A3%9B-%E7%A9%BF%E9%81%8E%E9%9B%B7%E9%9B%A8-%E8%A2%AB%E9%95%B7%E5%98%B4%E6%88%B3%E6%B3%A1%E6%B3%A1/id6829081115?i=1000804679909",
+   "guid": "cmx1wdfhj08au01vg7xphfz17",
+   "date": "2026-11-29T13:53:00Z",
+   "ms": 725000,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fe/b6/2a/feb62a7f-e647-1330-121d-51e691c87a69/mza_11836521990469083917.jpg/600x600bb.jpg",
+   "description": "好奇號・恐龍時光大冒險第八集！好奇號切換成飛行模式，衝上大約六千七百萬年前、白堊紀晚期的美國德州天空，旁邊飛來一隻翅膀差不多跟小飛機一樣寬的風神翼龍，牠是地球上出現過最大的飛行動物之一。透骨鏡一照，牠的翅膀竟然是靠一根手指撐開的！雷雨雲突然衝過來，好奇號被上升氣流往上拋；降落河邊之後，小博躲在隱形泡泡裡拍照，結果被一張沒有牙齒的長嘴「咚！」戳個正著。風神翼龍怎麼起飛？謎題雷達響了。最後，恐龍線索第八號揭曉：會飛的動物，不一定是恐龍。 ==> https://科學好好聽.app"
+  },
   {
    "title": "〈第七集｜恐龍探險系列｜海怪出沒注意：魚龍在海裡生小魚龍，滄龍咬住好奇號！〉",
    "url": "https://podcasts.apple.com/tw/podcast/%E7%AC%AC%E4%B8%83%E9%9B%86-%E6%81%90%E9%BE%8D%E6%8E%A2%E9%9A%AA%E7%B3%BB%E5%88%97-%E6%B5%B7%E6%80%AA%E5%87%BA%E6%B2%92%E6%B3%A8%E6%84%8F-%E9%AD%9A%E9%BE%8D%E5%9C%A8%E6%B5%B7%E8%A3%A1%E7%94%9F%E5%B0%8F%E9%AD%9A%E9%BE%8D-%E6%BB%84%E9%BE%8D%E5%92%AC%E4%BD%8F%E5%A5%BD%E5%A5%87%E8%99%9F/id6829081115?i=1000804164267",
@@ -37,24 +46,6 @@
    "description": "好奇號・恐龍時光大冒險第五集！小可和小博先降落在一億五千萬年前德國南部炎熱乾燥的小島，遇見像喜鵲那麼大、嘴裡有牙、翅膀有爪的始祖鳥。接著跳到一億兩千五百萬年前的中國遼寧：湖邊跑過尾巴有橘褐色和白色環紋的中華龍鳥，一億多年前的顏色，科學家是怎麼推測出來的？蜻蜻被樹脂黏住、九公尺長的羽王龍走過來、遠方的火山開始噴灰……好奇號升空脫險，卻被時間亂流往後帶了五百萬年，眼前滑下一隻有四隻翅膀的小盜龍。牠到底會不會拍翅膀飛？這題科學家還在找答案！ ==> https://科學好好聽.app"
   },
   {
-   "title": "〈第四集｜恐龍探險系列｜劍龍大戰異龍：骨板之謎、尾刺留下的洞和化石翅膀裡的蟲鳴〉",
-   "url": "https://podcasts.apple.com/tw/podcast/%E7%AC%AC%E5%9B%9B%E9%9B%86-%E6%81%90%E9%BE%8D%E6%8E%A2%E9%9A%AA%E7%B3%BB%E5%88%97-%E5%8A%8D%E9%BE%8D%E5%A4%A7%E6%88%B0%E7%95%B0%E9%BE%8D-%E9%AA%A8%E6%9D%BF%E4%B9%8B%E8%AC%8E-%E5%B0%BE%E5%88%BA%E7%95%99%E4%B8%8B%E7%9A%84%E6%B4%9E%E5%92%8C%E5%8C%96%E7%9F%B3%E7%BF%85%E8%86%80%E8%A3%A1%E7%9A%84%E8%9F%B2%E9%B3%B4/id6829081115?i=1000802422300",
-   "guid": "cmwkcyuh201va01tubdhm01a9",
-   "date": "2026-11-17T07:17:31Z",
-   "ms": 790000,
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/53/7d/18/537d1839-4931-0272-91a0-e50ad5474409/mza_14224157716404927686.jpg/600x600bb.jpg",
-   "description": "好奇號・恐龍時光大冒險第四集！小可和小博回到一億五千多萬年前的莫里森森林，遇見幾隻正在吃蕨類的劍龍。牠們背上兩排左右交錯的骨板到底做什麼用？科學家還在討論。時間儀表算出一件驚人的事：劍龍和暴龍相隔大約八千萬年，比暴龍和我們之間還要久！小博在泡泡裡錄影，泡泡只剩五分鐘，異龍就從旁邊經過……劍龍轉身甩出尾刺。這不是編出來的：美國猶他州找到的一塊異龍尾巴骨頭上，真的有一個跟劍龍尾刺對得上的洞。透骨鏡照出恐龍線索第 4 號。晚上，新法寶古聲盒第一次播放：科學家從化石翅膀重建出一億六千五百萬年前的蟲鳴。 ==> https://科學好好聽.app"
-  },
-  {
-   "title": "〈第三集｜恐龍探險系列｜差點被腕龍踩扁！骨頭裡有空氣的長脖子和梁龍甩尾之謎〉",
-   "url": "https://podcasts.apple.com/tw/podcast/%E7%AC%AC%E4%B8%89%E9%9B%86-%E6%81%90%E9%BE%8D%E6%8E%A2%E9%9A%AA%E7%B3%BB%E5%88%97-%E5%B7%AE%E9%BB%9E%E8%A2%AB%E8%85%95%E9%BE%8D%E8%B8%A9%E6%89%81-%E9%AA%A8%E9%A0%AD%E8%A3%A1%E6%9C%89%E7%A9%BA%E6%B0%A3%E7%9A%84%E9%95%B7%E8%84%96%E5%AD%90%E5%92%8C%E6%A2%81%E9%BE%8D%E7%94%A9%E5%B0%BE%E4%B9%8B%E8%AC%8E/id6829081115?i=1000801832598",
-   "guid": "cmwepcyrc007o01u32tg84644",
-   "date": "2026-11-14T02:11:45Z",
-   "ms": 803000,
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8f/51/ce/8f51ce11-5e7c-c318-0a9e-354a1854fa3b/mza_9897421273151608123.jpg/600x600bb.jpg",
-   "description": "好奇號・恐龍時光大冒險第三集！時間亂流把好奇號甩到一億五千萬年前，好奇號就降落在一隻腕龍的兩隻前腳中間，隱形泡泡也擋不住牠的大腳，只能緊急升空！小可和小博打開比大小投影機，發現腕龍的頭比三層樓還高，體重大約三十噸。蜻蜻偵察機第一次出動，拍到腕龍吃葉子完全不咀嚼。透骨鏡則照出長脖子的祕密：脊椎骨裡有空氣，連著氣囊，鳥也有氣囊。接著一隻梁龍甩著長尾巴走過來，蜻蜻差點被掃到。梁龍的尾巴甩得出「啪」的一聲嗎？這條長尾巴到底拿來做什麼？最後，泥地上出現新鮮的三趾大腳印，步幅越來越大……牠可能在加速！ ==> https://科學好好聽.app"
-  },
-  {
    "title": "〈第二集｜恐龍探險系列｜隱形泡泡出動！兩億三千萬年前，恐龍還不是老大〉",
    "url": "https://podcasts.apple.com/tw/podcast/%E7%AC%AC%E4%BA%8C%E9%9B%86-%E6%81%90%E9%BE%8D%E6%8E%A2%E9%9A%AA%E7%B3%BB%E5%88%97-%E9%9A%B1%E5%BD%A2%E6%B3%A1%E6%B3%A1%E5%87%BA%E5%8B%95-%E5%85%A9%E5%84%84%E4%B8%89%E5%8D%83%E8%90%AC%E5%B9%B4%E5%89%8D-%E6%81%90%E9%BE%8D%E9%82%84%E4%B8%8D%E6%98%AF%E8%80%81%E5%A4%A7/id6829081115?i=1000801077191",
    "guid": "cmwa065fj000b01v7c97u03xg",
@@ -71,15 +62,6 @@
    "ms": 803000,
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3a/4a/b2/3a4ab22b-f987-dcff-ec76-fd1152388cec/mza_6648770679356869826.jpg/600x600bb.jpg",
    "description": "好奇號・恐龍時光大冒險第一集！好奇號要升級成時光機，可是小可和小博得先通過化石偵探營的三關：看恐龍骨頭怎麼變成化石、到英國採石場的「恐龍高速公路」量腳印估算恐龍走多快，再看加拿大琥珀裡八千萬年前的羽毛。三根腳趾的腳印為什麼很像大鳥踩的？營隊的畢業考只有一題：有一群恐龍到今天都沒有滅絕。最後，時間轉盤轉到兩億三千萬年前……時光機停不下來了！ ==> https://科學好好聽.app"
-  },
-  {
-   "title": "〈第十二集｜太陽系系列｜好奇號特別任務：追彗星！〉",
-   "url": "https://podcasts.apple.com/tw/podcast/%E7%AC%AC%E5%8D%81%E4%BA%8C%E9%9B%86-%E5%A4%AA%E9%99%BD%E7%B3%BB%E7%B3%BB%E5%88%97-%E5%A5%BD%E5%A5%87%E8%99%9F%E7%89%B9%E5%88%A5%E4%BB%BB%E5%8B%99-%E8%BF%BD%E5%BD%97%E6%98%9F/id6829081115?i=1000800239192",
-   "guid": "cmw4s7xr5000q01q89rxb9ica",
-   "date": "2026-11-06T12:02:03Z",
-   "ms": 841000,
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a2/62/8d/a2628dac-b94e-f748-3fef-7f28aceed035/mza_14742389466035619005.jpg/600x600bb.jpg",
-   "description": "太陽系大冒險的特別任務：好奇號去追彗星！彗星聞起來竟然像臭雞蛋和馬廄？小可和小博降落在黑得像木炭的橡皮鴨彗星上，小博一跳差點飛進太空。跟著彗星靠近太陽，看它長出兩條方向不同的尾巴，再飛過土星軌道，追上一位從別的恆星飛來、可能比太陽系還老的外地客人。最後還有台灣發現的彗星！"
   },
   {
    "title": "〈第十一集｜太陽系系列｜好奇號最後一站冥王星！大愛心、親一下就抓住，然後回家〉",
@@ -179,9 +161,48 @@
    "ms": 961000,
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8f/f2/42/8ff242c8-911f-f9fb-f1be-aeb85e55d1b9/mza_527753525977526971.jpg/600x600bb.jpg",
    "description": "天空為什麼是藍的？腳下的陸地其實是會偷偷搬家的巨大拼圖？地球歪著身體跑，才跑出春夏秋冬？小可和小博搭上「好奇號」太空船，第一站就從我們的家出發，飛到太空回頭看這顆藍色彈珠，還在極區上空撞見太陽噴嚏變成的極光！ ==> https://科學好好聽.app \n留言告訴我你對這一集的想法： https://open.firstory.fm/user/cmvvmudw302dy01z7eo8vai9j/comments"
+  },
+  {
+   "title": "〈第四集｜恐龍探險系列｜劍龍大戰異龍：骨板之謎、尾刺留下的洞和化石翅膀裡的蟲鳴〉",
+   "url": "https://podcasts.apple.com/tw/podcast/%E7%AC%AC%E5%9B%9B%E9%9B%86-%E6%81%90%E9%BE%8D%E6%8E%A2%E9%9A%AA%E7%B3%BB%E5%88%97-%E5%8A%8D%E9%BE%8D%E5%A4%A7%E6%88%B0%E7%95%B0%E9%BE%8D-%E9%AA%A8%E6%9D%BF%E4%B9%8B%E8%AC%8E-%E5%B0%BE%E5%88%BA%E7%95%99%E4%B8%8B%E7%9A%84%E6%B4%9E%E5%92%8C%E5%8C%96%E7%9F%B3%E7%BF%85%E8%86%80%E8%A3%A1%E7%9A%84%E8%9F%B2%E9%B3%B4/id6829127315?i=1000802422546",
+   "guid": "cmwkcyuh201va01tubdhm01a9",
+   "date": "2026-11-17T07:17:31Z",
+   "ms": 790000,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b4/ac/90/b4ac90d6-3cba-5603-f6a2-50811ca5ef6b/mza_505910478609547830.jpg/600x600bb.jpg",
+   "description": "好奇號・恐龍時光大冒險第四集！小可和小博回到一億五千多萬年前的莫里森森林，遇見幾隻正在吃蕨類的劍龍。牠們背上兩排左右交錯的骨板到底做什麼用？科學家還在討論。時間儀表算出一件驚人的事：劍龍和暴龍相隔大約八千萬年，比暴龍和我們之間還要久！小博在泡泡裡錄影，泡泡只剩五分鐘，異龍就從旁邊經過……劍龍轉身甩出尾刺。這不是編出來的：美國猶他州找到的一塊異龍尾巴骨頭上，真的有一個跟劍龍尾刺對得上的洞。透骨鏡照出恐龍線索第 4 號。晚上，新法寶古聲盒第一次播放：科學家從化石翅膀重建出一億六千五百萬年前的蟲鳴。 ==> https://科學好好聽.app"
+  },
+  {
+   "title": "〈第三集｜恐龍探險系列｜差點被腕龍踩扁！骨頭裡有空氣的長脖子和梁龍甩尾之謎〉",
+   "url": "https://podcasts.apple.com/tw/podcast/%E7%AC%AC%E4%B8%89%E9%9B%86-%E6%81%90%E9%BE%8D%E6%8E%A2%E9%9A%AA%E7%B3%BB%E5%88%97-%E5%B7%AE%E9%BB%9E%E8%A2%AB%E8%85%95%E9%BE%8D%E8%B8%A9%E6%89%81-%E9%AA%A8%E9%A0%AD%E8%A3%A1%E6%9C%89%E7%A9%BA%E6%B0%A3%E7%9A%84%E9%95%B7%E8%84%96%E5%AD%90%E5%92%8C%E6%A2%81%E9%BE%8D%E7%94%A9%E5%B0%BE%E4%B9%8B%E8%AC%8E/id6829127315?i=1000801833045",
+   "guid": "cmwepcyrc007o01u32tg84644",
+   "date": "2026-11-14T02:11:45Z",
+   "ms": 803000,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9a/ba/db/9abadb66-9504-505f-9443-561cf8dd8916/mza_3012234167227434786.jpg/600x600bb.jpg",
+   "description": "好奇號・恐龍時光大冒險第三集！時間亂流把好奇號甩到一億五千萬年前，好奇號就降落在一隻腕龍的兩隻前腳中間，隱形泡泡也擋不住牠的大腳，只能緊急升空！小可和小博打開比大小投影機，發現腕龍的頭比三層樓還高，體重大約三十噸。蜻蜻偵察機第一次出動，拍到腕龍吃葉子完全不咀嚼。透骨鏡則照出長脖子的祕密：脊椎骨裡有空氣，連著氣囊，鳥也有氣囊。接著一隻梁龍甩著長尾巴走過來，蜻蜻差點被掃到。梁龍的尾巴甩得出「啪」的一聲嗎？這條長尾巴到底拿來做什麼？最後，泥地上出現新鮮的三趾大腳印，步幅越來越大……牠可能在加速！ ==> https://科學好好聽.app"
+  },
+  {
+   "title": "〈第十二集｜太陽系系列｜好奇號特別任務：追彗星！〉",
+   "url": "https://podcasts.apple.com/tw/podcast/%E7%AC%AC%E5%8D%81%E4%BA%8C%E9%9B%86-%E5%A4%AA%E9%99%BD%E7%B3%BB%E7%B3%BB%E5%88%97-%E5%A5%BD%E5%A5%87%E8%99%9F%E7%89%B9%E5%88%A5%E4%BB%BB%E5%8B%99-%E8%BF%BD%E5%BD%97%E6%98%9F/id6829127315?i=1000800240804",
+   "guid": "cmw4s7xr5000q01q89rxb9ica",
+   "date": "2026-11-06T12:02:03Z",
+   "ms": 841000,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/86/bd/23/86bd2394-84c4-7ad5-c2b4-6b9f7b2a5f95/mza_632312437988975597.jpg/600x600bb.jpg",
+   "description": "太陽系大冒險的特別任務：好奇號去追彗星！彗星聞起來竟然像臭雞蛋和馬廄？小可和小博降落在黑得像木炭的橡皮鴨彗星上，小博一跳差點飛進太空。跟著彗星靠近太陽，看它長出兩條方向不同的尾巴，再飛過土星軌道，追上一位從別的恆星飛來、可能比太陽系還老的外地客人。最後還有台灣發現的彗星！"
   }
  ],
  "rss": [
+  {
+   "guid": "cmx1wdfhj08au01vg7xphfz17",
+   "title": "〈第八集｜恐龍探險系列｜跟風神翼龍一起飛：穿過雷雨，被長嘴戳泡泡！〉",
+   "link": "https://open.firstory.fm/story/cmx1wdfhj08au01vg7xphfz17",
+   "pubDate": "Sun, 29 Nov 2026 13:53:00 GMT",
+   "audio": "https://m.cdn.firstory.me/track/cmvvmudw302dy01z7eo8vai9j/cmx1wdfhj08au01vg7xphfz17/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmvvmudw302dy01z7eo8vai9j%2Fcmx1wdfhj08av01vg647a6f70.mp3?v=1795960294950",
+   "duration": 725,
+   "episodeType": "full",
+   "artwork": "https://image.firstory-cdn.me/Image/cmvvmudw302dy01z7eo8vai9j/ha4be6ZN3amCdosDQBSEj.jpg",
+   "artworkIsEpisode": true,
+   "intro": "好奇號・恐龍時光大冒險第八集！好奇號切換成飛行模式，衝上大約六千七百萬年前、白堊紀晚期的美國德州天空，旁邊飛來一隻翅膀差不多跟小飛機一樣寬的風神翼龍，牠是地球上出現過最大的飛行動物之一。透骨鏡一照，牠的翅膀竟然是靠一根手指撐開的！雷雨雲突然衝過來，好奇號被上升氣流往上拋；降落河邊之後，小博躲在隱形泡泡裡拍照，結果被一張沒有牙齒的長嘴「咚！」戳個正著。風神翼龍怎麼起飛？謎題雷達響了。最後，恐龍線索第八號揭曉：會飛的動物，不一定是恐龍。"
+  },
   {
    "guid": "cmwxd3mun009101y9dhv07kpm",
    "title": "〈第七集｜恐龍探險系列｜海怪出沒注意：魚龍在海裡生小魚龍，滄龍咬住好奇號！〉",
@@ -413,6 +434,14 @@
  ],
  "spotify": [
   {
+   "title": "〈第八集｜恐龍探險系列｜跟風神翼龍一起飛：穿過雷雨，被長嘴戳泡泡！〉",
+   "url": "https://open.spotify.com/episode/1CwfOYzGls6tNzkJJjCuD0",
+   "date": "2026-11-29",
+   "ms": 725731,
+   "description": "好奇號・恐龍時光大冒險第八集！好奇號切換成飛行模式，衝上大約六千七百萬年前、白堊紀晚期的美國德州天空，旁邊飛來一隻翅膀差不多跟小飛機一樣寬的風神翼龍，牠是地球上出現過最大的飛行動物之一。透骨鏡一照，牠的翅膀竟然是靠一根手指撐開的！雷雨雲突然衝過來，好奇號被上升氣流往上拋；降落河邊之後，小博躲在隱形泡泡裡拍照，結果被一張沒有牙齒的長嘴「咚！」戳個正著。風神翼龍怎麼起飛？謎題雷達響了。最後，恐龍線索第八號揭曉：會飛的動物，不一定是恐龍。 ==> https://科學好好聽.app",
+   "artwork": "https://i.scdn.co/image/ab6765630000ba8abd45d9632ad7548d47827430"
+  },
+  {
    "title": "〈第七集｜恐龍探險系列｜海怪出沒注意：魚龍在海裡生小魚龍，滄龍咬住好奇號！〉",
    "url": "https://open.spotify.com/episode/4QQ6dpYpnPWMglE6i6QvUI",
    "date": "2026-11-26",
@@ -566,10 +595,10 @@
   }
  ],
  "log": [
-  "好奇號 Apple Lookup：科學好好聽：好奇號・宇宙大冒險，共 19 集，拿到 19 集；RSS https://feed.firstory.me/rss/user/cmvvmudw302dy01z7eo8vai9j",
+  "好奇號 Apple Lookup：科學好好聽：好奇號・宇宙大冒險，共 20 集，拿到 17 集；RSS https://feed.firstory.me/rss/user/cmvvmudw302dy01z7eo8vai9j",
   "好奇號 Apple 另一個編號 6829127315：科學好好聽：好奇號・宇宙大冒險，共 19 集，拿到 19 集；RSS https://feed.firstory.me/rss/user/cmvvmudw302dy01z7eo8vai9j",
   "好奇號 Apple 網頁 API 失敗：HTTP Error 404: Not Found",
-  "好奇號 RSS：19 集",
-  "好奇號 Spotify：節目 2DX3Emz7cUofgW5kjZN5mc，19 集"
+  "好奇號 RSS：20 集",
+  "好奇號 Spotify：節目 2DX3Emz7cUofgW5kjZN5mc，20 集"
  ]
 }
