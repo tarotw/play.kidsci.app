@@ -1827,5 +1827,16 @@
    "117",
    "118"
   ]
+ },
+ {
+  "id": "B19",
+  "slug": "titanoboa",
+  "title": "泰坦巨蟒：比公車還長的化石溫度計",
+  "question": "六千萬年前有一條比公車還長的蛇。科學家只拿到幾節脊椎骨，怎麼知道牠有多長，還算出那時候的熱帶有多熱？",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/titanoboa/",
+  "episodes": [
+   "s63"
+  ]
  }
 ]
