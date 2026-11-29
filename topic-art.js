@@ -52,6 +52,14 @@ const sea = (label, kind) => {
 };
 
 export const TOPIC_ART = {
+ 'animal:pterosaur':icon('風神翼龍','一根手指撐開的寬翼膜、沒有牙齒的長嘴與頭冠',[
+ path('M4 58Q34 40 60 64L68 64Q94 40 124 58Q102 74 76 82L52 82Q26 74 4 58Z','#9a86c2'),
+ line('M4 58Q34 40 60 64M124 58Q94 40 68 64','#5d4a86',4),
+ oval(64,76,9,13,'#b6a6d6'),line('M64 64Q62 52 60 42','#b6a6d6',6),
+ path('M60 30L38 18L56 40Z','#e07a5f'),
+ path('M54 34Q62 28 72 34L118 44L72 46Q60 48 54 40Z','#f2c66d'),
+ oval(64,37,2.6,2.6,ink,'none'),line('M60 88l-5 11m13-11 5 11')
+ ]),
  'animal:capybara':mammal('水豚','capybara'), 'animal:wombat':mammal('袋熊','wombat'), 'animal:meerkat':mammal('狐獴','meerkat'), 'animal:hyena':mammal('斑點鬣狗','hyena'), 'animal:okapi':icon('霍加狓','長耳、短角、棕色身軀與白色後腿條紋',[
  path('M26 59Q54 48 85 62L98 54L101 65L92 74V117H81V83L56 84V116H44V83L28 81Z','#684733'),
  path('M25 69L17 35L31 30L44 68Z','#684733'),oval(22,33,15,23,'#684733'),

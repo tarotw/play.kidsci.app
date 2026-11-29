@@ -1308,6 +1308,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "icon": "animal:mosasaur",
     "subject": "魚龍、蛇頸龍與滄龍等海生爬行類"
   },
+  "hd8": {
+    "title": "跟風神翼龍一起飛：穿過雷雨，被長嘴戳泡泡！",
+    "contentKey": "218:2d8c1643",
+    "icon": "animal:pterosaur",
+    "subject": "風神翼龍（白堊紀晚期的巨大翼龍）"
+  },
   "hs1": {
     "title": "好奇號發射！從太空看我們的藍色彈珠——地球",
     "contentKey": "104:634509d8",
