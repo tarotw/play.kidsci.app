@@ -49,6 +49,7 @@
 - 不管是這個網站還是互動實驗室（`tarotw/lab.kidsci.app`，lab.kidsci.app），**新增或重做任何頁面都要有自己的分享圖**（1200×630，`og:image` 加寬高、`twitter:card=summary_large_image`）；只放小標誌不算。
 - 這個網站：首頁用 `assets/og-cover.jpg`（`tools/og/make_og.mjs`），單集頁和島頁由 `build_seo.py` 自動帶封面，新增其他種類的頁面時要自己補。
 - 實驗室：`node tools/og/make_og.mjs <資料夾>` 產生 `<資料夾>/og.jpg`，做法和新增實驗的步驟寫在那個專案的 `CLAUDE.md`。
+- 實驗室的改版是分批做的，計劃和進度在實驗室專案的 `PLAN.md`（使用者會說「做第 N 批」）。
 
 ## 其他常用
 - 本機看網站：`python3 -m http.server 8000`（從專案根目錄）。測試 3D 要用 SwiftShader 的 headless chromium（`--use-angle=swiftshader --enable-unsafe-swiftshader`）。
