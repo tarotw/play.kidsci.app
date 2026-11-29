@@ -1838,5 +1838,17 @@
   "episodes": [
    "s63"
   ]
+ },
+ {
+  "id": "K20",
+  "slug": "orbitlife",
+  "title": "太空站過一天，衛星住幾樓？",
+  "question": "在太空站裡，移動、喝水、洗頭、上廁所和睡覺全都不一樣！先幫太空人過完一天，再把衛星送到對的高度，最後幫太空站閃開太空垃圾！",
+  "topic": "space",
+  "url": "https://lab.kidsci.app/orbitlife/",
+  "episodes": [
+   "114",
+   "113"
+  ]
  }
 ]

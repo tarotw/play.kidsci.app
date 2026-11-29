@@ -1647,7 +1647,14 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/a2/dd/7ba2dd7d-7eb1-bdf4-f427-c2a36d6042e2/mza_10563546259402890401.jpg/600x600bb.jpg",
    "intro": "小朋友，你想過要去外太空探險嗎？但是在那邊不能呼吸、又冷又熱，該怎麼辦呢？別擔心，聰明的科學家派出了「機器人探險家」當先鋒！今天我們要跟著航海家號去送「黃金唱片」給外星人，還要看看火星探測車怎麼在紅色的土地上趴趴走，最後還要教你怎麼用隱形的「X 射線」看穿宇宙的祕密喔！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "K20",
+     "title": "太空站過一天，衛星住幾樓？",
+     "question": "在太空站裡，移動、喝水、洗頭、上廁所和睡覺全都不一樣！先幫太空人過完一天，再把衛星送到對的高度，最後幫太空站閃開太空垃圾！",
+     "url": "https://lab.kidsci.app/orbitlife/"
+    }
+   ],
    "artworkLocal": "assets/episode-covers/8a3b56bc09d6e8b5b79c.jpg"
   },
   {
@@ -1665,7 +1672,14 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/87/a3/e9/87a3e9bd-8ea6-ee0d-b713-41bc89c756f2/mza_4865259309635466793.jpg/600x600bb.jpg",
    "intro": "如果你去太空旅行一年，回來居然會長高 5 公分？而且在那邊居然不能隨便用水洗頭！這到底是怎麼回事？今天我們要來揭開太空站裡的神祕生活，看看人造衛星是怎麼幫我們定位導航的，還要一起想辦法解決「太空垃圾」的大麻煩喔！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "K20",
+     "title": "太空站過一天，衛星住幾樓？",
+     "question": "在太空站裡，移動、喝水、洗頭、上廁所和睡覺全都不一樣！先幫太空人過完一天，再把衛星送到對的高度，最後幫太空站閃開太空垃圾！",
+     "url": "https://lab.kidsci.app/orbitlife/"
+    }
+   ],
    "artworkLocal": "assets/episode-covers/7b3620f93c02cee4acc1.jpg"
   },
   {
