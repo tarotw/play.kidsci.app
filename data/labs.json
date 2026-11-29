@@ -1803,5 +1803,17 @@
   "episodes": [
    "c39"
   ]
+ },
+ {
+  "id": "B18",
+  "slug": "kingcrab",
+  "title": "帝王蟹偵探：假螃蟹與消失的雪蟹",
+  "question": "帝王蟹只看得到 8 隻腳，肚子還歪一邊——牠真的是螃蟹嗎？當偵探找線索、幫牠脫殼長大，再到白令海查出上百億隻雪蟹去哪裡了！",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/kingcrab/",
+  "episodes": [
+   "c35",
+   "c36"
+  ]
  }
 ]

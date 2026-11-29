@@ -500,7 +500,14 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/94/bd/60/94bd600b-5f4d-913e-2d4b-e3bcfa7e6888/mza_918398850738079688.jpg/600x600bb.jpg",
    "intro": "餐桌上最威風的帝王蟹，竟然不是真正的螃蟹？牠外面只有 8 隻腳，另外 2 隻迷你小腳偷偷藏在鰓裡當「牙刷」！牠的祖先是背著螺殼的寄居蟹，身上流著淡藍色的血，每次長大還得把八條長腿從舊殼裡硬拔出來！快跟小可和小博一起潛進北極深海，揭開「假螃蟹」的身世大秘密！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B18",
+     "title": "帝王蟹偵探：假螃蟹與消失的雪蟹",
+     "question": "帝王蟹只看得到 8 隻腳，肚子還歪一邊——牠真的是螃蟹嗎？當偵探找線索、幫牠脫殼長大，再到白令海查出上百億隻雪蟹去哪裡了！",
+     "url": "https://lab.kidsci.app/kingcrab/"
+    }
+   ],
    "artworkLocal": "assets/episode-covers/203fd38a4d34d3527b8c.jpg"
   },
   {
@@ -517,7 +524,14 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/50/94/47/5094474c-ad6a-4b21-cf87-b732b4de2819/ef29df01-52db-444c-9846-ef82fdc23158.jpg/600x600bb.jpg",
    "intro": "小可和小博這次直接登上白令海的捕蟹船！三層樓高的巨浪、幾秒鐘就結冰的甲板、比雙人床還大的幾百公斤鋼鐵蟹籠在半空中晃來晃去……為什麼捕帝王蟹是全世界最危險的工作之一？還有，白令海竟然有大約一百億隻雪蟹消失了，牠們到底去哪裡了？快跟著兩位探險家一起出海破案！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B18",
+     "title": "帝王蟹偵探：假螃蟹與消失的雪蟹",
+     "question": "帝王蟹只看得到 8 隻腳，肚子還歪一邊——牠真的是螃蟹嗎？當偵探找線索、幫牠脫殼長大，再到白令海查出上百億隻雪蟹去哪裡了！",
+     "url": "https://lab.kidsci.app/kingcrab/"
+    }
+   ],
    "artworkLocal": "assets/episode-covers/55edd5cfb68b512196ad.jpg"
   },
   {
