@@ -559,7 +559,14 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a9/9d/60/a99d6018-cb24-ee53-0a3b-0a4e8e85844d/mza_9833213603127423600.jpg/600x600bb.jpg",
    "intro": "你知道嗎？地球從今年 4 月開始，偷偷多了一顆「迷你月亮」！它只有一個大人那麼高，一直到 8 月才被匈牙利的天文學家發現。大家還懷疑它是不是太空垃圾，最後靠「太陽光的推力」才破案：它是一顆真正的小石頭。可是它只是來作客，12 月左右就要離開地球，回去繞太陽了。快來聽聽這場太空偵探故事，還有曾經被抓包的「假月亮」火箭殼！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "K17",
+     "title": "迷你月亮偵探：石頭還是火箭殼？",
+     "question": "地球偷偷多了一顆迷你月亮！它是真的小石頭，還是被陽光推著走的空火箭殼？當一次太空偵探，再看它被地球抓住、繞圈圈、說再見。",
+     "url": "https://lab.kidsci.app/minimoon/"
+    }
+   ],
    "artworkLocal": "assets/episode-covers/3fda3b27277afc6bf8b2.jpg"
   },
   {
@@ -1680,7 +1687,14 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/d2/5b/3bd25b0c-a3b4-5390-4b05-745c62370d84/mza_4155502038925723914.jpg/600x600bb.jpg",
    "intro": "小朋友，如果你的眼睛可以看穿牆壁，或者像蝙蝠一樣聽到遠方的聲音，那會是什麼感覺？天文學家就有這種超能力喔！他們利用厲害的太空望遠鏡，可以看到肉眼看不到的 X 射線和紅外線。今天我們要一起去觀察 400 年前的一場大爆炸，看看這場宇宙煙火秀留下的「熱呼呼」祕密！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "K18",
+     "title": "星光偵探：看見看不見的宇宙",
+     "question": "宇宙裡有眼睛看不見的光，而且每一道星光都是從過去寄來的信。戴上四副宇宙眼鏡找出藏起來的東西，再用北斗七星找北極星、打開星星的時光膠囊！",
+     "url": "https://lab.kidsci.app/starlight/"
+    }
+   ],
    "artworkLocal": "assets/episode-covers/a4737460ab3062aea3ac.jpg"
   },
   {
@@ -1734,7 +1748,14 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e2/78/9d/e2789d65-9fdc-30ff-fb1f-b5d6fcc13849/mza_15109105126403926297.jpg/600x600bb.jpg",
    "intro": "看星星其實就是看「過去」！就算是離我們最近的比鄰星，它的光也要跑四年多才能到你眼睛裡喔！今天我們要化身小小天文史學家，從古代會數石頭計時的人類，一路看到要把望遠鏡搬上外太空的現代科學家。快跟著科學隊長一起打開宇宙的時光膠囊吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "K18",
+     "title": "星光偵探：看見看不見的宇宙",
+     "question": "宇宙裡有眼睛看不見的光，而且每一道星光都是從過去寄來的信。戴上四副宇宙眼鏡找出藏起來的東西，再用北斗七星找北極星、打開星星的時光膠囊！",
+     "url": "https://lab.kidsci.app/starlight/"
+    }
+   ],
    "artworkLocal": "assets/episode-covers/2b266d6f37e79b3ed625.jpg"
   },
   {
@@ -1752,7 +1773,14 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bd/3b/1f/bd3b1f03-174d-92a6-e429-a4c3a6af4906/mza_5739446373746065190.jpg/600x600bb.jpg",
    "intro": "即使你的眼睛看不見，宇宙中其實充滿了 X 射線和紅外線的「隱形顏色」喔！今天我們要化身宇宙小偵探，用反射式跟折射式望遠鏡這兩大門派的武功，去看 250 萬光年外的仙女座，還要教你怎麼用北斗七星找到那顆永遠不動的北極星！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "K18",
+     "title": "星光偵探：看見看不見的宇宙",
+     "question": "宇宙裡有眼睛看不見的光，而且每一道星光都是從過去寄來的信。戴上四副宇宙眼鏡找出藏起來的東西，再用北斗七星找北極星、打開星星的時光膠囊！",
+     "url": "https://lab.kidsci.app/starlight/"
+    }
+   ],
    "artworkLocal": "assets/episode-covers/cd4a584643f8c31be90e.jpg"
   },
   {

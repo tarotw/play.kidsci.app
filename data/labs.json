@@ -1779,5 +1779,29 @@
   "episodes": [
    "c37"
   ]
+ },
+ {
+  "id": "K18",
+  "slug": "starlight",
+  "title": "星光偵探：看見看不見的宇宙",
+  "question": "宇宙裡有眼睛看不見的光，而且每一道星光都是從過去寄來的信。戴上四副宇宙眼鏡找出藏起來的東西，再用北斗七星找北極星、打開星星的時光膠囊！",
+  "topic": "space",
+  "url": "https://lab.kidsci.app/starlight/",
+  "episodes": [
+   "116",
+   "119",
+   "120"
+  ]
+ },
+ {
+  "id": "K17",
+  "slug": "minimoon",
+  "title": "迷你月亮偵探：石頭還是火箭殼？",
+  "question": "地球偷偷多了一顆迷你月亮！它是真的小石頭，還是被陽光推著走的空火箭殼？當一次太空偵探，再看它被地球抓住、繞圈圈、說再見。",
+  "topic": "space",
+  "url": "https://lab.kidsci.app/minimoon/",
+  "episodes": [
+   "c39"
+  ]
  }
 ]
