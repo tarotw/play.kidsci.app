@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T04:30:38Z",
+ "generated": "2026-11-30T13:38:47Z",
  "firstory": {
   "https://open.firstory.fm/story/cmdpx4cur00cq01xld19aha50": {
    "spotify": "https://open.spotify.com/episode/3LeJFdsCDBCpJGKXBftJ8v",
@@ -734,7 +734,7 @@
  },
  "apple": {
   "show": "https://podcasts.apple.com/tw/podcast/%E7%A7%91%E5%AD%B8%E5%A5%BD%E5%A5%BD%E8%81%BD/id1812447277",
-  "total": 227,
+  "total": 229,
   "episodes": [
    {
     "title": "〈登月大冒險：阿波羅 11 號、史上最強火箭與人類的一大步｜EP.117〉",
@@ -2985,6 +2985,15 @@
     "intro": "海邊石頭上成群像迷你火山的藤壺，竟然不是貝殼，而是蝦子和螃蟹的親戚！牠一輩子把頭黏在石頭上倒立，用腳把食物撈進嘴巴。牠的寶寶只有一次選家的機會；牠的超強水下膠水讓科學家做出止血膠；牠的親戚蟹奴能讓公螃蟹當保母；達爾文為了牠研究了整整八年；牠的殼甚至記下了失蹤飛機零件漂過的海水溫度！一起來認識這位倒立吃飯的海邊怪咖吧！",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/f2/13/98/f213982b-e2a5-7388-07c5-fd64bc15a470/50afac20-9953-4cb5-8315-85413025eed7.jpg/600x600bb.jpg",
     "sub": true
+   },
+   {
+    "title": "〈預告影片｜潛入火山肚子裡！大碗公湖與噴水鬧鐘〉",
+    "url": "https://podcasts.apple.com/tw/podcast/%E9%A0%90%E5%91%8A%E5%BD%B1%E7%89%87-%E6%BD%9B%E5%85%A5%E7%81%AB%E5%B1%B1%E8%82%9A%E5%AD%90%E8%A3%A1-%E5%A4%A7%E7%A2%97%E5%85%AC%E6%B9%96%E8%88%87%E5%99%B4%E6%B0%B4%E9%AC%A7%E9%90%98/id1812447277?i=1000804843218",
+    "guid": "cmx2w1zh201ey01tqgggd4av1",
+    "date": "2026-11-30T10:47:15Z",
+    "ms": 82000,
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6a/df/a5/6adfa53e-aca2-8c63-f537-6b20f13cb3d1/mza_5128198023511956467.jpg/600x600bb.jpg",
+    "sub": false
    }
   ],
   "searched": {
@@ -3060,6 +3069,11 @@
   "show": "https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv",
   "source": "api",
   "episodes": [
+   {
+    "title": "〈預告影片｜潛入火山肚子裡！大碗公湖與噴水鬧鐘〉",
+    "url": "https://open.spotify.com/episode/2sG8ZhEIAE1gOaUxF3n9CB",
+    "date": "2026-11-30"
+   },
    {
     "title": "〈倒立吃飯的海邊小火山：藤壺的驚奇一生｜VIP.65〉",
     "url": "https://open.spotify.com/episode/6GaxGfqFIhJOjrMXYZ4weR",
@@ -4229,10 +4243,10 @@
  },
  "log": [
   "Firstory 單集頁：這次看了 0 頁；146 集裡有 Spotify 連結 146 集、Apple 連結 89 集",
-  "Apple：節目共 227 集；Lookup 拿到 149 集",
-  "Apple 網頁：全部 225 集，其中訂閱者專屬 73 集",
-  "Apple：一集一集搜尋 0 集；全部共 226 集（之前 226 集）",
+  "Apple：節目共 229 集；Lookup 拿到 150 集",
+  "Apple 網頁：全部 226 集，其中訂閱者專屬 73 集",
+  "Apple：一集一集搜尋 0 集；全部共 227 集（之前 226 集）",
   "Spotify 節目 ID：1eyISRdcgDTwZqIqrP1qKv",
-  "Spotify API：233 集"
+  "Spotify API：234 集"
  ]
 }
