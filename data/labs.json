@@ -1921,5 +1921,17 @@
    "69"
   ],
   "game": true
+ },
+ {
+  "id": "I10",
+  "slug": "faraday",
+  "title": "法拉第的發電魔術",
+  "question": "把磁鐵在線圈裡推進、拉出，燈泡就亮了！搖得越快、線圈越多圈，電就越多，可是太大力會燒斷保險絲。再讓電變成磁鐵，開一台想吸就吸、想放就放的廢鐵起重機！",
+  "topic": "physics",
+  "url": "https://lab.kidsci.app/faraday/",
+  "episodes": [
+   "70"
+  ],
+  "game": true
  }
 ]
