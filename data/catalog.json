@@ -4171,7 +4171,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/46/30/19/4630190b-1327-cb8c-b18c-223510fac7a2/mza_1335615382068865560.jpg/600x600bb.jpg",
    "intro": "為什麼磁鐵有時候會緊緊抱在一起，有時候卻像吵架一樣拼命推開對方？你知道我們踩著的地球，其實是一顆巨大的懶骨頭磁鐵嗎？這集我們要去活捉生活中的神祕磁力，看它如何變成保護地球的「金鐘罩」，還要看看時速 500 公里的磁浮列車，是怎麼靠著「互相討厭」在軌道上飛起來的！快跟著浩奇博士，一起進入這場吸力十足的超能力大冒險！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I09",
+     "title": "磁鐵的隱形手",
+     "question": "磁鐵不用碰到東西，就能吸、也能推！拖著磁鐵、翻面換 N 極和 S 極，把鐵珠和磁鐵球送回家、讓磁浮列車衝上時速 500 公里，再自己做一個會找北方的指南針。",
+     "url": "https://lab.kidsci.app/compass/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/7364babb41db3a5c8e2c.jpg"
   },
   {
@@ -4251,7 +4259,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/eb/f2/55/ebf255ae-2ca7-6f6a-79df-ffa5f5797653/mza_8347594800816746382.jpg/600x600bb.jpg",
    "intro": "為什麼磁鐵只吸鐵釘，卻不理會鋁罐和銅板？為什麼指南針永遠知道北方在哪裡？這集我們要縮小變成原子大小，鑽進磁鐵裡面，看一群叫做「電子」的小舞者如何跳出整齊的舞步來產生磁力！還要揭開地球磁場的祕密，看它是如何引導古代探險家發現新大陸的。快拿好你的羅盤，跟好奇博士一起航向磁力大海吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I09",
+     "title": "磁鐵的隱形手",
+     "question": "磁鐵不用碰到東西，就能吸、也能推！拖著磁鐵、翻面換 N 極和 S 極，把鐵珠和磁鐵球送回家、讓磁浮列車衝上時速 500 公里，再自己做一個會找北方的指南針。",
+     "url": "https://lab.kidsci.app/compass/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/e51d16ef5d3b1e880ee8.jpg"
   },
   {
