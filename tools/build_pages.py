@@ -149,13 +149,14 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
                         "url": curiosity.get("apple") or "https://podcasts.apple.com/tw/podcast/id6829081115"}
     urls: list[tuple[str, str]] = []
     keep_ep, keep_isle = set(), set()
+    n_sub = sum(1 for eps in per for e in eps if e["state"] == "subscriber")  # 訂閱收聽的集數（單集頁用來吸引訂閱）
 
     def day(dt: datetime | None) -> str:
         return dt.strftime("%Y-%m-%d") if dt else ""
 
     def ep_item(e: dict, show_intro: bool = True) -> str:
         icon = emoji_icon(icons, e["code"])
-        vip = ' <span class="tag vip">👑 VIP</span>' if e["state"] == "subscriber" else ""
+        vip = ' <span class="tag vip">👑 訂閱收聽</span>' if e["state"] == "subscriber" else ' <span class="tag">▶ 免費聽</span>'
         vip += ' <span class="tag">🚀 好奇號</span>' if e.get("show") == "curiosity" else ""
         intro = f"<p>{esc(e['intro'])}</p>" if show_intro and e.get("intro") else ""
         return f'<li><a href="/ep/{e["code"]}/">{esc((icon + " ") if icon else "")}{esc(clean(e["title"]))}</a>{vip}{intro}</li>'
@@ -172,15 +173,16 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
             intro = e.get("intro") or ""
             cover = f"/{e['artworkLocal']}" if e.get("artworkLocal") else "/assets/logo-square.jpg"
             meta = [dt.strftime("%Y/%-m/%-d") if dt else "", f"{round(listen['duration'] / 60)} 分鐘" if listen.get("duration") else ""]
-            tags = '<span class="tag vip">👑 VIP 訂閱集數</span>' if vip else '<span class="tag">▶ 免費收聽</span>'
+            tags = '<span class="tag vip">👑 訂閱收聽</span>' if vip else '<span class="tag">▶ 免費聽</span>'
             from_curiosity = e.get("show") == "curiosity"
             if from_curiosity:
                 tags = f'<span class="tag">🚀 好奇號・宇宙大冒險{esc("・" + e["series"]) if e.get("series") else ""}</span>' + tags
             embed = apple_embed(listen.get("apple")) if not vip else None
             player = (f'<iframe title="用 Apple Podcasts 收聽：{esc(title)}" src="{esc(embed)}" loading="lazy" allow="autoplay *; encrypted-media *; clipboard-write" '
                       'sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"></iframe>') if embed else ""
-            buttons = "".join(f'<a class="btn" href="{esc(listen[k])}" rel="noopener">{label}</a>' for k, label in (("apple", "🍎 Apple Podcasts"), ("spotify", "🟢 Spotify")) if listen.get(k))
-            how = "訂閱後就能在 App 裡收聽這一集。" if vip else "直接在這裡播放，或到 App 按「追蹤」，新的一集就會自己出現。"
+            buttons = "".join(f'<a class="btn" href="{esc(listen[k])}" rel="noopener">{label}{" 訂閱收聽" if vip else ""}</a>' for k, label in (("apple", "🍎 Apple Podcasts"), ("spotify", "🟢 Spotify")) if listen.get(k))
+            how = (f"👑 這一集是訂閱收聽：在 Apple Podcasts 或 Spotify 訂閱「{name}」，就能聽完整集，還能解鎖全部 {n_sub} 集訂閱收聽的故事。" if vip
+                   else "▶ 免費聽！直接在這裡播放，或到 App 按「追蹤」，新的一集就會自己出現。")
             games = (f'<section class="card"><h2>🎮 聽完來玩實驗遊戲</h2><p class="meta">闖關、收集、破案！動手玩，就知道故事裡的科學是怎麼回事。</p><div class="buttons">'
                      + "".join(f'<a class="btn go" href="{esc(lab["url"])}">🎮 {esc(lab["title"])}</a>' for lab in e.get("labs") or [] if lab.get("game"))
                      + '</div></section>\n') if any(lab.get("game") for lab in e.get("labs") or []) else ""

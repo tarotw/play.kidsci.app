@@ -213,7 +213,7 @@ function updateChip(n) {
   const orb = n.kind === 'root' ? '<img src="assets/logo-square.jpg" alt="">' : `<span class="em">${iconMarkup(n.emoji)}</span>`;
   const name = front ? '？' : n.kind === 'leaf' ? n.name.replace(/[（(].*$/, '').slice(0, 14) : n.name;
   b.innerHTML = `<span class="orb"${progress != null ? ` style="--p:${progress}"` : ''}>${orb}${front ? '<span class="q">?</span>' : ''}${ear ? '<span class="mk">👂</span>' : seen ? '<span class="mk ok">✓</span>' : ''}</span><span class="nm">${esc(name)}</span>`;
-  b.setAttribute('aria-label', front ? `還沒打開的地方（${n.kind === 'leaf' ? '一個故事' : n.name}）` : n.kind === 'leaf' ? `${n.name}（${n.state === 'subscriber' ? 'VIP' : n.state === 'unreleased' ? '即將登場' : '公開'}）` : n.name);
+  b.setAttribute('aria-label', front ? `還沒打開的地方（${n.kind === 'leaf' ? '一個故事' : n.name}）` : n.kind === 'leaf' ? `${n.name}（${n.state === 'subscriber' ? '訂閱收聽' : n.state === 'unreleased' ? '即將登場' : '免費聽'}）` : n.name);
 }
 function branchProgress(n) {
   const all = [];

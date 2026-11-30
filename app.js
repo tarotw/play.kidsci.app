@@ -165,7 +165,7 @@ function sceneTitle() {
     const l = world.levels.find((x) => x.id === view.id);
     return [`${String(l.n).padStart(2, '0')} ${l.name}${l.start ? '・你在這裡' : ''}`, `大約 ${l.scale}`];
   }
-  if (view.kind === 'studio') return ['🎙️ 錄音室', '出發點：特別節目、新訊號、VIP 介紹'];
+  if (view.kind === 'studio') return ['🎙️ 錄音室', '出發點：特別節目、新訊號、訂閱收聽介紹'];
   if (view.kind === 'era') return ['⏳ 時光機', '沿著時間河，從宇宙誕生到現在'];
   return ['✨ 法則航道', '同一個法則，穿過每一格'];
 }

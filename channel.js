@@ -15,8 +15,8 @@ export const fill = (text, vars) => text.replace(/\{(\w+)\}/g, (_, k) => vars[k]
 export const pick = (list) => list[Math.floor(Math.random() * list.length)];
 
 export function stateBadge(e) {
-  if (e.state === 'subscriber') return '<span class="badge vip">👑 VIP</span>';
-  return '<span class="badge can">▶ 可以聽</span>';
+  if (e.state === 'subscriber') return '<span class="badge vip">👑 訂閱收聽</span>';
+  return '<span class="badge can">▶ 免費聽</span>';
 }
 
 /**
@@ -52,7 +52,9 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
     const listen = e.listen || {};
     // 收聽：Apple Podcasts、Spotify（點一下就在新分頁打開）
     const platform = (url, icon, name, cls) => (url ? `<a class="btn pf ${cls}" href="${esc(url)}" target="_blank" rel="noopener" data-ear="${esc(code)}">${icon} ${esc(name)}</a>` : '');
-    const pf = platform(listen.apple, '🍎', 'Apple Podcasts', 'apple') + platform(listen.spotify, '🟢', 'Spotify', 'spotify');
+    // 訂閱收聽的集數：按鈕直接寫「訂閱收聽」，讓大人知道訂閱就能聽
+    const sub = e.state === 'subscriber' ? ' 訂閱收聽' : '';
+    const pf = platform(listen.apple, '🍎', 'Apple Podcasts' + sub, 'apple') + platform(listen.spotify, '🟢', 'Spotify' + sub, 'spotify');
     // 免費的集數：卡片裡直接放 Apple Podcasts 的播放器（音檔從 Firstory 播，算進 Firstory 的下載數）
     const embedUrl = e.state === 'public' ? appleEmbed(listen.apple) : null;
     podcastUrl = embedUrl;
@@ -60,7 +62,9 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
     podcastArtwork = episodeArtwork(e);
     artworkSources = episodeArtworkSources(e);
     const embed = embedUrl ? '<div class="embed" data-podcast-host></div>' : '';
-    const cap = embedUrl ? '📱 到 App 收聽，按「追蹤」新的一集就會自己出現' : '🎧 收聽這一集';
+    const cap = e.state === 'subscriber'
+      ? '👑 這一集是訂閱收聽：在 Apple Podcasts 或 Spotify 訂閱「科學好好聽」，就能聽完整集，還能解鎖所有訂閱集數'
+      : embedUrl ? '▶ 免費聽！直接按播放，或到 App 按「追蹤」，新的一集就會自己出現' : '▶ 免費聽：到 Apple Podcasts 或 Spotify 收聽';
     const platforms = pf ? `<div class="platforms" aria-label="收聽這一集"><span class="pf-cap">${cap}</span>${pf}</div>` : '';
     // 新版的實驗遊戲用橘色大按鈕；還沒重做的舊實驗維持原本的樣子
     const labs = e.labs.map((lab) => `<button class="btn ${lab.game ? 'game' : 'alt'}" type="button" data-lab="${esc(lab.url)}" data-lab-title="${esc(lab.title)}" data-code="${esc(code)}">${lab.game ? '🎮' : '🧪'} ${esc(lab.title)}</button>`).join('');

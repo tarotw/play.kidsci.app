@@ -55,7 +55,7 @@ function assign(defs, episodes) {
     const isle = out.find(({ def }) => def.sources.some((src) => match(src, e))) || out.find(({ def }) => def.id === startId);
     isle.eps.push({ ...e, icon: iconFor(e) });
   });
-  // 一般可以聽的先、再來是 VIP（清單裡的順序）
+  // 免費聽的先、再來是訂閱收聽（清單裡的順序）
   const order = { public: 0, subscriber: 1 };
   out.forEach((x) => x.eps.sort((a, b) => order[a.state] - order[b.state] || a.code.localeCompare(b.code, 'en', { numeric: true })));
   // 好好聽島（母島）：最新的幾集也在這裡「住」一份當推薦（pick），原本的島照樣有牠
@@ -100,10 +100,10 @@ function renderHud() {
   renderResidentEntrance(x);
   const seen = x.eps.filter((e) => stamps.seen.includes(e.code)).length;
   $('#isle-name').textContent = `${def.emoji} ${def.name}`;
-  // 島名下面：這座島的居民（按了打開名單），一眼看出幾個免費、幾個 VIP
+  // 島名下面：這座島的居民（按了打開名單），一眼看出幾個免費聽、幾個訂閱收聽
   const ct = (st) => x.eps.filter((e) => e.state === st).length;
   $('#people-count').textContent = def.id === startId ? `最新 ${x.eps.length} 集` : `${x.eps.length} 位居民`;
-  $('#people-legend').innerHTML = [[ct('public'), 'can', '▶ 可以聽'], [ct('subscriber'), 'vip', '👑 VIP']]
+  $('#people-legend').innerHTML = [[ct('public'), 'can', '▶ 免費聽'], [ct('subscriber'), 'vip', '👑 訂閱收聽']]
     .filter(([n]) => n).map(([n, cls, txt]) => `<span class="lg ${cls}">${txt} ${n}</span>`).join('') + (seen ? `<span class="lg-seen">✓ 拜訪過 ${seen}</span>` : '');
   $('#people-btn').setAttribute('aria-label', `看${def.name}的 ${x.eps.length} 位居民`);
   $('#people-btn').hidden = !x.eps.length;
@@ -151,7 +151,7 @@ function openPeople() {
     <p class="hero" aria-hidden="true">${def.emoji}</p>
     <h2 id="people-title">${esc(def.name)}${def.id === startId ? '的最新推薦' : '的居民'}</h2>
     <p class="hint">${def.id === startId ? `最新上架的 ${x.eps.length} 集故事，先到母島來打招呼；牠們也住在自己的島上。` : `${x.eps.length} 個故事住在這裡。`}</p>
-    <p class="legend"><span class="lg can">▶ 綠色：可以聽</span><span class="lg vip">👑 金色：VIP 訂閱集數</span></p>
+    <p class="legend"><span class="lg can">▶ 綠色：免費聽</span><span class="lg vip">👑 金色：訂閱收聽（在 App 訂閱就能聽）</span></p>
     <ul class="eps">${rows}</ul></div>`;
   $('#people').showModal();
 }
@@ -312,7 +312,7 @@ function bind() {
   });
   ['pointerdown', 'keydown', 'wheel'].forEach((t) => window.addEventListener(t, resetIdle, { passive: true }));
 }
-const LISTEN = { public: '▶ 免費收聽（Apple Podcasts、Spotify）', subscriber: '👑 VIP 訂閱集數' };
+const LISTEN = { public: '▶ 免費聽（Apple Podcasts、Spotify）', subscriber: '👑 訂閱收聽（Apple Podcasts、Spotify 訂閱就能聽）' };
 function showTip(code, x, y) {
   const tip = $('#isle-tip');
   if (!code || document.querySelector('dialog[open]')) { tip.hidden = true; return; }
