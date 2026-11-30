@@ -4741,7 +4741,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b0/19/53/b01953dc-4cc7-2d43-1714-c9e21e444c7c/mza_9333266241010299300.jpg/600x600bb.jpg",
    "intro": "小朋友們，你們知道每天按一下開關，燈就亮了，這背後藏著什麼秘密嗎？快跟著科學隊長和好奇博士，一起搭上想像力的飛船，來一場超級酷的電力大冒險，看看電力小精靈是怎麼從遙遠的發電廠，一路變身並搭上高速公路來到你家的喔！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I12",
+     "title": "電力小精靈大冒險",
+     "question": "按下開關燈就亮，電是從哪裡來的？當一次電網調度員，讓發電跟上全城的用電；再帶電力小精靈從發電廠升壓、降壓，平安回到你家！",
+     "url": "https://lab.kidsci.app/powertrip/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/c325710285522101eee3.jpg"
   },
   {
@@ -4759,7 +4767,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b1/b9/da/b1b9dad7-f1e4-ad9e-baa2-abe50c18c8e9/mza_15471858127947579276.jpg/600x600bb.jpg",
    "intro": "小朋友們，你們知道嗎？發電廠來的電力小精靈力量大得驚人，如果直接衝進你家，電器可是會嚇壞的！快跟著科學隊長和好奇博士，一起潛入電力小精靈的「秘密變裝基地」——變電所，看看他們是如何進行兩次大變身，最後變成溫柔的電力，安全地幫我們點亮電燈、看電視喔！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I12",
+     "title": "電力小精靈大冒險",
+     "question": "按下開關燈就亮，電是從哪裡來的？當一次電網調度員，讓發電跟上全城的用電；再帶電力小精靈從發電廠升壓、降壓，平安回到你家！",
+     "url": "https://lab.kidsci.app/powertrip/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/e4b3c37840dd3ee266e7.jpg"
   },
   {
