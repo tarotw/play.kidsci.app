@@ -1,6 +1,8 @@
 """每一集、每一座島各一個靜態頁面（ep/<代碼>/、isle/<島>/），給搜尋引擎收錄和分享用。
 
 宇宙島本身是 3D 畫布，?ch=代碼 的網址都指向首頁，搜尋引擎只會收首頁。
+回到 3D 的按鈕用 /#ch=代碼、/#isle=島（# 後面搜尋引擎不當成另一個網址，不會浪費檢索；
+index.html 開頭的小程式會把它換回 ?ch=／?isle=，宇宙島照舊運作）。
 這裡替每一集產生一頁真的 HTML：標題、隊長介紹、封面、住在哪座島、Apple／Spotify 按鈕
 （免費集數加 Apple 內嵌播放器），再用按鈕回到 3D 的宇宙島。由 build_seo.py 呼叫，
 跟著每天的目錄更新一起重建；頁面裡不放當天日期，內容沒變就不會產生差異。
@@ -129,7 +131,7 @@ def page(*, title: str, desc: str, url: str, image: str, image_alt: str, ld: lis
 <header><a href="/" aria-label="科學好好聽-宇宙島首頁"><img src="/assets/logo-banner.png" alt="科學好好聽" width="210" height="84"></a>
 <a class="btn alt" href="/">🚀 打開宇宙島</a></header>
 {body}
-<footer>《科學好好聽》是給 4 到 12 歲孩子聽的科普 Podcast。在 <a href="https://podcasts.apple.com/tw/podcast/id1812447277">Apple Podcasts</a>、<a href="https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv">Spotify</a> 都能收聽。<br><a href="/">科學好好聽-宇宙島</a>：每一集故事都是住在浮空島上的小居民。</footer>
+<footer>《科學好好聽》是給 4 到 12 歲孩子聽的科普 Podcast。在 <a href="https://podcasts.apple.com/tw/podcast/id1812447277">Apple Podcasts</a>、<a href="https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv">Spotify</a> 都能收聽。<br><a href="/">科學好好聽-宇宙島</a>：每一集故事都是住在浮空島上的小居民。聽完到 <a href="https://lab.kidsci.app/">科學好好聽 實驗遊戲</a> 動手玩科學。</footer>
 </div>
 </body>
 </html>
@@ -197,7 +199,7 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
 <section class="card"><div class="captain"><img src="/assets/avatar-captain.png" alt="科學隊長" width="56" height="56"><div><p class="label">科學隊長的小介紹</p><p>{esc(intro)}</p></div></div></section>
 <section class="card"><h2>🎧 收聽這一集</h2><p class="meta">{how}</p>{player}<div class="buttons">{buttons}</div></section>
 {games}<section class="card"><h2>🚀 到宇宙島找這位小居民</h2><p class="meta">每一集故事都住在浮空島上。坐火箭到{esc(isl['name'])}，拖曳轉動畫面，還能拜訪其他故事。</p>
-<div class="buttons"><a class="btn go" href="/?ch={code}">到宇宙島看這一集</a></div></section>
+<div class="buttons"><a class="btn go" href="/#ch={code}">到宇宙島看這一集</a></div></section>
 {more}
 </main>"""
             desc = f"{intro[:110]}{'…' if len(intro) > 110 else ''}" if intro else f"《{name}》兒童科普 Podcast：{title}"
@@ -232,7 +234,7 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
 <main>
 <section class="card"><h1>{esc(isl['emoji'])} {esc(isl['name'])}</h1><p class="meta">{group_line}住著 {len(eps)} 集故事</p>
 <p>{esc(isl['intro'])}</p>{tour}
-<div class="buttons"><a class="btn go" href="/?isle={isl['id']}">🚀 坐火箭到{esc(isl['name'])}</a></div></section>
+<div class="buttons"><a class="btn go" href="/#isle={isl['id']}">🚀 坐火箭到{esc(isl['name'])}</a></div></section>
 <section class="card"><h2>島上的故事</h2><ul class="eps">{"".join(ep_item(e) for e in eps)}</ul></section>
 <section class="card"><h2>其他的島</h2><p>{" · ".join(f'<a href="/isle/{o["id"]}/">{esc(o["emoji"])} {esc(o["name"])}</a>' for o, _ in live if o["id"] not in (start, isl["id"]))}</p></section>
 </main>"""

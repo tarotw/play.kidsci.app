@@ -2,7 +2,7 @@
 """把「搜尋引擎看得到的內容」寫進 index.html、sitemap.xml、robots.txt。
 
 宇宙島整個畫面是 3D 畫布，搜尋引擎看不到字。所以這裡根據 data/islands.json、data/catalog.json
-產生一份文字版（每座島、每一集的標題，連結用 ?ch=代碼）和結構化資料（JSON-LD），
+產生一份文字版（每座島、每一集的標題，連結到 isle/島/、ep/代碼/ 靜態頁）和結構化資料（JSON-LD），
 放在 index.html 的標記之間；每次目錄更新後由 GitHub Actions 重跑。
 文字版是給螢幕閱讀器和搜尋引擎用的真實內容（視覺上收起來，內容和畫面上一致），不是另外塞的關鍵字。
 """
@@ -32,7 +32,7 @@ def clean(title: str) -> str:
 
 
 def isle_link(isl: dict) -> str:
-    return "?isle=studio" if isl["id"] == "studio" else f"isle/{esc(isl['id'])}/"
+    return "./" if isl["id"] == "studio" else f"isle/{esc(isl['id'])}/"
 
 
 def assign(islands: list[dict], episodes: list[dict]) -> list[list[dict]]:
@@ -81,7 +81,7 @@ def main() -> None:
         {"@context": "https://schema.org", **series},
         {"@context": "https://schema.org", "@type": "ItemList", "name": "宇宙島的島", "numberOfItems": len(live),
          "itemListElement": [{"@type": "ListItem", "position": n + 1, "name": isl["name"], "description": isl["intro"],
-                              "url": f"{SITE}?isle={isl['id']}"} for n, (isl, _) in enumerate(live)]},
+                              "url": SITE if isl["id"] == data["start"] else f"{SITE}isle/{isl['id']}/"} for n, (isl, _) in enumerate(live)]},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": "科學好好聽是什麼？", "acceptedAnswer": {"@type": "Answer", "text": "科學好好聽是給孩子聽的科普 Podcast，用有趣的故事介紹恐龍、太空、動物、人體、物理和科技。"}},
             {"@type": "Question", "name": "宇宙島怎麼玩？", "acceptedAnswer": {"@type": "Answer", "text": "每一集故事是一個住在浮空島上的小居民。拖曳轉動畫面、點小居民就能聽到這一集的介紹（還可以念出來），也可以按「去別的島」坐火箭到其他島。"}},
@@ -122,7 +122,8 @@ def main() -> None:
              f"<p>《{NAME}》是給孩子聽的科普 Podcast。科學好好聽-宇宙島把 {total} 集科學故事變成住在浮空島上的小居民："
              f"拖曳轉動畫面、點一下小居民就能看到這一集的介紹，再到 "
              f'<a href="{APPLE}">Apple Podcasts</a> 或 <a href="{SPOTIFY}">Spotify</a> 收聽（其中 {free} 集免費，卡片裡就有播放器）。'
-             "適合 4 到 12 歲的孩子，親子一起學恐龍、太空、動物、人體、物理和科技。</p>"]
+             "適合 4 到 12 歲的孩子，親子一起學恐龍、太空、動物、人體、物理和科技。"
+             '聽完還可以到 <a href="https://lab.kidsci.app/">科學好好聽 實驗遊戲</a> 動手玩科學。</p>']
     for gid in [None] + list(groups):
         sel = [(i, x) for i, x in live if i.get("group") == gid] if gid else [(i, x) for i, x in live if not i.get("group")]
         if not sel:

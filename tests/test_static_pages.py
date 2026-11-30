@@ -19,7 +19,7 @@ class StaticPagesTest(unittest.TestCase):
             self.assertTrue(page.exists(), e["code"])
             html = page.read_text(encoding="utf-8")
             self.assertIn(f'<link rel="canonical" href="{SITE}ep/{e["code"]}/">', html)
-            self.assertIn(f'href="/?ch={e["code"]}"', html)
+            self.assertIn(f'href="/#ch={e["code"]}"', html)  # 用 # 不會被搜尋引擎當成另一個網址
             self.assertIn(f"{SITE}ep/{e['code']}/", self.sitemap)
 
     def test_no_pages_for_removed_episodes(self):
