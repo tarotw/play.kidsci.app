@@ -60,6 +60,16 @@ export const TOPIC_ART = {
  path('M54 34Q62 28 72 34L118 44L72 46Q60 48 54 40Z','#f2c66d'),
  oval(64,37,2.6,2.6,ink,'none'),line('M60 88l-5 11m13-11 5 11')
  ]),
+ 'animal:barnacle':icon('藤壺','黏在岩石上的火山形石灰殼板、殼口伸出撈食物的羽毛狀蔓足',[
+ path('M6 112Q64 100 122 112V122H6Z','#7d8a8f'),
+ path('M24 110L44 58H84L104 110Z','#efe3c8'),
+ line('M44 58L38 110M64 58V110M84 58L90 110','#b8a988',3),
+ path('M44 58Q64 50 84 58Q64 66 44 58Z','#6c5a4a'),
+ line('M58 56Q46 34 30 30M62 54Q58 28 48 14M66 54Q72 26 84 14M70 56Q84 34 100 30','#e9a15a',4),
+ line('M30 30q-4 4 0 9M48 14q-5 3-2 9M84 14q5 3 2 9M100 30q4 4 0 9','#e9a15a',3),
+ line('M47 41l-3 6M40 34l-2 7M55 36l-6 3M53 26l-6 2M75 26l6 2M73 36l6 3M88 34l2 7M81 41l3 6','#e9a15a',2),
+ path('M100 112L106 94H118L122 112Z','#efe3c8'),path('M106 94Q112 91 118 94Q112 97 106 94Z','#6c5a4a',ink,1.5)
+ ]),
  'animal:capybara':mammal('水豚','capybara'), 'animal:wombat':mammal('袋熊','wombat'), 'animal:meerkat':mammal('狐獴','meerkat'), 'animal:hyena':mammal('斑點鬣狗','hyena'), 'animal:okapi':icon('霍加狓','長耳、短角、棕色身軀與白色後腿條紋',[
  path('M26 59Q54 48 85 62L98 54L101 65L92 74V117H81V83L56 84V116H44V83L28 81Z','#684733'),
  path('M25 69L17 35L31 30L44 68Z','#684733'),oval(22,33,15,23,'#684733'),

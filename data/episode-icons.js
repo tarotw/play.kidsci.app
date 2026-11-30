@@ -1044,6 +1044,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "icon": "🚘",
     "subject": "自動駕駛的感測"
   },
+  "c65": {
+    "title": "倒立吃飯的海邊小火山：藤壺的驚奇一生",
+    "contentKey": "159:fbdf5545",
+    "icon": "animal:barnacle",
+    "subject": "藤壺（附著在海邊岩石上的甲殼動物）"
+  },
   "c8": {
     "title": "海上鋼鐵巨獸：福特號航母的五大黑科技",
     "contentKey": "53:3ea2beb3",
