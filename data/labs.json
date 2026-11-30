@@ -1896,5 +1896,17 @@
    "hd8"
   ],
   "game": true
+ },
+ {
+  "id": "I11",
+  "slug": "zapstorm",
+  "title": "靜電英雄：氣球和閃電",
+  "question": "用頭髮摩擦氣球，它就能吸起紙片、讓水流轉彎、把另一顆氣球推開！電荷要剛剛好：太少吸不動，太多會「啪」一聲跳火花。雲裡的電越積越多就變成閃電，你能用避雷針保護小鎮嗎？",
+  "topic": "physics",
+  "url": "https://lab.kidsci.app/zapstorm/",
+  "episodes": [
+   "90"
+  ],
+  "game": true
  }
 ]
