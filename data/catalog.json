@@ -4403,7 +4403,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4f/45/65/4f456530-6c9f-e713-8f02-4cb496b16171/mza_10542225665043353935.jpg/600x600bb.jpg",
    "intro": "如果你能像變形金剛一樣隨意變換外表，那會多酷！在科學界，就住著一位真正的「變身大師」——那就是能量！它有時候是天上轟隆一聲的閃電，有時候是你肚子裡香噴噴的飯菜，甚至連你現在聽廣播的聲音都是它的化身。這集我們要來認識這位看不見的大力士，看它如何用「焦耳」來衡量力氣，還要發現原來我們跑步的力氣，竟然全都是從遙遠的太陽公公那裡「借」來的！快跟著科學小姐姐，來場充滿能量的變身秀吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I14",
+     "title": "能量變身大接力",
+     "question": "彈簧、滾動的球、電、光、聲音……能量一直變身，卻從來不會不見。那為什麼接力越長，最後能用的能量越少？蓄好能量、抓準時機接力，看看熱都跑到哪裡去了！",
+     "url": "https://lab.kidsci.app/energyswap/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/ed21faf9b85c8eab780d.jpg"
   },
   {
@@ -4421,7 +4429,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4e/76/2e/4e762e78-144b-5f74-c6e1-bed974f50c1c/mza_16218560226694975805.jpg/600x600bb.jpg",
    "intro": "能量就像厲害的魔術師，會變換各種形態！從古代火堆、牛馬拉車，到現代的核能與太陽能，每一種力量都改變了我們的生活。讓我們一起來看看，人類是如何變聰明、變強壯，並一步步掌握這些神奇能量的吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I14",
+     "title": "能量變身大接力",
+     "question": "彈簧、滾動的球、電、光、聲音……能量一直變身，卻從來不會不見。那為什麼接力越長，最後能用的能量越少？蓄好能量、抓準時機接力，看看熱都跑到哪裡去了！",
+     "url": "https://lab.kidsci.app/energyswap/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/15d7b9b6b22ba9a6a950.jpg"
   },
   {
