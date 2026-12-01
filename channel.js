@@ -196,8 +196,8 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
   function shareLink(btn) {
     const url = btn.dataset.share, title = btn.dataset.shareTitle || document.title;
     if (!url) return;
-    const label = btn.dataset.label || (btn.dataset.label = btn.textContent);
-    const done = () => { btn.textContent = '✅ 連結已複製'; setTimeout(() => { btn.textContent = label; }, 2600); };
+    const label = btn.dataset.label || (btn.dataset.label = btn.innerHTML);
+    const done = () => { btn.innerHTML = '✅<span class="t">&nbsp;連結已複製</span>'; setTimeout(() => { btn.innerHTML = label; }, 2600); };
     const copy = () => (navigator.clipboard ? navigator.clipboard.writeText(url).then(done, () => prompt('複製這個連結：', url)) : prompt('複製這個連結：', url));
     if (navigator.share) navigator.share({ title, text: title, url }).catch((err) => { if (!err || err.name !== 'AbortError') copy(); });
     else copy();
