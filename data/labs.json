@@ -2012,5 +2012,18 @@
    "55"
   ],
   "game": true
+ },
+ {
+  "id": "I18",
+  "slug": "fireworks",
+  "title": "煙火師的化學密碼",
+  "question": "觀眾要紅色、紫色，還是綠加藍？把對的金屬「星火球」裝進煙火彈、按住點引信，在炸開區按「炸開！」。再當變身偵探：這是換衣服，還是變成別人？",
+  "topic": "physics",
+  "url": "https://lab.kidsci.app/fireworks/",
+  "episodes": [
+   "59",
+   "54"
+  ],
+  "game": true
  }
 ]

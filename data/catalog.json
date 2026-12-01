@@ -4000,7 +4000,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2b/ff/68/2bff6840-3dcd-517c-5c3d-f03c1b6f91c1/mza_2632080769738530106.jpg/600x600bb.jpg",
    "intro": "如果你以為石頭、木頭和塑膠都一成不變，那你就大錯特錯囉！這集我們要來看看物質如何大玩「變身遊戲」！有的變身只是換件衣服（物理變化），有的卻是徹底變了一個人（化學變化）。為什麼木頭燒完變黑炭？種子怎麼變大樹？快跟著我們一起解開地球資源的祕密，當個環保的科學小偵探！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I18",
+     "title": "煙火師的化學密碼",
+     "question": "觀眾要紅色、紫色，還是綠加藍？把對的金屬「星火球」裝進煙火彈、按住點引信，在炸開區按「炸開！」。再當變身偵探：這是換衣服，還是變成別人？",
+     "url": "https://lab.kidsci.app/fireworks/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/f30798d47592b6542932.jpg"
   },
   {
@@ -4113,7 +4121,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cc/e7/85/cce785f9-2749-27dd-4912-bc693d5c8920/mza_3742177764691520590.jpg/600x600bb.jpg",
    "intro": "為什麼煙火可以噴出五顏六色的光？原來那是微小原子在玩「變裝派對」！這集我們要來看煙火肚子裡的祕密積木，認識紅色的鍶、黃色的鈉，還有混合出的神祕紫色！快來跟著主持人解開夜空中的化學密碼，你會發現連烤蛋糕和吃飯消化，都是精彩的化學反應喔！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I18",
+     "title": "煙火師的化學密碼",
+     "question": "觀眾要紅色、紫色，還是綠加藍？把對的金屬「星火球」裝進煙火彈、按住點引信，在炸開區按「炸開！」。再當變身偵探：這是換衣服，還是變成別人？",
+     "url": "https://lab.kidsci.app/fireworks/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/87bd4195bb425a7e4c05.jpg"
   },
   {
