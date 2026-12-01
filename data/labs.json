@@ -1972,5 +1972,18 @@
    "c14"
   ],
   "game": true
+ },
+ {
+  "id": "I15",
+  "slug": "soundheat",
+  "title": "聲音和熱的小精靈",
+  "question": "空氣裡的小精靈推推擠擠，把聲音一路傳進耳朵；東西變熱，就是裡面的小精靈跳得更快！用手指搖動喇叭叫醒小熊、震碎冰杯、數秒算雷有多遠，再當熱的魔法師，用手心融化金屬。",
+  "topic": "physics",
+  "url": "https://lab.kidsci.app/soundheat/",
+  "episodes": [
+   "85",
+   "87"
+  ],
+  "game": true
  }
 ]
