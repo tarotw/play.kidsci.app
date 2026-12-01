@@ -1,7 +1,29 @@
 {
- "generated": "2026-11-30T22:31:48Z",
+ "generated": "2026-12-01T12:12:14Z",
  "spotifyChecked": true,
  "episodes": {
+  "127": [
+   {
+    "guid": "cmx2w1zh201ey01tqgggd4av1",
+    "title": "〈預告影片｜潛入火山肚子裡！大碗公湖與噴水鬧鐘〉",
+    "link": "https://open.firstory.fm/story/cmx2w1zh201ey01tqgggd4av1",
+    "pubDate": "Mon, 30 Nov 2026 10:47:15 GMT",
+    "audio": "https://m.cdn.firstory.me/track/cmdpx4cs200ax01xldg5ta89p/cmx2w1zh201ey01tqgggd4av1/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmdpx4cs200ax01xldg5ta89p%2Fcmx2w1zh201ez01tqd4614k2z.mp3?v=1796020639537",
+    "duration": 82,
+    "episodeType": "trailer",
+    "artwork": "https://image.firstory-cdn.me/Image/cmdpx4cs200ax01xldg5ta89p/BbyDSAoBbBkecdRhHA245.jpg",
+    "artworkIsEpisode": true,
+    "intro": null,
+    "matchedBy": "title:0.87",
+    "labeledPublic": false,
+    "trailerOnly": true,
+    "apple": {
+     "trackId": 1000804843218,
+     "url": "https://podcasts.apple.com/tw/podcast/%E9%A0%90%E5%91%8A%E5%BD%B1%E7%89%87-%E6%BD%9B%E5%85%A5%E7%81%AB%E5%B1%B1%E8%82%9A%E5%AD%90%E8%A3%A1-%E5%A4%A7%E7%A2%97%E5%85%AC%E6%B9%96%E8%88%87%E5%99%B4%E6%B0%B4%E9%AC%A7%E9%90%98/id1812447277?i=1000804843218&uo=4"
+    },
+    "spotify": true
+   }
+  ],
   "s65": [
    {
     "guid": "cmx0ekgam06hf01xk0epzhy7f",
@@ -118,8 +140,8 @@
     "title": "〈地球有超能力？隱形斗篷與變形身材的秘密！｜EP.122〉",
     "link": "https://open.firstory.fm/story/cmw6er8gj00zh01w574boa4oj",
     "pubDate": "Tue, 10 Nov 2026 22:02:06 GMT",
-    "audio": "https://m.cdn.firstory.me/track/cmdpx4cs200ax01xldg5ta89p/cmw6er8gj00zh01w574boa4oj/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmdpx4cs200ax01xldg5ta89p%2Fcmw6er8gj00zi01w5ggep44f9.mp3?v=1794056253497",
-    "duration": 1237,
+    "audio": "https://m.cdn.firstory.me/track/cmdpx4cs200ax01xldg5ta89p/cmw6er8gj00zh01w574boa4oj/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmdpx4cs200ax01xldg5ta89p%2Fcmw6er8gj00zi01w5ggep44f9.mp3?v=1796107208821",
+    "duration": 1095,
     "episodeType": "full",
     "artwork": "https://image.firstory-cdn.me/Image/cmdpx4cs200ax01xldg5ta89p/SFcUekk17r4dwXhDDLgi7.jpg",
     "artworkIsEpisode": true,
