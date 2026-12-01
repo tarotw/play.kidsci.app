@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T15:17:17Z",
+ "generated": "2026-12-01T22:19:53Z",
  "shows": {
   "curiosity": {
    "name": "科學好好聽：好奇號・宇宙大冒險",
@@ -2045,6 +2045,32 @@
     }
    ],
    "artworkLocal": "assets/episode-covers/9fe9326169b4ecd4111f.jpg"
+  },
+  {
+   "code": "127",
+   "title": "潛入火山肚子裡！大碗公湖與噴水鬧鐘",
+   "home": "l05",
+   "zone": "火山與地震",
+   "also": [],
+   "state": "public",
+   "listen": {
+    "apple": "https://podcasts.apple.com/tw/podcast/%E6%BD%9B%E5%85%A5%E7%81%AB%E5%B1%B1%E8%82%9A%E5%AD%90%E8%A3%A1-%E5%A4%A7%E7%A2%97%E5%85%AC%E6%B9%96%E8%88%87%E5%99%B4%E6%B0%B4%E9%AC%A7%E9%90%98-ep-127/id1812447277?i=1000805138819",
+    "spotify": "https://open.spotify.com/episode/0aN8jF2RGfMTwkB7wEJcyC",
+    "duration": 1061,
+    "pubDate": "2026-12-01T22:02:05Z"
+   },
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/69/8b/8c698bc3-992e-6aa3-7224-ab0df78ccbf6/mza_14113867532434797741.jpg/600x600bb.jpg",
+   "intro": "火山肚子裡竟然有高速公路？除了噴岩漿，火山旁邊還住著會噴水柱的「守時鬧鐘」？快跟著科學隊長一起啟動縮小燈，鑽進火山家裡看看！我們還要去參觀美得像仙境的「大碗公湖」喔！",
+   "labs": [
+    {
+     "id": "J03",
+     "title": "火山為什麼會爆炸？",
+     "question": "岩漿裡的小泡泡，怎麼把一座山炸開？拉拉泡泡、調一鍋岩漿，自己噴一次！",
+     "url": "https://lab.kidsci.app/gasrise/",
+     "game": true
+    }
+   ],
+   "artworkLocal": "assets/episode-covers/203d9abc429559c0fba8.jpg"
   },
   {
    "code": "150",
