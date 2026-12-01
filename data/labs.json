@@ -1985,5 +1985,18 @@
    "87"
   ],
   "game": true
+ },
+ {
+  "id": "I13",
+  "slug": "machinist",
+  "title": "簡單機械大力士",
+  "question": "你只有 30 公斤的力氣，卻要翹起大石頭、把西瓜推上卡車、騎車爬陡坡，還要像阿基米德一樣拉動大船！槓桿、斜坡、齒輪和滑輪怎麼讓你變大力士？省了力，又要付出什麼？",
+  "topic": "physics",
+  "url": "https://lab.kidsci.app/machinist/",
+  "episodes": [
+   "63",
+   "65"
+  ],
+  "game": true
  }
 ]

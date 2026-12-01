@@ -4161,7 +4161,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/23/11/a7/2311a73d-dc77-b04c-4c14-f62876801670/mza_13536526384966081126.jpg/600x600bb.jpg",
    "intro": "如果你推牆壁，牆壁也會偷偷推你嗎？為什麼穿上大雪鞋就不會掉進雪堆裡？這一集我們要去活捉生活中的隱形魔法師——「力」！從讓東西動起來的推力，到把我們吸在地球上的引力，還有能幫小兵立大功的槓桿與壓力！快跟著科學隊長，一起解開牛頓爺爺的三大秘密，看火箭是怎麼靠「反擊」飛上太空的吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I13",
+     "title": "簡單機械大力士",
+     "question": "你只有 30 公斤的力氣，卻要翹起大石頭、把西瓜推上卡車、騎車爬陡坡，還要像阿基米德一樣拉動大船！槓桿、斜坡、齒輪和滑輪怎麼讓你變大力士？省了力，又要付出什麼？",
+     "url": "https://lab.kidsci.app/machinist/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/15b60ee26a94c4748526.jpg"
   },
   {
@@ -4205,7 +4213,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f4/cc/eb/f4cceb1c-a068-ebfd-fdcc-b86f9723af69/mza_1302938972161544786.jpg/600x600bb.jpg",
    "intro": "為什麼剪刀可以輕鬆剪開硬紙板？為什麼騎腳踏車變速後可以輕鬆爬上斜坡？原來我們的生活周遭住著一群看不見的「超級英雄」，它們的名字叫簡單機械！從能舉起地球的槓桿、會隱身術的捲起來斜面（螺旋），到能隨意切換速度與力量的齒輪。快跟著科學隊長，一起找出家裡的這些神奇小幫手，看看它們是怎麼讓你的力氣變大好幾倍的吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I13",
+     "title": "簡單機械大力士",
+     "question": "你只有 30 公斤的力氣，卻要翹起大石頭、把西瓜推上卡車、騎車爬陡坡，還要像阿基米德一樣拉動大船！槓桿、斜坡、齒輪和滑輪怎麼讓你變大力士？省了力，又要付出什麼？",
+     "url": "https://lab.kidsci.app/machinist/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/f47319bf1a8a4c3e59f2.jpg"
   },
   {
