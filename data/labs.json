@@ -1998,5 +1998,19 @@
    "65"
   ],
   "game": true
+ },
+ {
+  "id": "I17",
+  "slug": "atomlab",
+  "title": "原子積木工廠",
+  "question": "多抓一個質子，碳就會變成氮！左右拖動原子，接住質子、中子和電子，照訂單做出氫、氦、碳和你身體裡最多的氧；再把新住客放進週期表的宿舍房間！",
+  "topic": "physics",
+  "url": "https://lab.kidsci.app/atomlab/",
+  "episodes": [
+   "58",
+   "53",
+   "55"
+  ],
+  "game": true
  }
 ]

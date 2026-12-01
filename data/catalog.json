@@ -3974,7 +3974,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a6/d3/ab/a6d3ab4e-cc54-7d03-bcb4-56db460d68a7/mza_5632559313355686617.jpg/600x600bb.jpg",
    "intro": "如果你把自己縮小、縮小、再縮小，會看到什麼呢？原來這世界上所有好吃的、好玩的，都是由一群「原子小積木」拼起來的！而且，宇宙中居然還藏著看不見的隱形大力士和神祕推手？快來跟著科學隊長和浩奇博士，一起解開物質的神奇密碼！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I17",
+     "title": "原子積木工廠",
+     "question": "多抓一個質子，碳就會變成氮！左右拖動原子，接住質子、中子和電子，照訂單做出氫、氦、碳和你身體裡最多的氧；再把新住客放進週期表的宿舍房間！",
+     "url": "https://lab.kidsci.app/atomlab/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/eaa6369655a731fe827f.jpg"
   },
   {
@@ -4010,7 +4018,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cf/da/3b/cfda3b4b-d1dd-e58e-d737-eece3f94c3ed/mza_4208748360536280172.jpg/600x600bb.jpg",
    "intro": "如果把這世界切、切、切到最小，會剩下什麼呢？原來這世界上所有好玩的玩具、好喝的果汁，甚至我們自己，都是由一群裡面「空蕩蕩」的足球場——也就是原子拼成的！想知道豌豆大的原子核跟蚊子般的電子是怎麼在足球場裡玩遊戲的嗎？快跟著科學隊長一起變小，出發去微觀世界探險吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I17",
+     "title": "原子積木工廠",
+     "question": "多抓一個質子，碳就會變成氮！左右拖動原子，接住質子、中子和電子，照訂單做出氫、氦、碳和你身體裡最多的氧；再把新住客放進週期表的宿舍房間！",
+     "url": "https://lab.kidsci.app/atomlab/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/330a8f7c477b9d5306c0.jpg"
   },
   {
@@ -4071,7 +4087,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/48/e7/b1/48e7b16a-dc3c-61a7-af79-066becaa0d01/mza_288863879682648302.jpg/600x600bb.jpg",
    "intro": "如果把世界拆開，你會發現那是用一百多種「元素積木」拼成的！有些積木會變身（碳），有些積木很孤僻（惰性氣體），還有一張神祕的地圖幫你整理好所有的宿舍（元素週期表）。想知道你身體裡最多的積木是什麼嗎？快跟著好奇博士，一起解開這本宇宙最強的材料說明書！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I17",
+     "title": "原子積木工廠",
+     "question": "多抓一個質子，碳就會變成氮！左右拖動原子，接住質子、中子和電子，照訂單做出氫、氦、碳和你身體裡最多的氧；再把新住客放進週期表的宿舍房間！",
+     "url": "https://lab.kidsci.app/atomlab/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/0ae4da327d2c2c5a09c2.jpg"
   },
   {
