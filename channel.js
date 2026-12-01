@@ -7,6 +7,7 @@ import { shortIntro } from './episode-intro.js';
 import { episodeArtwork, episodeArtworkSources, episodeMeta } from './episode-profile.js';
 
 const LAB_ORIGIN = 'https://lab.kidsci.app';
+const SITE = 'https://play.kidsci.app/';
 const LAB_STAMP_SECONDS = 60;
 
 const $ = (sel) => document.querySelector(sel);
@@ -94,6 +95,7 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
           <h2 id="ch-title">${esc(e.title)}</h2>
           <p class="episode-meta">${esc(episodeMeta(e))}</p>
           <p class="hint">${iconMarkup(iconFor(e))} ${esc(code)} 台 ${stateBadge(e)} ${stampMarks(code)}</p>
+          <p class="share-line"><button type="button" class="btn share" data-share="${SITE}ep/${esc(code)}/" data-share-title="${esc(e.title)}｜科學好好聽">🔗 分享這一集</button></p>
         </div>
       </header>
       ${embed}</section>
@@ -189,12 +191,28 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
     else playTalk();
   }
 
+  // ---------- 分享 ----------
+  // 手機打開系統分享選單（LINE、Facebook……）；電腦複製網址，按鈕上直接顯示「已複製」（對話框蓋在最上層，一般的提示框會被擋住）
+  function shareLink(btn) {
+    const url = btn.dataset.share, title = btn.dataset.shareTitle || document.title;
+    if (!url) return;
+    const label = btn.dataset.label || (btn.dataset.label = btn.textContent);
+    const done = () => { btn.textContent = '✅ 連結已複製'; setTimeout(() => { btn.textContent = label; }, 2600); };
+    const copy = () => (navigator.clipboard ? navigator.clipboard.writeText(url).then(done, () => prompt('複製這個連結：', url)) : prompt('複製這個連結：', url));
+    if (navigator.share) navigator.share({ title, text: title, url }).catch((err) => { if (!err || err.name !== 'AbortError') copy(); });
+    else copy();
+  }
+
   // ---------- 實驗遊戲 ----------
   function openLab(url, title, code) {
     stopTalk();
     unmountPodcast();
     $('#lab-title').textContent = title;
     $('#lab-frame').src = url;
+    // 框架裡看不到網址：上方給「分享」和「新分頁打開」
+    $('#lab-share').dataset.share = url;
+    $('#lab-share').dataset.shareTitle = `${title}｜科學好好聽實驗遊戲`;
+    $('#lab-open').href = url;
     $('#lab').dataset.code = code;
     $('#lab').showModal();
     clearTimeout(labTimer);
@@ -225,6 +243,8 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
     const t = ev.target;
     const lab = t.closest('[data-lab]');
     if (lab) { openLab(lab.dataset.lab, lab.dataset.labTitle, lab.dataset.code); return; }
+    const shareBtn = t.closest('[data-share]');
+    if (shareBtn) { shareLink(shareBtn); return; }
     if (t.closest('[data-close]')) { t.closest('dialog').close(); return; }
     if (t.closest('[data-podcast]')) { stopTalk(); mountPodcast(); return; }
     const talkBtn = t.closest('[data-talk]');

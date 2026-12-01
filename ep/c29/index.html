@@ -32,6 +32,7 @@ a{color:var(--teal)}
 .wrap{max-width:760px;margin:0 auto;padding:16px}
 header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 header img{display:block;width:180px;height:auto}
+.hbtns{display:flex;gap:8px;flex-wrap:wrap}button.btn{font:inherit;font-weight:700;cursor:pointer}
 nav.crumbs{font-size:15px;color:var(--muted);margin:14px 0 6px}
 nav.crumbs a{color:var(--muted)}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;margin:12px 0}
@@ -63,7 +64,7 @@ footer{color:var(--muted);font-size:14px;margin:24px 0 8px}
 <body>
 <div class="wrap">
 <header><a href="/" aria-label="科學好好聽-宇宙島首頁"><img src="/assets/logo-banner.png" alt="科學好好聽" width="210" height="84"></a>
-<a class="btn alt" href="/">🚀 打開宇宙島</a></header>
+<span class="hbtns"><button class="btn alt" type="button" data-share="https://play.kidsci.app/ep/c29/">🔗 分享</button> <a class="btn alt" href="/">🚀 打開宇宙島</a></span></header>
 <nav class="crumbs" aria-label="位置"><a href="/">宇宙島</a> › <a href="/isle/scientists/">🍎 科學家小鎮</a></nav>
 <main>
 <article class="card">
@@ -80,5 +81,16 @@ footer{color:var(--muted);font-size:14px;margin:24px 0 8px}
 </main>
 <footer>《科學好好聽》是給 4 到 12 歲孩子聽的科普 Podcast。在 <a href="https://podcasts.apple.com/tw/podcast/id1812447277">Apple Podcasts</a>、<a href="https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv">Spotify</a> 都能收聽。<br><a href="/">科學好好聽-宇宙島</a>：每一集故事都是住在浮空島上的小居民。聽完到 <a href="https://lab.kidsci.app/">科學好好聽 實驗遊戲</a> 動手玩科學。</footer>
 </div>
+<script>
+// 分享：手機打開系統分享選單（LINE、Facebook……），電腦複製網址；分享的是這一頁的正式網址
+document.addEventListener('click', (ev) => {
+  const b = ev.target.closest('[data-share]'); if (!b) return;
+  const url = b.dataset.share, title = document.title, label = b.textContent;
+  const done = () => { b.textContent = '✅ 連結已複製，貼到 LINE 或 Facebook'; setTimeout(() => { b.textContent = label; }, 2600); };
+  const copy = () => navigator.clipboard ? navigator.clipboard.writeText(url).then(done, () => prompt('複製這個連結：', url)) : prompt('複製這個連結：', url);
+  if (navigator.share) navigator.share({ title, text: title, url }).catch((e) => { if (!e || e.name !== 'AbortError') copy(); });
+  else copy();
+});
+</script>
 </body>
 </html>
