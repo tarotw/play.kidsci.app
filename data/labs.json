@@ -2039,5 +2039,18 @@
    "62"
   ],
   "game": true
+ },
+ {
+  "id": "I20",
+  "slug": "reactor",
+  "title": "原子能量屋和甜甜圈跑道",
+  "question": "一顆小小的中子撞上鈾原子，竟然能點亮整座城市！拖動控制棒，讓連鎖反應不多也不少；再到地底 27 公里的甜甜圈跑道，讓質子正面對撞，找出希格斯粒子！",
+  "topic": "physics",
+  "url": "https://lab.kidsci.app/reactor/",
+  "episodes": [
+   "93",
+   "56"
+  ],
+  "game": true
  }
 ]

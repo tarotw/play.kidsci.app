@@ -4077,7 +4077,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/68/85/ed/6885edf6-06e2-da2c-8a47-f44b785df621/0671ef71-c373-42a1-aad4-f8dc0637fe7f.jpg/600x600bb.jpg",
    "intro": "你知道地底下埋著一個全長 27 公里的超級甜甜圈嗎？它不但是全球最大的冰箱，還能讓小粒子像火車一樣正面對撞！這集我們要跟著四位超級偵探，一起去尋找讓萬物變重的「上帝粒子」，還要煮一鍋宇宙誕生時的「粒子濃湯」！快跟著科學隊長，來一場最震撼的微觀大碰撞吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I20",
+     "title": "原子能量屋和甜甜圈跑道",
+     "question": "一顆小小的中子撞上鈾原子，竟然能點亮整座城市！拖動控制棒，讓連鎖反應不多也不少；再到地底 27 公里的甜甜圈跑道，讓質子正面對撞，找出希格斯粒子！",
+     "url": "https://lab.kidsci.app/reactor/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/f3b8ae1eab811436bb7a.jpg"
   },
   {
@@ -4947,7 +4955,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bb/b9/ad/bbb9ad0d-8cec-1e3c-f011-402324cc831f/mza_18129910356870142920.jpg/600x600bb.jpg",
    "intro": "小朋友們，你們知道嗎？世界上所有的東西都是由超級微小的「原子積木」拼成的喔！有些積木疊得不穩，竟然會「變身」放出能量！跟著科學隊長和好奇博士，一起進入原子能量屋，看看科學家如何用一顆小中子撞擊鈾原子，引發神奇的連鎖反應，最後竟然能點亮全城市的電燈！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I20",
+     "title": "原子能量屋和甜甜圈跑道",
+     "question": "一顆小小的中子撞上鈾原子，竟然能點亮整座城市！拖動控制棒，讓連鎖反應不多也不少；再到地底 27 公里的甜甜圈跑道，讓質子正面對撞，找出希格斯粒子！",
+     "url": "https://lab.kidsci.app/reactor/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/f079c4c6f05b7d2cd9e8.jpg"
   },
   {
