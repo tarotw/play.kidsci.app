@@ -1959,5 +1959,18 @@
    "76"
   ],
   "game": true
+ },
+ {
+  "id": "I16",
+  "slug": "tidespin",
+  "title": "甩出去！轉圈圈和月亮的拔河",
+  "question": "繩子拉著小球轉圈圈，一放手，球會往外飛，還是直直往前跑？抓準時機把球甩進目標！再當潮汐指揮家：拖著月亮繞地球，讓海水鼓起來，幫漁船出港、找大潮的螃蟹！",
+  "topic": "physics",
+  "url": "https://lab.kidsci.app/tidespin/",
+  "episodes": [
+   "72",
+   "c14"
+  ],
+  "game": true
  }
 ]
