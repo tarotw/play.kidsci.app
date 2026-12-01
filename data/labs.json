@@ -2025,5 +2025,19 @@
    "54"
   ],
   "game": true
+ },
+ {
+  "id": "I19",
+  "slug": "matforge",
+  "title": "材料英雄鍛造坊",
+  "question": "同樣是碳原子，排成千層蛋糕是鉛筆芯，排成堅固城堡就是鑽石！動手排原子、敲金箔、做擋風玻璃，再當慢遊行偵探，快轉時間拍下瀝青滴落的那一瞬間。",
+  "topic": "physics",
+  "url": "https://lab.kidsci.app/matforge/",
+  "episodes": [
+   "61",
+   "60",
+   "62"
+  ],
+  "game": true
  }
 ]

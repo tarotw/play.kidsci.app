@@ -4173,7 +4173,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6c/b0/29/6cb02934-d077-178e-2304-65fa1fd77c49/mza_14926414151832278718.jpg/600x600bb.jpg",
    "intro": "為什麼你的椅子不會像棉花糖一樣軟？為什麼腳踏車可以這麼輕？答案就在「材料科學」裡！這一集我們要帶領大家去英雄裝備庫，認識耐熱的陶瓷、愛變身的塑膠，還有會自己補好傷口的未來材料！快跟著科學隊長，一起看看奈米技術是怎麼在細小的世界裡玩積木的吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I19",
+     "title": "材料英雄鍛造坊",
+     "question": "同樣是碳原子，排成千層蛋糕是鉛筆芯，排成堅固城堡就是鑽石！動手排原子、敲金箔、做擋風玻璃，再當慢遊行偵探，快轉時間拍下瀝青滴落的那一瞬間。",
+     "url": "https://lab.kidsci.app/matforge/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/a0d138a89018d3c45398.jpg"
   },
   {
@@ -4191,7 +4199,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f6/61/31/f6613195-6c0b-817a-1bae-a3cc1b941b25/mza_6671248264244334522.jpg/600x600bb.jpg",
    "intro": "寫字用的鉛筆芯，竟然跟閃亮亮的鑽石是親戚？而昂貴的黃金，為什麼能被打得比紙還薄卻不斷裂？這集我們要帶領大家鑽進微觀世界，看碳原子如何玩「千層蛋糕」與「堅固城堡」的排隊遊戲，還要潛入黃金原子的「電子大海」裡划船！快跟著科學隊長，解開寶藏背後的原子密碼！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I19",
+     "title": "材料英雄鍛造坊",
+     "question": "同樣是碳原子，排成千層蛋糕是鉛筆芯，排成堅固城堡就是鑽石！動手排原子、敲金箔、做擋風玻璃，再當慢遊行偵探，快轉時間拍下瀝青滴落的那一瞬間。",
+     "url": "https://lab.kidsci.app/matforge/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/46cbe37d156465891f48.jpg"
   },
   {
@@ -4209,7 +4225,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4b/0e/d2/4b0ed20c-7887-62f0-4226-c59b4c21aa0b/mza_4432746759678873364.jpg/600x600bb.jpg",
    "intro": "如果你以為馬路上的黑色瀝青是硬硬的石頭，那你就被它騙了！這集我們要化身科學偵探，去追查那些「偷偷慢跑」的固體：有一百年只滴下九滴的瀝青，有被瞬間凍僵的液體——玻璃，還有重到會自己溜滑梯的巨大冰川！快跟著科學隊長，一起用跨越時空的放大鏡，解開這些偽裝大師們的流動謎團吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I19",
+     "title": "材料英雄鍛造坊",
+     "question": "同樣是碳原子，排成千層蛋糕是鉛筆芯，排成堅固城堡就是鑽石！動手排原子、敲金箔、做擋風玻璃，再當慢遊行偵探，快轉時間拍下瀝青滴落的那一瞬間。",
+     "url": "https://lab.kidsci.app/matforge/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/aafcfc94a1603e297ce4.jpg"
   },
   {

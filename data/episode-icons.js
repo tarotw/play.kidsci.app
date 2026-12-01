@@ -384,6 +384,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "icon": "🌋",
     "subject": "活火山、休眠火山和死火山"
   },
+  "127": {
+    "title": "潛入火山肚子裡！大碗公湖與噴水鬧鐘",
+    "contentKey": "83:40c132c8",
+    "icon": "🌋",
+    "subject": "火山的內部構造與火山地形（岩漿通道、間歇泉、火山口湖）"
+  },
   "150": {
     "title": "生物演化歷程：從單細胞到恐龍霸主 (上集)",
     "contentKey": "233:77545205",
