@@ -1,0 +1,38 @@
+name: 通知 Bing 有新頁面（IndexNow）
+
+# 推到 main 之後，把改到的頁面送給 IndexNow（Bing 等搜尋引擎；ChatGPT 搜尋、Copilot 用 Bing 的索引）。
+# 失敗不影響網站；要整份 sitemap 重送一次：Actions → 這個流程 → Run workflow，勾 all。
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      all:
+        description: 整份 sitemap 都送
+        type: boolean
+        default: false
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: 等 GitHub Pages 部署好
+        run: sleep 90
+      - name: 送出
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          ALL: ${{ inputs.all }}
+        run: |
+          if [ "$ALL" = "true" ] || [ -z "$BEFORE" ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            python3 tools/indexnow.py --all
+          else
+            python3 tools/indexnow.py --range "$BEFORE..$AFTER"
+          fi

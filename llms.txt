@@ -1,0 +1,55 @@
+# 科學好好聽-宇宙島
+
+> 《科學好好聽》是台灣的繁體中文兒童科普 Podcast，給 4 到 12 歲的孩子和家長。宇宙島（https://play.kidsci.app/）把 233 集科學故事變成住在 3D 浮空島上的小居民：一座島一個主題（恐龍、動物、深海、太空、人體、物理、科技…），每一集都有自己的介紹頁，可以連到 Apple Podcasts、Spotify 收聽（160 集免費）。
+
+- 收聽：[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1812447277)、[Spotify](https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv)
+- 每一集的介紹頁：https://play.kidsci.app/ep/<集數代碼>/（例如 https://play.kidsci.app/ep/117/）
+- 聽完動手玩：[科學好好聽 實驗遊戲](https://lab.kidsci.app/)，每個實驗遊戲都搭配一集（https://lab.kidsci.app/llms.txt）
+- 不用登入，手機和電腦的瀏覽器都能看
+
+## 🐾 動物群島
+
+- [🌴 雨林島](https://play.kidsci.app/isle/rainforest/)：好濕好熱！雨林島上有好高的大樹和瀑布，樹懶、巨嘴鳥都住在這裡。（14 集）
+- [🦁 莽原島](https://play.kidsci.app/isle/savanna/)：金黃色的草原一望無際，獅子、長頸鹿、大象都在這裡散步。（13 集）
+- [🌵 沙漠島](https://play.kidsci.app/isle/desert/)：沙丘、仙人掌和綠洲！這裡的居民都是耐熱高手。（7 集）
+- [🐸 淡水濕地島](https://play.kidsci.app/isle/wetland/)：河邊、池塘和沼澤：鱷魚、美西螈、鱷雀鱔，還有把寶寶含在嘴裡的魚，都住在水邊！（5 集）
+- [🐾 動物大觀園島](https://play.kidsci.app/isle/zoo/)：歡迎光臨動物大觀園！這裡的居民最多，還有摩天輪可以坐。（18 集）
+- [🐋 深海島](https://play.kidsci.app/isle/ocean/)：整座島都是一個大大的海洋！鯨魚、鯊魚、章魚和珊瑚都游來游去。（23 集）
+- [🕊️ 天空冰原島](https://play.kidsci.app/isle/sky/)：我們站在雲朵上！鳥兒、會飛的動物、天氣，還有高山上的雪豹和南極的企鵝都住在這裡。（13 集）
+
+## 🦴 遠古群島
+
+- [🦕 恐龍化石島](https://play.kidsci.app/isle/dino/)：哇，好大的恐龍！這座島上住著恐龍、化石和史前海怪的故事。（19 集）
+- [🔥 遠古人類島](https://play.kidsci.app/isle/human/)：人類祖先的家！洞穴壁畫、營火、石器和長毛象，還有人類第一次用青銅的故事。（5 集）
+- [🌋 火山島](https://play.kidsci.app/isle/volcano/)：火山在冒煙！這裡可以聽到地震、板塊和各種岩石的故事。（4 集）
+
+## 🔬 科學群島
+
+- [⚛️ 原子實驗島](https://play.kidsci.app/isle/atom/)：超大的原子模型在轉！這裡有元素、寶石和煙火的故事。（11 集）
+- [🏋️ 力與能量島](https://play.kidsci.app/isle/force/)：推一推、拉一拉、燒一燒！看不見的力量和能量都在這座島上。（13 集）
+- [⚡ 光與電島](https://play.kidsci.app/isle/lightning/)：滋滋滋！閃電、磁鐵、彩虹和光速的故事都在這裡。（11 集）
+- [🫀 身體樂園島](https://play.kidsci.app/isle/body/)：撲通撲通！這是身體樂園，骨頭、肌肉、細胞和大腦都在這裡。（7 集）
+- [🍎 科學家小鎮](https://play.kidsci.app/isle/scientists/)：牛頓的蘋果樹在這裡！小鎮上住著好多科學家的故事。（6 集）
+
+## 🚀 科技群島
+
+- [🏙️ 未來城市島](https://play.kidsci.app/isle/city/)：高樓、汽車和機器人！未來城市裡的居民都很聰明。（10 集）
+- [✈️ 飛行基地島](https://play.kidsci.app/isle/flight/)：飛機要起飛囉！這裡還有潛水艇和雷達。（12 集）
+
+## 🌌 太空群島
+
+- [🌙 月亮島](https://play.kidsci.app/isle/moon/)：我們登月了！月亮島上有坑洞、登月小艇和人造衛星。（11 集）
+- [🪐 行星島](https://play.kidsci.app/isle/planets/)：太陽和八大行星在頭上轉圈圈！這裡是太陽系的故事。（22 集）
+- [🔭 星星天文台島](https://play.kidsci.app/isle/stars/)：用大望遠鏡看星星、銀河和黑洞，還有整個宇宙有多大！（9 集）
+
+## 常見問題
+
+- 科學好好聽是什麼？ 科學好好聽是給孩子聽的科普 Podcast，用有趣的故事介紹恐龍、太空、動物、人體、物理和科技。
+- 宇宙島怎麼玩？ 每一集故事是一個住在浮空島上的小居民。拖曳轉動畫面、點小居民就能聽到這一集的介紹（還可以念出來），也可以按「去別的島」坐火箭到其他島。
+- 哪裡可以收聽科學好好聽？ 在 Apple Podcasts 和 Spotify 都可以收聽。宇宙島上點一下小居民就會看到這一集的介紹，綠色的免費聽集數可以直接在卡片裡的 Apple Podcasts 播放器聽完整一集，也可以點按鈕到 Apple Podcasts 或 Spotify 收聽；金色皇冠是訂閱收聽的集數，在 Apple Podcasts 或 Spotify 訂閱「科學好好聽」就能聽完整集。
+- 適合幾歲的孩子？ 適合 4 到 12 歲的孩子，大人陪著一起聽也很有趣。
+
+## Optional
+
+- [每一集的標題、介紹和連結](https://play.kidsci.app/llms-full.txt)
+- [網站地圖](https://play.kidsci.app/sitemap.xml)

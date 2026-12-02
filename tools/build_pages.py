@@ -18,6 +18,11 @@ from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
 MARK = "<!-- 由 tools/build_pages.py 產生，請不要手動修改 -->"
+# 出版者：和主站 科學好好聽.app 的 Organization 用同一個 @id，搜尋引擎／AI 搜尋才會把三個網站認成同一個品牌
+ORG = {"@type": "Organization", "@id": "https://xn--5usa33m461dd8g.app/#organization", "name": "科學好好聽",
+       "url": "https://xn--5usa33m461dd8g.app/", "logo": "https://play.kidsci.app/assets/logo-square.jpg",
+       "sameAs": ["https://podcasts.apple.com/tw/podcast/id1812447277", "https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv",
+                  "https://play.kidsci.app/", "https://lab.kidsci.app/"]}
 
 
 def esc(s: str) -> str:
@@ -173,11 +178,11 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
     """寫出所有頁面，回傳 sitemap 要列的 (網址, lastmod)。"""
     icons = (json.loads((root / "data/episode-icon-review.json").read_text(encoding="utf-8")).get("episodes") or {})
     home_of = {e["code"]: isl for isl, eps in zip(islands, per) for e in eps}
-    series = {"@type": "PodcastSeries", "name": name, "url": "https://podcasts.apple.com/tw/podcast/id1812447277"}
+    series = {"@type": "PodcastSeries", "name": name, "url": "https://podcasts.apple.com/tw/podcast/id1812447277", "publisher": {"@id": ORG["@id"]}}
     catalog = json.loads((root / "data/catalog.json").read_text(encoding="utf-8"))
     curiosity = (catalog.get("shows") or {}).get("curiosity") or {}
     curiosity_series = {"@type": "PodcastSeries", "name": curiosity.get("name") or "科學好好聽：好奇號・宇宙大冒險",
-                        "url": curiosity.get("apple") or "https://podcasts.apple.com/tw/podcast/id6829081115"}
+                        "url": curiosity.get("apple") or "https://podcasts.apple.com/tw/podcast/id6829081115", "publisher": {"@id": ORG["@id"]}}
     urls: list[tuple[str, str]] = []
     keep_ep, keep_isle = set(), set()
     n_sub = sum(1 for eps in per for e in eps if e["state"] == "subscriber")  # 訂閱收聽的集數（單集頁用來吸引訂閱）
@@ -239,6 +244,12 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
             ep_ld = {"@context": "https://schema.org", "@type": "PodcastEpisode", "@id": url + "#episode", "url": url, "name": title,
                      "description": intro, "inLanguage": "zh-TW", "image": site + cover.lstrip("/"), "partOfSeries": curiosity_series if from_curiosity else series,
                      "isAccessibleForFree": not vip, "sameAs": [listen[k] for k in ("apple", "spotify") if listen.get(k)]}
+            ep_ld["publisher"] = ORG
+            ep_ld["audience"] = {"@type": "PeopleAudience", "suggestedMinAge": 4, "suggestedMaxAge": 12}
+            games_ld = [{"@type": "LearningResource", "@id": lab["url"] + "#game", "url": lab["url"], "name": lab["title"]}
+                        for lab in e.get("labs") or [] if lab.get("url", "").startswith("https://lab.kidsci.app/")]
+            if games_ld:
+                ep_ld["subjectOf"] = games_ld  # 這一集延伸出來的實驗遊戲（實驗頁那邊用 isBasedOn 指回來）
             if dt:
                 ep_ld["datePublished"] = dt.strftime("%Y-%m-%d")
             if listen.get("duration"):
@@ -272,7 +283,7 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
 <section class="card"><h2>其他的島</h2><p>{" · ".join(f'<a href="/isle/{o["id"]}/">{esc(o["emoji"])} {esc(o["name"])}</a>' for o, _ in live if o["id"] not in (start, isl["id"]))}</p></section>
 </main>"""
         latest = max((published(e) for e in eps if published(e)), default=None)
-        ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "url": url, "name": f"{isl['name']}｜{name}-宇宙島", "description": isl["intro"], "inLanguage": "zh-TW",
+        ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "url": url, "name": f"{isl['name']}｜{name}-宇宙島", "description": isl["intro"], "inLanguage": "zh-TW", "publisher": {"@id": ORG["@id"]},
                "mainEntity": {"@type": "ItemList", "numberOfItems": len(eps), "itemListElement": [
                    {"@type": "ListItem", "position": n + 1, "url": f"{site}ep/{e['code']}/", "name": clean(e["title"])} for n, e in enumerate(eps)]}},
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [

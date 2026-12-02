@@ -53,6 +53,12 @@
 - 實驗遊戲要**遊戲感強**（範本：筷子夾火箭——直接操作、會輸、關卡由簡到難、科學就是規則）。標準寫在實驗室專案 `CLAUDE.md`「遊戲感要強」。
 - 實驗室的新版作品叫「**實驗遊戲**」。`data/labs.json` 裡 `"game": true` 的才顯示成「🎮 實驗遊戲」（頻道卡橘色按鈕、單集頁的遊戲卡、清單上的徽章）；舊實驗維持「🧪 實驗」，重做後再標 game。
 
+## 搜尋引擎與 AI 搜尋（SEO／GEO，2026-12-02）
+- 靜態頁回到 3D 用 `/#ch=代碼`、`/#isle=島`（不要改回 `?ch=`：會變成上百個重複網址）；`index.html` 開頭的小程式把它換回 `?`。
+- `build_seo.py` 也會寫 `llms.txt`（島的清單）和 `llms-full.txt`（每一集的標題、介紹、連結），給 AI 搜尋看；`status.yml` 會一起提交。
+- JSON-LD：出版者是主站的 Organization（`https://xn--5usa33m461dd8g.app/#organization`）；單集頁用 `subjectOf` 連到實驗遊戲，實驗頁用 `isBasedOn` 指回 `ep/代碼/#episode`。
+- IndexNow：根目錄的 `<32 位十六進位>.txt` 是金鑰（不要刪）；使用者推送由 `indexnow.yml`、每日更新由 `status.yml` 最後一步把改到的頁面送給 Bing。
+
 ## 其他常用
 - 本機看網站：`python3 -m http.server 8000`（從專案根目錄）。測試 3D 要用 SwiftShader 的 headless chromium（`--use-angle=swiftshader --enable-unsafe-swiftshader`）。
 - 每日自動流程與資料檔說明在 `README.md` 的「資料檔」表。
