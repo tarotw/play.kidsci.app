@@ -84,6 +84,7 @@ nav.crumbs a{color:var(--muted)}
 h1{font-size:26px;line-height:1.4;margin:0 0 6px}
 h2{font-size:20px;margin:0 0 10px}
 .meta{color:var(--muted);font-size:15px;margin:0}
+.meta .gift{display:block;margin-top:8px;padding:8px 12px;border-radius:12px;background:#3a2a10;border:1px solid #f2c06b;color:#ffd58a;font-size:16px}
 .tag{display:inline-block;border-radius:99px;padding:1px 10px;font-size:14px;background:var(--panel-2);margin-right:6px}
 .tag.vip{background:#5a4520;color:var(--gold)}
 .captain{display:flex;gap:12px;align-items:flex-start}
@@ -217,8 +218,8 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
             player = (f'<iframe title="用 Apple Podcasts 收聽：{esc(title)}" src="{esc(embed)}" loading="lazy" allow="autoplay *; encrypted-media *; clipboard-write" '
                       'sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"></iframe>') if embed else ""
             buttons = "".join(f'<a class="btn" href="{esc(listen[k])}" rel="noopener">{label}{" 訂閱收聽" if vip else ""}</a>' for k, label in (("apple", "🍎 Apple Podcasts"), ("spotify", "🟢 Spotify")) if listen.get(k))
-            how = (f"👑 這一集是訂閱收聽：在 Apple Podcasts 或 Spotify 訂閱「{name}」，就能聽完整集，還能解鎖全部 {n_sub} 集訂閱收聽的故事。" if vip
-                   else "▶ 免費聽！直接在這裡播放，或到 App 按「追蹤」，新的一集就會自己出現。")
+            how = (f"👑 這一集是訂閱收聽：在 Apple Podcasts 或 Spotify 訂閱「{name}」，就能聽完整集，還能解鎖全部 {n_sub} 集訂閱收聽的故事。<strong class=\"gift\">🎁 訂閱第一個月免費，先聽聽看再決定！</strong>" if vip
+                   else f"▶ 免費聽！直接在這裡播放，或到 App 按「追蹤」，新的一集就會自己出現。另外還有 {n_sub} 集訂閱收聽的故事，訂閱第一個月免費。")
             games = (f'<section class="card"><h2>🎮 聽完來玩實驗遊戲</h2><p class="meta">闖關、收集、破案！動手玩，就知道故事裡的科學是怎麼回事。</p><div class="buttons">'
                      + "".join(f'<a class="btn go" href="{esc(lab["url"])}">🎮 {esc(lab["title"])}</a>' for lab in e.get("labs") or [] if lab.get("game"))
                      + '</div></section>\n') if any(lab.get("game") for lab in e.get("labs") or []) else ""

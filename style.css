@@ -161,6 +161,10 @@ dialog::backdrop { background: rgba(3, 8, 18, 0.55); backdrop-filter: blur(2px);
 /* 頻道卡上的 Apple Podcasts、Spotify */
 .platforms { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 4px 0 12px; }
 .platforms .pf-cap { flex-basis: 100%; font-size: 13px; color: var(--muted); }
+.platforms .pf-gift { flex-basis: 100%; padding: 8px 12px; border-radius: 12px; background: linear-gradient(90deg, #fff3d6, #ffe2b8); border: 1px solid #f2c06b; color: #8a4b00; font-size: 15px; font-weight: 800; }
+.platforms .pf-more { flex-basis: 100%; font-size: 12.5px; color: #9a6a12; }
+/* 手機：黏在卡片下緣的收聽區不要太高——訂閱集數只留「第一個月免費」和按鈕（按鈕已寫「訂閱收聽」） */
+@media (max-width: 480px) { .isle-page #channel .platforms .pf-cap.sub { display: none; } .platforms .pf-gift { font-size: 14px; padding: 6px 10px; } }
 .platforms .pf { flex: 1 1 200px; justify-content: center; min-height: 52px; font-size: 16px; color: #fff; }
 .pf.apple { background: linear-gradient(#b86cf0, #8c3fd6); }
 .pf.spotify { background: linear-gradient(#2fd46a, #1db954); }
@@ -634,7 +638,7 @@ body.isle-page.has-player .isle-bar { bottom: calc(var(--player-h, 106px) + 10px
 /* 宇宙島的卡片：收聽按鈕黏在卡片下緣，介紹比較長、螢幕比較小時也不用捲就按得到 */
 .isle-page #channel .inner { overflow: visible; }
 .isle-page #channel .platforms { position: sticky; bottom: 0; z-index: 2; margin: 8px -20px 0; padding: 10px 20px calc(12px + env(safe-area-inset-bottom));
-  background: linear-gradient(rgba(255, 255, 255, 0.86), #fff 30%); }
+  background: linear-gradient(rgba(255, 255, 255, 0.97), #fff 30%); }
 .isle-page #channel .platforms .pf { min-height: 48px; flex-basis: 140px; }
 .isle-page #channel .platforms .pf { white-space: nowrap; }
 @media (max-width: 380px) { .isle-page #channel .platforms .pf { font-size: 14px; padding: 0 12px; } }

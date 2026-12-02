@@ -10,6 +10,8 @@ import { loadFavorites, isFavorite, toggleFavorite, removeFavorite, FAVORITES_EV
 const LAB_ORIGIN = 'https://lab.kidsci.app';
 const SITE = 'https://play.kidsci.app/';
 const LAB_STAMP_SECONDS = 60;
+// 訂閱的第一個月免費（Apple Podcasts、Spotify 都是）：吸引大人訂閱
+export const FREE_MONTH = '🎁 訂閱第一個月免費';
 
 const $ = (sel) => document.querySelector(sel);
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -27,6 +29,7 @@ export function stateBadge(e) {
  */
 export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = () => {}, onClear = () => {} }) {
   let labTimer = null;
+  const subCount = [...byCode.values()].filter((x) => x.state === 'subscriber').length;
 
   const stampMarks = (code) => {
     const st = getStamps();
@@ -67,7 +70,11 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
     const cap = e.state === 'subscriber'
       ? '👑 這一集是訂閱收聽：在 Apple Podcasts 或 Spotify 訂閱「科學好好聽」，就能聽完整集，還能解鎖所有訂閱集數'
       : embedUrl ? '▶ 免費聽！直接按播放，或到 App 按「追蹤」，新的一集就會自己出現' : '▶ 免費聽：到 Apple Podcasts 或 Spotify 收聽';
-    const platforms = pf ? `<div class="platforms" aria-label="收聽這一集"><span class="pf-cap">${cap}</span>${pf}</div>` : '';
+    // 吸引訂閱：訂閱集數大大寫「第一個月免費」；免費集數下面小小提醒還有多少訂閱集數
+    const gift = e.state === 'subscriber'
+      ? `<span class="pf-gift">${FREE_MONTH}，先聽聽看再決定！</span>`
+      : `<span class="pf-more">👑 還有 ${subCount} 集訂閱收聽的故事：在 App 訂閱「科學好好聽」，${FREE_MONTH.replace('🎁 訂閱', '')}</span>`;
+    const platforms = pf ? `<div class="platforms" aria-label="收聽這一集"><span class="pf-cap${e.state === 'subscriber' ? ' sub' : ''}">${cap}</span>${e.state === 'subscriber' ? gift : ''}${pf}${e.state === 'subscriber' ? '' : gift}</div>` : '';
     // 新版的實驗遊戲用橘色大按鈕；還沒重做的舊實驗維持原本的樣子
     const labs = e.labs.map((lab) => `<button class="btn ${lab.game ? 'game' : 'alt'}" type="button" data-lab="${esc(lab.url)}" data-lab-title="${esc(lab.title)}" data-code="${esc(code)}">${lab.game ? '🎮' : '🧪'} ${esc(lab.title)}</button>`).join('');
     const hasGame = e.labs.some((lab) => lab.game);

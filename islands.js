@@ -151,7 +151,7 @@ function openPeople() {
     <p class="hero" aria-hidden="true">${def.emoji}</p>
     <h2 id="people-title">${esc(def.name)}${def.id === startId ? '的最新推薦' : '的居民'}</h2>
     <p class="hint">${def.id === startId ? `最新上架的 ${x.eps.length} 集故事，先到母島來打招呼；牠們也住在自己的島上。` : `${x.eps.length} 個故事住在這裡。`}</p>
-    <p class="legend"><span class="lg can">▶ 綠色：免費聽</span><span class="lg vip">👑 金色：訂閱收聽（在 App 訂閱就能聽）</span></p>
+    <p class="legend"><span class="lg can">▶ 綠色：免費聽</span><span class="lg vip">👑 金色：訂閱收聽（在 App 訂閱就能聽，第一個月免費）</span></p>
     <ul class="eps">${rows}</ul></div>`;
   $('#people').showModal();
 }
@@ -312,7 +312,7 @@ function bind() {
   });
   ['pointerdown', 'keydown', 'wheel'].forEach((t) => window.addEventListener(t, resetIdle, { passive: true }));
 }
-const LISTEN = { public: '▶ 免費聽（Apple Podcasts、Spotify）', subscriber: '👑 訂閱收聽（Apple Podcasts、Spotify 訂閱就能聽）' };
+const LISTEN = { public: '▶ 免費聽（Apple Podcasts、Spotify）', subscriber: '👑 訂閱收聽（Apple Podcasts、Spotify 訂閱就能聽，第一個月免費）' };
 function showTip(code, x, y) {
   const tip = $('#isle-tip');
   if (!code || document.querySelector('dialog[open]')) { tip.hidden = true; return; }

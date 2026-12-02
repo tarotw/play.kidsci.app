@@ -85,7 +85,7 @@ def main() -> None:
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": "科學好好聽是什麼？", "acceptedAnswer": {"@type": "Answer", "text": "科學好好聽是給孩子聽的科普 Podcast，用有趣的故事介紹恐龍、太空、動物、人體、物理和科技。"}},
             {"@type": "Question", "name": "宇宙島怎麼玩？", "acceptedAnswer": {"@type": "Answer", "text": "每一集故事是一個住在浮空島上的小居民。拖曳轉動畫面、點小居民就能聽到這一集的介紹（還可以念出來），也可以按「去別的島」坐火箭到其他島。"}},
-            {"@type": "Question", "name": "哪裡可以收聽科學好好聽？", "acceptedAnswer": {"@type": "Answer", "text": "在 Apple Podcasts 和 Spotify 都可以收聽。宇宙島上點一下小居民就會看到這一集的介紹，綠色的免費聽集數可以直接在卡片裡的 Apple Podcasts 播放器聽完整一集，也可以點按鈕到 Apple Podcasts 或 Spotify 收聽；金色皇冠是訂閱收聽的集數，在 Apple Podcasts 或 Spotify 訂閱「科學好好聽」就能聽完整集。"}},
+            {"@type": "Question", "name": "哪裡可以收聽科學好好聽？", "acceptedAnswer": {"@type": "Answer", "text": "在 Apple Podcasts 和 Spotify 都可以收聽。宇宙島上點一下小居民就會看到這一集的介紹，綠色的免費聽集數可以直接在卡片裡的 Apple Podcasts 播放器聽完整一集，也可以點按鈕到 Apple Podcasts 或 Spotify 收聽；金色皇冠是訂閱收聽的集數，在 Apple Podcasts 或 Spotify 訂閱「科學好好聽」就能聽完整集，訂閱第一個月免費。"}},
             {"@type": "Question", "name": "適合幾歲的孩子？", "acceptedAnswer": {"@type": "Answer", "text": "適合 4 到 12 歲的孩子，大人陪著一起聽也很有趣。"}},
         ]},
     ]
@@ -122,7 +122,7 @@ def main() -> None:
              "<h2>科學好好聽-宇宙島：兒童科普 Podcast 互動地圖</h2>",
              f"<p>《{NAME}》是給孩子聽的科普 Podcast。科學好好聽-宇宙島把 {total} 集科學故事變成住在浮空島上的小居民："
              f"拖曳轉動畫面、點一下小居民就能看到這一集的介紹，再到 "
-             f'<a href="{APPLE}">Apple Podcasts</a> 或 <a href="{SPOTIFY}">Spotify</a> 收聽：其中 {free} 集免費聽，卡片裡就有播放器；其他 {total - free} 集是訂閱收聽，訂閱「科學好好聽」就能全部解鎖。'
+             f'<a href="{APPLE}">Apple Podcasts</a> 或 <a href="{SPOTIFY}">Spotify</a> 收聽：其中 {free} 集免費聽，卡片裡就有播放器；其他 {total - free} 集是訂閱收聽，訂閱「科學好好聽」就能全部解鎖，第一個月免費。'
              "適合 4 到 12 歲的孩子，親子一起學恐龍、太空、動物、人體、物理和科技。"
              '聽完還可以到 <a href="https://lab.kidsci.app/">科學好好聽 實驗遊戲</a> 動手玩科學。</p>']
     for gid in [None] + list(groups):
