@@ -90,6 +90,7 @@ iframe{width:100%;max-width:660px;height:175px;border:0;border-radius:12px;margi
 .btn{display:inline-block;padding:10px 18px;border-radius:12px;text-decoration:none;font-weight:700;color:#1b1d33;background:var(--teal)}
 .btn.go{background:linear-gradient(90deg,#f6c27a,#f2b38a);font-size:18px}
 .btn.alt{background:var(--panel-2);color:var(--text);border:1px solid var(--line)}
+.btn.fav.on{border-color:#ff7a9a;color:#ffb3c4}
 ul.eps{list-style:none;margin:0;padding:0}
 ul.eps li{padding:10px 0;border-top:1px solid var(--line)}
 ul.eps li:first-child{border-top:0}
@@ -99,7 +100,9 @@ footer{color:var(--muted);font-size:14px;margin:24px 0 8px}
 """
 
 
-def page(*, title: str, desc: str, url: str, image: str, image_alt: str, ld: list[dict], body: str, og_type: str = "website") -> str:
+def page(*, title: str, desc: str, url: str, image: str, image_alt: str, ld: list[dict], body: str, og_type: str = "website", fav: str = "") -> str:
+    # 單集頁：「♡ 收藏」和宇宙島的「我的最愛」共用同一份（favorites.js 的 FAVORITES_KEY）；瀏覽器不能存就不顯示
+    fav_btn = f'<button class="btn alt fav" type="button" data-fav="{esc(fav)}" aria-pressed="false" hidden>♡ 收藏</button> ' if fav else ""
     ld_html = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False, separators=(",", ":"))}</script>' for x in ld)
     return f"""<!doctype html>
 {MARK}
@@ -130,7 +133,7 @@ def page(*, title: str, desc: str, url: str, image: str, image_alt: str, ld: lis
 <body>
 <div class="wrap">
 <header><a href="/" aria-label="科學好好聽-宇宙島首頁"><img src="/assets/logo-banner.png" alt="科學好好聽" width="210" height="84"></a>
-<span class="hbtns"><button class="btn alt" type="button" data-share="{url}">🔗 分享</button> <a class="btn alt" href="/">🚀 打開宇宙島</a></span></header>
+<span class="hbtns">{fav_btn}<button class="btn alt" type="button" data-share="{url}">🔗 分享</button> <a class="btn alt" href="/">🚀 打開宇宙島</a></span></header>
 {body}
 <footer>《科學好好聽》是給 4 到 12 歲孩子聽的科普 Podcast。在 <a href="https://podcasts.apple.com/tw/podcast/id1812447277">Apple Podcasts</a>、<a href="https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv">Spotify</a> 都能收聽。<br><a href="/">科學好好聽-宇宙島</a>：每一集故事都是住在浮空島上的小居民。聽完到 <a href="https://lab.kidsci.app/">科學好好聽 實驗遊戲</a> 動手玩科學。</footer>
 </div>
@@ -144,6 +147,22 @@ document.addEventListener('click', (ev) => {{
   if (navigator.share) navigator.share({{ title, text: title, url }}).catch((e) => {{ if (!e || e.name !== 'AbortError') copy(); }});
   else copy();
 }});
+// 收藏：存在這台裝置的瀏覽器裡，宇宙島右上角的 ❤️ 看得到全部
+(() => {{
+  const b = document.querySelector('[data-fav]'); if (!b) return;
+  const KEY = 'kidsci-universe-favorites', code = b.dataset.fav;
+  const load = () => {{ try {{ const v = JSON.parse(localStorage.getItem(KEY)); return Array.isArray(v) ? v.filter((c) => typeof c === 'string') : []; }} catch {{ return []; }} }};
+  const paint = (on) => {{ b.textContent = on ? '❤️ 已收藏' : '♡ 收藏'; b.setAttribute('aria-pressed', String(on)); b.classList.toggle('on', on); }};
+  try {{ localStorage.setItem(KEY + '-test', '1'); localStorage.removeItem(KEY + '-test'); }} catch {{ return; }}
+  b.hidden = false; paint(load().includes(code));
+  b.addEventListener('click', () => {{
+    const list = load(), on = !list.includes(code);
+    try {{ localStorage.setItem(KEY, JSON.stringify(on ? [code, ...list] : list.filter((c) => c !== code))); }} catch {{ b.textContent = '⚠️ 這個瀏覽器不能存收藏'; return; }}
+    paint(on);
+    if (on) b.title = '在宇宙島右上角的 ❤️ 看全部收藏';
+  }});
+  window.addEventListener('storage', (ev) => {{ if (ev.key === KEY) paint(load().includes(code)); }});
+}})();
 </script>
 </body>
 </html>
@@ -231,7 +250,7 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
             out = root / "ep" / code / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(page(title=f"{title}｜{name}-宇宙島", desc=desc, url=url, image=site + cover.lstrip("/"), image_alt=f"《{title}》封面",
-                                ld=[ep_ld, crumbs], body=body, og_type="article"), encoding="utf-8")
+                                ld=[ep_ld, crumbs], body=body, og_type="article", fav=code), encoding="utf-8")
             keep_ep.add(code)
             urls.append((url, day(dt)))
 

@@ -749,3 +749,21 @@ body.isle-page .guide.paged { width: min(520px, calc(100vw - 32px)); }
 .btn.game { flex: 1 1 220px; min-height: 52px; justify-content: center; border: 0; color: #2a1406; font-weight: 800; background: linear-gradient(90deg, #ff8a3d, #ffc46b); box-shadow: 0 4px 12px #0005; }
 .btn.game:hover, .btn.game:focus-visible { filter: brightness(1.08); }
 .badge.lab.game { border-color: #ff8a3d; color: #ffb37a; font-weight: 800; }
+
+/* ---------- 我的最愛（favorites.js、channel.js） ---------- */
+.fav-btn { position: relative; color: #ff6b8b; }
+.fav-count { position: absolute; top: -4px; right: -6px; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 999px; background: #ff5c84; color: #fff; font-size: 12px; font-weight: 800; line-height: 20px; text-align: center; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35); }
+#channel .btn.fav, .btn.fav { min-height: 36px; padding: 6px 14px; margin-right: 6px; font-size: 14px; border-radius: 999px; background: #fff0f4 !important; color: #b3264d !important; border: 1px solid #f5b5c6; font-weight: 700; box-shadow: none; }
+#channel .btn.fav.on, .btn.fav.on { background: #ffdbe5 !important; border-color: #ff7a9a; }
+.btn.fav.pop { animation: favpop 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.4); }
+@keyframes favpop { 40% { transform: scale(1.18); } }
+.sheet .fav-list { list-style: none; padding: 0; margin: 8px 0; }
+.sheet .fav-row { display: flex; align-items: center; gap: 8px; padding: 8px 0; border-top: 1px solid var(--line); }
+.sheet .fav-row:first-child { border-top: 0; }
+.sheet .fav-row .jl { flex: 1; min-width: 0; line-height: 1.4; }
+.sheet .fav-row .badge { flex: none; }
+.sheet .fav-x { flex: none; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: transparent; color: inherit; font-size: 15px; cursor: pointer; }
+.sheet .fav-x:hover { background: rgba(255, 92, 132, 0.15); }
+.sheet .fav-note { font-size: 13px; }
+@media (max-width: 420px) { .sheet .fav-row .badge { display: none; } }
+@media (prefers-reduced-motion: reduce) { .btn.fav.pop { animation: none; } }

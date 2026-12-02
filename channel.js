@@ -5,6 +5,7 @@ import { speakLines, stopSpeaking, pauseSpeaking, resumeSpeaking, canSpeak } fro
 
 import { shortIntro } from './episode-intro.js';
 import { episodeArtwork, episodeArtworkSources, episodeMeta } from './episode-profile.js';
+import { loadFavorites, isFavorite, toggleFavorite, removeFavorite, FAVORITES_EVENT, FAVORITES_KEY } from './favorites.js';
 
 const LAB_ORIGIN = 'https://lab.kidsci.app';
 const SITE = 'https://play.kidsci.app/';
@@ -95,7 +96,7 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
           <h2 id="ch-title">${esc(e.title)}</h2>
           <p class="episode-meta">${esc(episodeMeta(e))}</p>
           <p class="hint">${iconMarkup(iconFor(e))} ${esc(code)} 台 ${stateBadge(e)} ${stampMarks(code)}</p>
-          <p class="share-line"><button type="button" class="btn share" data-share="${SITE}ep/${esc(code)}/" data-share-title="${esc(e.title)}｜科學好好聽">🔗 分享這一集</button></p>
+          <p class="share-line">${favButton(code)}<button type="button" class="btn share" data-share="${SITE}ep/${esc(code)}/" data-share-title="${esc(e.title)}｜科學好好聽">🔗 分享這一集</button></p>
         </div>
       </header>
       ${embed}</section>
@@ -224,6 +225,51 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
     $('#lab').close();
   }
 
+  // ---------- 我的最愛 ----------
+  function favButton(code) {
+    const on = isFavorite(code);
+    return `<button type="button" class="btn fav${on ? ' on' : ''}" data-fav="${esc(code)}" aria-pressed="${on}">${on ? '❤️ 已收藏' : '♡ 收藏'}</button>`;
+  }
+  function paintFavButtons(code, on) {
+    document.querySelectorAll(`[data-fav="${CSS.escape(code)}"]`).forEach((b) => {
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', String(on));
+      b.textContent = on ? '❤️ 已收藏' : '♡ 收藏';
+    });
+  }
+  function paintFavCount() {
+    const n = loadFavorites().filter((c) => byCode.has(c)).length;
+    const badge = $('#fav-count');
+    if (badge) { badge.textContent = n; badge.hidden = !n; }
+    $('#fav-btn')?.setAttribute('aria-label', n ? `我的最愛，收藏了 ${n} 集` : '我的最愛');
+  }
+  function openFavorites() {
+    const favs = loadFavorites().filter((c) => byCode.has(c));
+    const row = (code) => {
+      const e = byCode.get(code);
+      return `<li class="fav-row"><button type="button" class="jl" data-open-ch="${esc(code)}">${iconMarkup(iconFor(e))} ${esc(code)} 台｜${esc(e.title)}</button>
+        ${stateBadge(e)}<button type="button" class="fav-x" data-unfav="${esc(code)}" aria-label="把「${esc(e.title)}」移出我的最愛">✕</button></li>`;
+    };
+    $('#journal').innerHTML = `<div class="inner">
+      <button class="close" type="button" data-close aria-label="關閉">✕</button>
+      <h2 id="journal-title">❤️ 我的最愛</h2>
+      ${favs.length
+        ? `<p>收藏了 ${favs.length} 集，點一下就能再聽一次。</p><ul class="fav-list">${favs.map(row).join('')}</ul>`
+        : '<p class="hint">還沒有收藏。打開一集故事，按「♡ 收藏」，喜歡的故事就會住進這裡！</p>'}
+      <p class="hint fav-note">收藏存在這台裝置的瀏覽器裡；換手機、換瀏覽器或清除網站資料就看不到了。</p></div>`;
+    if (!$('#journal').open) $('#journal').showModal();
+  }
+  document.addEventListener(FAVORITES_EVENT, (ev) => { paintFavButtons(ev.detail.code, ev.detail.on); paintFavCount(); });
+  // 另一個分頁（例如單集頁）改了收藏：這裡的按鈕和數字跟著更新
+  window.addEventListener('storage', (ev) => {
+    if (ev.key !== FAVORITES_KEY) return;
+    const favs = new Set(loadFavorites());
+    document.querySelectorAll('[data-fav]').forEach((b) => paintFavButtons(b.dataset.fav, favs.has(b.dataset.fav)));
+    paintFavCount();
+  });
+  $('#fav-btn')?.addEventListener('click', openFavorites);
+  paintFavCount();
+
   // ---------- 航行日誌 ----------
   function openJournal() {
     const st = getStamps();
@@ -232,6 +278,7 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
       <button class="close" type="button" data-close aria-label="關閉">✕</button>
       <h2 id="journal-title">📔 航行日誌</h2>
       <p>👂 耳朵章 ${st.ear.length} 枚 · ✋ 小手章 ${st.hand.length} 枚 · 🏅 任務勳章 ${st.missions.length} 枚 · 🧠 猜對 ${st.guess} 題 · 🔭 拜訪過 ${st.seen.length} 台</p>
+      <p><button type="button" class="btn fav" data-open-favs>❤️ 我的最愛 ${loadFavorites().filter((c) => byCode.has(c)).length} 集</button></p>
       <h3>去聽過的故事</h3><ul>${st.ear.map(line).join('') || '<li class="hint">還沒有，找一個發光的東西聽聽看！</li>'}</ul>
       <h3>玩過的實驗遊戲和實驗</h3><ul>${st.hand.map(line).join('') || '<li class="hint">還沒有</li>'}</ul>
       <button class="btn alt" type="button" id="clear-stamps">清除航行日誌</button></div>`;
@@ -245,6 +292,16 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
     if (lab) { openLab(lab.dataset.lab, lab.dataset.labTitle, lab.dataset.code); return; }
     const shareBtn = t.closest('[data-share]');
     if (shareBtn) { shareLink(shareBtn); return; }
+    const favBtn = t.closest('[data-fav]');
+    if (favBtn) {
+      const { on, saved } = toggleFavorite(favBtn.dataset.fav);
+      if (on) { favBtn.classList.remove('pop'); void favBtn.offsetWidth; favBtn.classList.add('pop'); }
+      if (!saved) favBtn.textContent = '⚠️ 這個瀏覽器不能存收藏';
+      return;
+    }
+    const unfav = t.closest('[data-unfav]');
+    if (unfav) { removeFavorite(unfav.dataset.unfav); openFavorites(); return; }
+    if (t.closest('[data-open-favs]')) { openFavorites(); return; }
     if (t.closest('[data-close]')) { t.closest('dialog').close(); return; }
     if (t.closest('[data-podcast]')) { stopTalk(); mountPodcast(); return; }
     const talkBtn = t.closest('[data-talk]');
@@ -270,5 +327,5 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
     if (ev.origin === LAB_ORIGIN && ev.data?.type === 'kidsci-lab-done' && $('#lab').open) addStamp('hand', $('#lab').dataset.code);
   });
 
-  return { openChannel, openJournal, stampMarks };
+  return { openChannel, openJournal, openFavorites, stampMarks };
 }
