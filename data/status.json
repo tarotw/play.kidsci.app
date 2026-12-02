@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-02T09:21:24Z",
+ "generated": "2026-12-02T18:30:22Z",
  "spotifyChecked": true,
  "episodes": {
   "127": [
+   {
+    "guid": "cmx1w7qz603kq01wz5jcvg2e8",
+    "title": "〈潛入火山肚子裡！大碗公湖與噴水鬧鐘｜EP.127〉",
+    "link": "https://open.firstory.fm/story/cmx1w7qz603kq01wz5jcvg2e8",
+    "pubDate": "Tue, 01 Dec 2026 22:02:05 GMT",
+    "audio": "https://m.cdn.firstory.me/track/cmdpx4cs200ax01xldg5ta89p/cmx1w7qz603kq01wz5jcvg2e8/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmdpx4cs200ax01xldg5ta89p%2Fcmx1w7qz603kr01wz0l0qhxmo.mp3?v=1795960047243",
+    "duration": 1061,
+    "episodeType": "full",
+    "artwork": "https://image.firstory-cdn.me/Image/cmdpx4cs200ax01xldg5ta89p/uq3oD6ucEIcUb9PWuzSeI.jpg",
+    "artworkIsEpisode": true,
+    "intro": "火山肚子裡竟然有高速公路？除了噴岩漿，火山旁邊還住著會噴水柱的「守時鬧鐘」？快跟著科學隊長一起啟動縮小燈，鑽進火山家裡看看！我們還要去參觀美得像仙境的「大碗公湖」喔！",
+    "matchedBy": "code",
+    "labeledPublic": false,
+    "trailerOnly": false,
+    "apple": {
+     "trackId": 1000805138819,
+     "url": "https://podcasts.apple.com/tw/podcast/%E6%BD%9B%E5%85%A5%E7%81%AB%E5%B1%B1%E8%82%9A%E5%AD%90%E8%A3%A1-%E5%A4%A7%E7%A2%97%E5%85%AC%E6%B9%96%E8%88%87%E5%99%B4%E6%B0%B4%E9%AC%A7%E9%90%98-ep-127/id1812447277?i=1000805138819&uo=4"
+    },
+    "spotify": true
+   },
    {
     "guid": "cmx2w1zh201ey01tqgggd4av1",
     "title": "〈預告影片｜潛入火山肚子裡！大碗公湖與噴水鬧鐘〉",
