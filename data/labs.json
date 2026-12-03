@@ -2208,5 +2208,58 @@
    "240"
   ],
   "game": true
+ },
+ {
+  "id": "B33",
+  "slug": "hoverbird",
+  "title": "當一天蜂鳥",
+  "question": "蜂鳥能停在空中吸花蜜，可是能量燒得超快！記住哪朵花補好了、趕走來搶的蜂鳥，天黑前存夠能量再「蟄伏」過夜。再用蜂鳥的眼睛，找出人眼看不出來的顏色！",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/hoverbird/",
+  "episodes": [
+   "222"
+  ],
+  "game": true
+ },
+ {
+  "id": "B34",
+  "slug": "skypirate",
+  "title": "天空海盜軍艦鳥和森林 DJ 琴鳥",
+  "question": "軍艦鳥是海鳥，羽毛卻不防水、也不會潛水，牠怎麼在海上吃飯、睡覺？當一隻軍艦鳥去空中搶魚、邊飛邊打盹，再幫琴鳥記住森林的聲音、表演給母鳥聽！",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/skypirate/",
+  "episodes": [
+   "215",
+   "214"
+  ],
+  "game": true
+ },
+ {
+  "id": "B32",
+  "slug": "wingshape",
+  "title": "翅膀王牌飛行員",
+  "question": "信天翁、老鷹、雉雞、雨燕的翅膀長得都不一樣，飛法也不一樣！輪流當這幾種鳥完成飛行任務，再親手造一隻飛得起來的鳥。",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/wingshape/",
+  "episodes": [
+   "193",
+   "191"
+  ],
+  "game": true
+ },
+ {
+  "id": "B35",
+  "slug": "canopyhunt",
+  "title": "樹冠刺客角鵰：雨林怪咖大調查",
+  "question": "雨林的樹葉這麼密，看不到獵物怎麼打獵？當一隻角鵰：停下來豎起「大餅臉」聽聲音、在樹枝間急轉、把樹懶從樹上拔起來，再回巢撕成小條餵寶寶！還要幫眼鏡猴、水豚、霍加狓用牠們的怪本領過關。",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/canopyhunt/",
+  "episodes": [
+   "216",
+   "232",
+   "206",
+   "212"
+  ],
+  "game": true
  }
 ]
