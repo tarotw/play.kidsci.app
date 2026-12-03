@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T16:06:11Z",
+ "generated": "2026-12-03T22:18:38Z",
  "shows": {
   "curiosity": {
    "name": "科學好好聽：好奇號・宇宙大冒險",
@@ -4303,6 +4303,31 @@
     }
    ],
    "artworkLocal": "assets/episode-covers/a1be13ce0ef561246de6.jpg"
+  },
+  {
+   "code": "259",
+   "title": "自然界的土木工程大師：河狸與牠們的太空級水壩",
+   "home": "l03",
+   "zone": "淡水與濕地",
+   "also": [],
+   "state": "subscriber",
+   "listen": {
+    "apple": "https://podcasts.apple.com/tw/podcast/%E8%87%AA%E7%84%B6%E7%95%8C%E7%9A%84%E5%9C%9F%E6%9C%A8%E5%B7%A5%E7%A8%8B%E5%A4%A7%E5%B8%AB-%E6%B2%B3%E7%8B%B8%E8%88%87%E7%89%A0%E5%80%91%E7%9A%84%E5%A4%AA%E7%A9%BA%E7%B4%9A%E6%B0%B4%E5%A3%A9-ep-259/id1812447277?i=1000804677953",
+    "spotify": "https://open.spotify.com/episode/4JI6XrsUBWW6zX6Tu8pTqG",
+    "pubDate": "2026-12-03T22:00:00Z"
+   },
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/2d/70/c9/2d70c9e1-af10-3c2e-5a58-4f1d53802dac/1cc3f02e-82df-4c73-8c9a-5aa77be92e60.jpg/600x600bb.jpg",
+   "intro": "誰說蓋水壩一定要怪手？自然的「建築大師」河狸，竟然能蓋出連太空中都看得見的 850 公尺超級水壩！牠們不僅有內建鐵質的「生物電鋸」門牙，還能變身氣候英雄，在森林大火中創造火燒不進的綠色奇蹟！快跟著科學隊長和浩奇博士，潛入水下看看這些圓滾滾工程師的秘密武器吧！",
+   "labs": [
+    {
+     "id": "F03",
+     "title": "河狸的水壩和祕密小屋",
+     "question": "河狸為什麼要蓋水壩？幫牠咬樹、堵住小溪，把家門藏到水面下，再蓋一間大野狼進不來的小屋！",
+     "url": "https://lab.kidsci.app/beaver/",
+     "game": true
+    }
+   ],
+   "artworkLocal": "assets/episode-covers/30a00c96d58d315ee6d0.jpg"
   },
   {
    "code": "50",

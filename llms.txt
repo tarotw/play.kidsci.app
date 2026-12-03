@@ -1,6 +1,6 @@
 # 科學好好聽-宇宙島
 
-> 《科學好好聽》是台灣的繁體中文兒童科普 Podcast，給 4 到 12 歲的孩子和家長。宇宙島（https://play.kidsci.app/）把 234 集科學故事變成住在 3D 浮空島上的小居民：一座島一個主題（恐龍、動物、深海、太空、人體、物理、科技…），每一集都有自己的介紹頁，可以連到 Apple Podcasts、Spotify 收聽（161 集免費）。
+> 《科學好好聽》是台灣的繁體中文兒童科普 Podcast，給 4 到 12 歲的孩子和家長。宇宙島（https://play.kidsci.app/）把 235 集科學故事變成住在 3D 浮空島上的小居民：一座島一個主題（恐龍、動物、深海、太空、人體、物理、科技…），每一集都有自己的介紹頁，可以連到 Apple Podcasts、Spotify 收聽（161 集免費）。
 
 - 收聽：[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1812447277)、[Spotify](https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv)
 - 每一集的介紹頁：https://play.kidsci.app/ep/<集數代碼>/（例如 https://play.kidsci.app/ep/117/）
@@ -12,7 +12,7 @@
 - [🌴 雨林島](https://play.kidsci.app/isle/rainforest/)：好濕好熱！雨林島上有好高的大樹和瀑布，樹懶、巨嘴鳥都住在這裡。（14 集）
 - [🦁 莽原島](https://play.kidsci.app/isle/savanna/)：金黃色的草原一望無際，獅子、長頸鹿、大象都在這裡散步。（13 集）
 - [🌵 沙漠島](https://play.kidsci.app/isle/desert/)：沙丘、仙人掌和綠洲！這裡的居民都是耐熱高手。（7 集）
-- [🐸 淡水濕地島](https://play.kidsci.app/isle/wetland/)：河邊、池塘和沼澤：鱷魚、美西螈、鱷雀鱔，還有把寶寶含在嘴裡的魚，都住在水邊！（5 集）
+- [🐸 淡水濕地島](https://play.kidsci.app/isle/wetland/)：河邊、池塘和沼澤：鱷魚、美西螈、鱷雀鱔，還有把寶寶含在嘴裡的魚，都住在水邊！（6 集）
 - [🐾 動物大觀園島](https://play.kidsci.app/isle/zoo/)：歡迎光臨動物大觀園！這裡的居民最多，還有摩天輪可以坐。（18 集）
 - [🐋 深海島](https://play.kidsci.app/isle/ocean/)：整座島都是一個大大的海洋！鯨魚、鯊魚、章魚和珊瑚都游來游去。（23 集）
 - [🕊️ 天空冰原島](https://play.kidsci.app/isle/sky/)：我們站在雲朵上！鳥兒、會飛的動物、天氣，還有高山上的雪豹和南極的企鵝都住在這裡。（13 集）

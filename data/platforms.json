@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T16:06:11Z",
+ "generated": "2026-12-03T22:18:38Z",
  "firstory": {
   "https://open.firstory.fm/story/cmdpx4cur00cq01xld19aha50": {
    "spotify": "https://open.spotify.com/episode/3LeJFdsCDBCpJGKXBftJ8v",
@@ -744,7 +744,7 @@
  },
  "apple": {
   "show": "https://podcasts.apple.com/tw/podcast/%E7%A7%91%E5%AD%B8%E5%A5%BD%E5%A5%BD%E8%81%BD/id1812447277",
-  "total": 230,
+  "total": 231,
   "episodes": [
    {
     "title": "〈登月大冒險：阿波羅 11 號、史上最強火箭與人類的一大步｜EP.117〉",
@@ -3014,6 +3014,15 @@
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/69/8b/8c698bc3-992e-6aa3-7224-ab0df78ccbf6/mza_14113867532434797741.jpg/600x600bb.jpg",
     "sub": false,
     "intro": "火山肚子裡竟然有高速公路？除了噴岩漿，火山旁邊還住著會噴水柱的「守時鬧鐘」？快跟著科學隊長一起啟動縮小燈，鑽進火山家裡看看！我們還要去參觀美得像仙境的「大碗公湖」喔！"
+   },
+   {
+    "title": "〈自然界的土木工程大師：河狸與牠們的太空級水壩｜EP.259〉",
+    "url": "https://podcasts.apple.com/tw/podcast/%E8%87%AA%E7%84%B6%E7%95%8C%E7%9A%84%E5%9C%9F%E6%9C%A8%E5%B7%A5%E7%A8%8B%E5%A4%A7%E5%B8%AB-%E6%B2%B3%E7%8B%B8%E8%88%87%E7%89%A0%E5%80%91%E7%9A%84%E5%A4%AA%E7%A9%BA%E7%B4%9A%E6%B0%B4%E5%A3%A9-ep-259/id1812447277?i=1000804677953",
+    "guid": "cmx1wa35x08ar01vg51ya0i0n",
+    "date": "2026-12-03T22:00:00Z",
+    "intro": "誰說蓋水壩一定要怪手？自然的「建築大師」河狸，竟然能蓋出連太空中都看得見的 850 公尺超級水壩！牠們不僅有內建鐵質的「生物電鋸」門牙，還能變身氣候英雄，在森林大火中創造火燒不進的綠色奇蹟！快跟著科學隊長和浩奇博士，潛入水下看看這些圓滾滾工程師的秘密武器吧！",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/2d/70/c9/2d70c9e1-af10-3c2e-5a58-4f1d53802dac/1cc3f02e-82df-4c73-8c9a-5aa77be92e60.jpg/600x600bb.jpg",
+    "sub": true
    }
   ],
   "searched": {
@@ -3090,6 +3099,11 @@
   "show": "https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv",
   "source": "api",
   "episodes": [
+   {
+    "title": "〈自然界的土木工程大師：河狸與牠們的太空級水壩｜EP.259〉",
+    "url": "https://open.spotify.com/episode/4JI6XrsUBWW6zX6Tu8pTqG",
+    "date": "2026-12-03"
+   },
    {
     "title": "〈潛入火山肚子裡！大碗公湖與噴水鬧鐘｜EP.127〉",
     "url": "https://open.spotify.com/episode/0aN8jF2RGfMTwkB7wEJcyC",
@@ -4269,10 +4283,10 @@
  },
  "log": [
   "Firstory 單集頁：這次看了 0 頁；148 集裡有 Spotify 連結 148 集、Apple 連結 91 集",
-  "Apple：節目共 230 集；Lookup 拿到 151 集",
-  "Apple 網頁：全部 227 集，其中訂閱者專屬 73 集",
-  "Apple：一集一集搜尋 0 集；全部共 228 集（之前 228 集）",
+  "Apple：節目共 231 集；Lookup 拿到 151 集",
+  "Apple 網頁：全部 228 集，其中訂閱者專屬 74 集",
+  "Apple：一集一集搜尋 0 集；全部共 229 集（之前 228 集）",
   "Spotify 節目 ID：1eyISRdcgDTwZqIqrP1qKv",
-  "Spotify API：235 集"
+  "Spotify API：236 集"
  ]
 }
