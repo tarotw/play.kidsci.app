@@ -59,7 +59,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/fc/b5/1e/fcb51ec6-4fc3-3e5b-770c-da9df1b97e32/0855ba79-c502-4bfc-8189-eff21c4d28f6.jpg/600x600bb.jpg",
    "intro": "潛入幾千公尺深的漆黑大海，竟然有一隻拖著 10 公尺長「絲帶」的巨大幽靈？牠不靠噴毒液，而是靠「抱抱」來抓獵物！更神奇的是，牠還是小魚們的移動避風港喔。趕快來聽聽這隻連科學家都一百年見不到幾次的深海巨獸——冥河水母的神祕故事吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B24",
+     "title": "深海巨眼大魷魚",
+     "question": "漆黑的深海裡，巨烏賊和大王酸漿魷用足球大的眼睛看遠方的光暈、躲開抹香鯨，再用吸盤或鉤爪抓滑溜溜的魚。換你當深海巨怪，再當科學家用電子水母把牠請到鏡頭前！",
+     "url": "https://lab.kidsci.app/glowsquid/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/8bd4ad75ede267da22a4.jpg"
   },
   {
@@ -2688,7 +2696,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e1/7b/e3/e17be395-9f76-5b44-d733-dd7605517888/mza_17126683680367640763.jpg/600x600bb.jpg",
    "intro": "當莎士比亞在寫劇本時，這隻鯊魚可能才剛出生！地球上最長壽的脊椎動物——格陵蘭鯊，竟然可以活超過 400 年！雖然牠游得比小寶寶爬行還要慢，卻是個厲害的「睡夢殺手」。快跟著科學隊長一起潛入北極深海，看看這位「時間領主」的神奇傳說！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B25",
+     "title": "400 歲的慢動作鯊魚",
+     "question": "格陵蘭鯊游得跟小寶寶爬一樣慢，怎麼抓得到海豹？又怎麼知道牠可能快 400 歲了？先當一次偷襲的鯊魚，再從牠的眼睛裡找出年紀！",
+     "url": "https://lab.kidsci.app/oldshark/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/72b1da2d849286bdd383.jpg"
   },
   {
@@ -3402,7 +3418,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/40/6c/47/406c474d-f660-e0db-d25f-1003b3f1b7e5/4c2d5d34-5e81-4353-ae8c-530a8151ff6a.jpg/600x600bb.jpg",
    "intro": "海豚不只是可愛的表演者，牠們是擁有複雜社會、會使用工具、甚至會「吸毒」的高智商外星文明！從透視眼到流體力學捕獵，這集帶你深入探索海洋智者的秘密生活！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B26",
+     "title": "虎鯨浪花戰術",
+     "question": "南極的虎鯨會好幾隻並排衝向浮冰，一起拍尾巴掀起大浪，把海豹沖下冰！跟著節拍指揮虎鯨小隊：為什麼一定要「一起」拍，浪才會變大？再當鯊魚灣的海豚媽媽，用聲納看穿沙子、戴海綿找魚。",
+     "url": "https://lab.kidsci.app/orcawave/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/137919efc09bf46e23cd.jpg"
   },
   {
@@ -3641,7 +3665,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/f2/ed/ef/f2edefc2-d4bb-b0ad-d803-c7c42543dc9c/22ffc1a9-82fd-4768-a4c3-84ae7488d519.jpg/600x600bb.jpg",
    "intro": "你知道龐大的海底建築「大堡礁」，其實是一群微小的「珊瑚蟲」蓋出來的嗎？從太空中甚至能看到這個超威的海底社區喔！快跟著科學隊長一起下海，探索這個色彩繽紛的海底都市吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B27",
+     "title": "珊瑚礁守護隊",
+     "question": "小小的珊瑚蟲怎麼蓋出從太空都看得到的大堡礁？把珊瑚種在陽光照得到的地方、派釉彩蠟膜蝦夫妻翻倒棘冠海星、撐過海洋熱浪，再當一次會吐胃、會斷臂重生的藍指海星！",
+     "url": "https://lab.kidsci.app/reefguard/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/406cf5c7756dd47ee748.jpg"
   },
   {
@@ -3658,7 +3690,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/b0/ff/fe/b0fffe3b-4ecd-5718-50c5-782206fa6b14/b29e7e10-b337-48b8-b0c9-22d7423cf18b.jpg/600x600bb.jpg",
    "intro": "沒想到平靜美麗的珊瑚礁，就像是海洋裡最擁擠熱鬧的大城市！為了爭一口飯吃，魚兒們有的演化出鐵鎚般的拳頭，有的甚至能偷別人的毒刺來防身？一場超級瘋狂的海底求生淘汰賽即將開始！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B27",
+     "title": "珊瑚礁守護隊",
+     "question": "小小的珊瑚蟲怎麼蓋出從太空都看得到的大堡礁？把珊瑚種在陽光照得到的地方、派釉彩蠟膜蝦夫妻翻倒棘冠海星、撐過海洋熱浪，再當一次會吐胃、會斷臂重生的藍指海星！",
+     "url": "https://lab.kidsci.app/reefguard/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/a72f789d4aa0821d1fcf.jpg"
   },
   {
@@ -3938,7 +3978,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/cd/cc/6a/cdcc6a64-5d56-395c-1e98-2ee8a727715b/1433a366-38ab-494c-927b-247c6fef4eca.jpg/600x600bb.jpg",
    "intro": "穿著華麗瓷器外衣的釉彩蠟膜蝦，竟然是海洋中最殘忍的「海星收割機」？牠們如何聯手對付比自己大十幾倍的毒星君？快來聽這場微型海洋救世主的驚心動魄故事！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B27",
+     "title": "珊瑚礁守護隊",
+     "question": "小小的珊瑚蟲怎麼蓋出從太空都看得到的大堡礁？把珊瑚種在陽光照得到的地方、派釉彩蠟膜蝦夫妻翻倒棘冠海星、撐過海洋熱浪，再當一次會吐胃、會斷臂重生的藍指海星！",
+     "url": "https://lab.kidsci.app/reefguard/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/3a3455f4b67cb1bf45ce.jpg"
   },
   {
@@ -3987,7 +4035,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/db/76/3e/db763e16-140f-4166-9dee-0f023a37a7eb/420bc680-5786-41ce-9d00-12371af5bf31.jpg/600x600bb.jpg",
    "intro": "你知道海底有一台「自帶寶藍色」的天然掃地機器人嗎？慢吞吞的藍指海星不僅沒有眼睛跟大腦，吃飯的時候竟然還會把自己的胃「吐」出來吃東西！如果不小心被切斷了手，那隻斷掉的手甚至能長成一隻全新的星星！快來跟我們一起潛入珊瑚礁城市，認識這位全身充滿黑科技的海底清道夫吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B27",
+     "title": "珊瑚礁守護隊",
+     "question": "小小的珊瑚蟲怎麼蓋出從太空都看得到的大堡礁？把珊瑚種在陽光照得到的地方、派釉彩蠟膜蝦夫妻翻倒棘冠海星、撐過海洋熱浪，再當一次會吐胃、會斷臂重生的藍指海星！",
+     "url": "https://lab.kidsci.app/reefguard/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/52e8751646e0ad552b52.jpg"
   },
   {
