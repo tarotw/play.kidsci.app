@@ -2052,5 +2052,58 @@
    "56"
   ],
   "game": true
+ },
+ {
+  "id": "J12",
+  "slug": "fossilbury",
+  "title": "快埋成化石！岩層裡的生命之書",
+  "question": "生物死掉以後，要很快被泥沙蓋住才會變成化石！趁牠們爛掉、被吃掉之前，把牠們拖進最上面那層新的泥巴裡，看岩層一頁一頁疊成生命之書。再翻開一面懸崖，找出哪一層比較老！",
+  "topic": "earth",
+  "url": "https://lab.kidsci.app/fossilbury/",
+  "episodes": [
+   "150"
+  ],
+  "game": true
+ },
+ {
+  "id": "B21",
+  "slug": "dinoclan",
+  "title": "恐龍家族分隊：看骨盆認恐龍",
+  "question": "恐龍分成兩大家族，祕密藏在骨盆裡！看恥骨和腳，把動物送進蜥臀目、鳥臀目或「不是恐龍」的門——小心，鳥和翼龍都是陷阱！再把盤古大陸拉開，找出暴龍和南方巨獸龍。",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/dinoclan/",
+  "episodes": [
+   "151",
+   "152"
+  ],
+  "game": true
+ },
+ {
+  "id": "B23",
+  "slug": "seamonster",
+  "title": "史前海洋霸主：滄龍、巨齒鯊、梅爾維爾鯨",
+  "question": "輪流當三隻史前海怪去獵食！滄龍要上去換氣、溫血的巨齒鯊餓得特別快、梅爾維爾鯨在黑暗中用聲納找獵物——牠們的身體就是遊戲規則。誰能撐到最後？",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/seamonster/",
+  "episodes": [
+   "170",
+   "171",
+   "172"
+  ],
+  "game": true
+ },
+ {
+  "id": "B22",
+  "slug": "rexhunt",
+  "title": "當一隻雷克斯暴龍：埋伏狩獵和恐龍末日",
+  "question": "暴龍跑不快，要怎麼抓到埃德蒙頓龍和三角龍？用超強的鼻子、耳朵和眼睛，躲在下風處、靠近再撲咬！再當恐龍末日偵探：小行星撞擊以後，誰撐得過又冷又暗的冬天？",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/rexhunt/",
+  "episodes": [
+   "153",
+   "154",
+   "155"
+  ],
+  "game": true
  }
 ]
