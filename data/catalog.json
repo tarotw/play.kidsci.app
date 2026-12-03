@@ -85,7 +85,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b2/b8/b6/b2b8b677-6b88-a083-2c8b-b66fd10602c6/mza_12358164203790664775.jpg/600x600bb.jpg",
    "intro": "這集我們用科學的角度，帶你重新認識「媽媽」這個角色。從懷孕時身體與大腦的巨大改變，到生產的極限挑戰，再到產後的恢復與日以繼夜的照護，每一個階段都有驚人的數據與真實的代價。你會發現，母愛不只是情感，更是一場被生物學驗證的極限任務。聽完這一集，也許你會更懂，為什麼媽媽值得被好好珍惜與感謝。",
-   "labs": [],
+   "labs": [
+    {
+     "id": "L12",
+     "title": "媽媽是超級英雄",
+     "question": "懷孕九個月，媽媽肚子裡的胃和腸子要一直大搬家！幫寶寶長大、也幫媽媽撐下去；再當一天新手爸媽，看看 24 小時照顧寶寶有多忙。",
+     "url": "https://lab.kidsci.app/momhero/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/8d7fb33d79a4e3b40aea.jpg"
   },
   {
@@ -144,7 +152,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/fb/1d/a4/fb1da438-7b2d-e24a-f1e9-87b524b4ecc3/cbf958fd-0e2d-4dd5-bb6c-619fc322d1bb.jpg/600x600bb.jpg",
    "intro": "你知道嗎？你的身體其實是由數十兆個超迷你「奈米工廠」組成的！在這個神奇工廠裡，有負責發電的粒線體、會走路的驅動蛋白，還有指揮一切的細胞核總部！快跟著我們一起縮小身體，進入細胞的微觀交響樂世界冒險吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "L09",
+     "title": "細胞工廠大亨",
+     "question": "你身上幾十兆個細胞，每一個都是奈米工廠！接訂單、照生產線把蛋白質送出去，還要顧好粒線體的電、把垃圾交給溶體回收。肚子餓沒有糖的時候，工廠要怎麼撐下去？",
+     "url": "https://lab.kidsci.app/cellfactory/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/24e99d645bda883d6822.jpg"
   },
   {
@@ -736,7 +752,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/da/79/91/da7991da-2c36-c25d-23ef-9196542a16f9/mza_12106048813666089896.jpg/600x600bb.jpg",
    "intro": "你知道你的大腦裡藏著數億個微型「接線生」嗎？他們每天忙著傳訊息讓你學會新知識！但萬一這些線路打結了，或是 AI 機器人開始胡言亂語，到底是發生了什麼事？今天科學隊長和好奇博士要帶你進入一個神奇的鏡像世界，看 AI 怎麼學會「抓重點」，還要揭開阿茲海默症遺忘的秘密，原來「連結」才是智慧的最強超能力！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "L11",
+     "title": "大腦接線員：幫記憶找到路",
+     "question": "看到蛋糕，為什麼會想起生日派對？把訊號從「看到」一站一站送到「想起來」，常走的路會變成高速公路！斑塊和糾結擋路時，你還找得到路嗎？再教一個小小 AI 分水果，看看線斷了它會怎麼亂講！",
+     "url": "https://lab.kidsci.app/brainlink/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/840bd3f7607ebde3487d.jpg"
   },
   {
@@ -1311,7 +1335,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/b9/e3/25/b9e325d9-4ba5-2f91-e58c-125e617d280e/ed4945fe-00e0-4082-afef-65d251797ea7.jpg/600x600bb.jpg",
    "intro": "你聽說過嗎？我們每個人身上都住了幾十兆個微小細胞，光是拉直體內的 DNA，就能往返太陽 20 幾次！更酷的是，現代醫學影像技術已經可以把儀器搬到病床邊甚至救護車上，直接看穿皮膚、搶救大腦！快來跟著科學隊長與浩奇博士，一起解密我們身上這座最神奇的微觀宇宙吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "L09",
+     "title": "細胞工廠大亨",
+     "question": "你身上幾十兆個細胞，每一個都是奈米工廠！接訂單、照生產線把蛋白質送出去，還要顧好粒線體的電、把垃圾交給溶體回收。肚子餓沒有糖的時候，工廠要怎麼撐下去？",
+     "url": "https://lab.kidsci.app/cellfactory/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/0bf37866b7457b6406d0.jpg"
   },
   {
@@ -1328,7 +1360,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/6c/be/7e/6cbe7eae-112c-35fd-958d-86b8106b25ef/9bc5c665-85de-42a8-bd1e-25c275188cd2.jpg/600x600bb.jpg",
    "intro": "伸出手指、向朋友微笑，甚至在操場上奔跑，這些動作全靠我們體內的無敵引擎——肌肉！你知道全身有超過640條肌肉嗎？想知道哪條肌肉是最長的？哪條是最迷你的？快跟著科學隊長和好奇博士一起解開皮膚底下的肌肉奧秘吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "L10",
+     "title": "肌肉只會拉！",
+     "question": "肌肉不會推，只會拉！用成對的二頭肌和三頭肌把果汁送到嘴邊、輕輕放下雞蛋，靠阿基里斯腱像彈弓一樣彈過跨欄；再拉臉上的肌肉，做出真心的笑和狗狗眼！",
+     "url": "https://lab.kidsci.app/musclepull/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/b66fc47aae2d1a417201.jpg"
   },
   {
@@ -1345,7 +1385,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/2a/df/18/2adf1889-1769-cca3-0055-46ef332d82a7/a9cb0bc1-2054-44a0-b43d-86275ffd0a2c.jpg/600x600bb.jpg",
    "intro": "你知道當你走一步路時，身體需要動用200條肌肉嗎？每個人夢想的「六塊肌」，其實是一整塊大肌肉？最驚奇的是，當你運動時，肌肉會釋放激素跟大腦對話，甚至幫大腦清除垃圾！快跟著科學隊長和好奇博士，一起來揭開面部表情與肌肉的神奇記憶力吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "L10",
+     "title": "肌肉只會拉！",
+     "question": "肌肉不會推，只會拉！用成對的二頭肌和三頭肌把果汁送到嘴邊、輕輕放下雞蛋，靠阿基里斯腱像彈弓一樣彈過跨欄；再拉臉上的肌肉，做出真心的笑和狗狗眼！",
+     "url": "https://lab.kidsci.app/musclepull/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/594fa371373101defe2d.jpg"
   },
   {

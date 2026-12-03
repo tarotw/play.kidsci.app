@@ -2261,5 +2261,55 @@
    "212"
   ],
   "game": true
+ },
+ {
+  "id": "L09",
+  "slug": "cellfactory",
+  "title": "細胞工廠大亨",
+  "question": "你身上幾十兆個細胞，每一個都是奈米工廠！接訂單、照生產線把蛋白質送出去，還要顧好粒線體的電、把垃圾交給溶體回收。肚子餓沒有糖的時候，工廠要怎麼撐下去？",
+  "topic": "biology",
+  "url": "https://lab.kidsci.app/cellfactory/",
+  "episodes": [
+   "s54",
+   "c16"
+  ],
+  "game": true
+ },
+ {
+  "id": "L10",
+  "slug": "musclepull",
+  "title": "肌肉只會拉！",
+  "question": "肌肉不會推，只會拉！用成對的二頭肌和三頭肌把果汁送到嘴邊、輕輕放下雞蛋，靠阿基里斯腱像彈弓一樣彈過跨欄；再拉臉上的肌肉，做出真心的笑和狗狗眼！",
+  "topic": "biology",
+  "url": "https://lab.kidsci.app/musclepull/",
+  "episodes": [
+   "s55",
+   "s56"
+  ],
+  "game": true
+ },
+ {
+  "id": "L12",
+  "slug": "momhero",
+  "title": "媽媽是超級英雄",
+  "question": "懷孕九個月，媽媽肚子裡的胃和腸子要一直大搬家！幫寶寶長大、也幫媽媽撐下去；再當一天新手爸媽，看看 24 小時照顧寶寶有多忙。",
+  "topic": "biology",
+  "url": "https://lab.kidsci.app/momhero/",
+  "episodes": [
+   "c13"
+  ],
+  "game": true
+ },
+ {
+  "id": "L11",
+  "slug": "brainlink",
+  "title": "大腦接線員：幫記憶找到路",
+  "question": "看到蛋糕，為什麼會想起生日派對？把訊號從「看到」一站一站送到「想起來」，常走的路會變成高速公路！斑塊和糾結擋路時，你還找得到路嗎？再教一個小小 AI 分水果，看看線斷了它會怎麼亂講！",
+  "topic": "biology",
+  "url": "https://lab.kidsci.app/brainlink/",
+  "episodes": [
+   "c9"
+  ],
+  "game": true
  }
 ]
