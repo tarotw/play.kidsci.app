@@ -2740,7 +2740,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/07/01/ff/0701ff20-a19a-8d18-cc3e-eef38c1de273/mza_13564474874187011504.jpg/600x600bb.jpg",
    "intro": "在非洲草原上，連獅子都要避讓三分的生物是誰？不是大象也不是犀牛，而是體重才十幾公斤的「平頭哥」蜜獾！牠們會把毒蛇當辣條啃，還會製作梯子越獄？快來認識這位地表最強硬漢",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B28",
+     "title": "狐獴哨兵",
+     "question": "站在高高的地方幫家族看著！老鷹從天上來、胡狼和蜜獾從地上來、蛇躲在草裡，每一種都要發不同的警報叫聲。叫錯會出事，亂叫大家就不信你了。再幫「平頭哥」史托菲疊東西越獄！",
+     "url": "https://lab.kidsci.app/sentinel/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/edb2ba7363943a45f451.jpg"
   },
   {
@@ -3128,7 +3136,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ec/44/1b/ec441b1b-cc92-1d5d-8eaf-b2d93b939501/mza_6146692989283397303.jpg/600x600bb.jpg",
    "intro": "你知道狐獴自帶「太陽眼鏡」和「抗毒血清」嗎？牠們還會用聲音幫同伴「按摩」喔！快來看看這群沙漠小戰士的驚人秘密！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B28",
+     "title": "狐獴哨兵",
+     "question": "站在高高的地方幫家族看著！老鷹從天上來、胡狼和蜜獾從地上來、蛇躲在草裡，每一種都要發不同的警報叫聲。叫錯會出事，亂叫大家就不信你了。再幫「平頭哥」史托菲疊東西越獄！",
+     "url": "https://lab.kidsci.app/sentinel/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/1422458ab6e6b9fcc5a6.jpg"
   },
   {
@@ -3631,7 +3647,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/31/0c/23/310c23ca-ad78-a59b-59d9-1b5ae6db25e0/54639dd9-df01-40df-8f85-e142adc74288.jpg/600x600bb.jpg",
    "intro": "你知道嗎？大白草原中最巨大的「推土機」非洲象不僅吃相霸氣，竟然還是維持環境平衡的神秘減碳幫手！還有長頸鹿與滿是刺的大樹間，竟藏著螞蟻大軍站崗的終極防禦秘密！快來聽聽非洲莽原上植物與龐大巨獸的奇妙生存戰吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B29",
+     "title": "斑點鬣狗家族：長跑追獵和螞蟻保鑣樹",
+     "question": "鬣狗不是只會撿剩菜的壞蛋！帶著斑點鬣狗家族穩穩長跑，追到角馬累了再咬；叫來夠多的同伴把獅子趕走，照女王家族的順序吃飯，連骨頭都咬碎。再當一棵哨刺金合歡，派螞蟻軍團趕走長頸鹿和大象，撐過乾季！",
+     "url": "https://lab.kidsci.app/hyenaclan/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/dfb8665b5ba30d404fa8.jpg"
   },
   {
@@ -3648,7 +3672,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/ac/f9/c6/acf9c62c-7196-25fe-d3af-186faa9ffd93/a1628e0f-44ed-4804-bdcb-046e6a9e7071.jpg/600x600bb.jpg",
    "intro": "想要體驗時速 100 公里的極速競飆嗎？！快來看草原上的速度之王獵豹如何終極追擊！還有藏在地底、高聳如城堡的超酷「白蟻帝國」，以及專門把動物大便變成黃金寶藏的神奇小蟲！草原上的生態系遠比你想的還豐富！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B29",
+     "title": "斑點鬣狗家族：長跑追獵和螞蟻保鑣樹",
+     "question": "鬣狗不是只會撿剩菜的壞蛋！帶著斑點鬣狗家族穩穩長跑，追到角馬累了再咬；叫來夠多的同伴把獅子趕走，照女王家族的順序吃飯，連骨頭都咬碎。再當一棵哨刺金合歡，派螞蟻軍團趕走長頸鹿和大象，撐過乾季！",
+     "url": "https://lab.kidsci.app/hyenaclan/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/5d81908345c7a376a297.jpg"
   },
   {
@@ -3778,7 +3810,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/b9/b9/4c/b9b94c10-c7e7-a125-8897-9c3888a614d1/fc1e4324-7186-4bdf-bf8e-adef67e730f4.jpg/600x600bb.jpg",
    "intro": "說到鬣狗，你是不是馬上想到動畫裡的搞笑壞蛋和跟班？大錯特錯啦！牠們不僅是頭腦超級聰明、咬合力比獅子還猛的無敵女戰士，而且還有超強的團隊合作能力！連牠們「在群體裡地位高低」居然都會寫進自己的基因裡！這集絕對讓你對鬣狗徹底改觀！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B29",
+     "title": "斑點鬣狗家族：長跑追獵和螞蟻保鑣樹",
+     "question": "鬣狗不是只會撿剩菜的壞蛋！帶著斑點鬣狗家族穩穩長跑，追到角馬累了再咬；叫來夠多的同伴把獅子趕走，照女王家族的順序吃飯，連骨頭都咬碎。再當一棵哨刺金合歡，派螞蟻軍團趕走長頸鹿和大象，撐過乾季！",
+     "url": "https://lab.kidsci.app/hyenaclan/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/71087bd95f317bc52c6b.jpg"
   },
   {
@@ -3877,7 +3917,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/61/ba/fb/61bafbee-8e53-1a31-c540-845c840cfec9/95faff21-b3fc-4eae-9663-f03d2c78ac06.jpg/600x600bb.jpg",
    "intro": "想像一下，非洲大草原上住著一條比休旅車還要長、身上自帶夜視鏡和隱形斗篷的王者——非洲岩蟒！牠們不僅力氣超大，連鱷魚都能吃下肚，沒想到這位霸主居然也是一位超溫暖的蛇媽媽喔！快跟著我們一起潛入沼澤，展開這場驚險又刺激的生態大冒險吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B31",
+     "title": "熱感應岩蟒和近視犀牛",
+     "question": "漆黑的夜裡，岩蟒怎麼找到獵物？看不清楚的犀牛，又怎麼知道有人來了？當一條岩蟒去狩獵、護蛋，再當一頭犀牛聽小鳥報信！",
+     "url": "https://lab.kidsci.app/pythonrhino/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/b185a28c4179d731a248.jpg"
   },
   {
@@ -3919,7 +3967,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/35/31/7b/35317bd3-a4e7-54b7-d292-8ca25ad88f5b/839df2dd-29fa-4eb8-ac0b-8f6366c0ef2a.jpg/600x600bb.jpg",
    "intro": "小朋友，你們知道嗎？犀牛以前竟然比長頸鹿還要高，甚至長得像神話裡的獨角獸！雖然牠們穿著厚厚的皮膚「鎧甲」，但其實很需要泥巴面膜來防曬喔。快來聽聽這群史前巨獸如何靠著「高科技」和「科學代孕」在現代活下去吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B31",
+     "title": "熱感應岩蟒和近視犀牛",
+     "question": "漆黑的夜裡，岩蟒怎麼找到獵物？看不清楚的犀牛，又怎麼知道有人來了？當一條岩蟒去狩獵、護蛋，再當一頭犀牛聽小鳥報信！",
+     "url": "https://lab.kidsci.app/pythonrhino/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/e7397e93cc32ec145bbf.jpg"
   },
   {
@@ -3936,7 +3992,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/ce/b5/cc/ceb5cc26-c07d-8d0d-3cf5-2437acdb5740/a73459f8-a457-4599-a026-62cf0d55f138.jpg/600x600bb.jpg",
    "intro": "你以為牛羚只是一群吃草的呆萌動物嗎？大錯特錯！牠們除了會內建能聞到50公里外的「氣象雷達」找雨水，竟然還是維持地球氣候的「隱形碳匯守護神」！快跟著我們一起參加這場驚心動魄的東非大遷徙，看牠們如何使出不可思議的「群體智慧」戰勝可怕的尼羅鱷！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B30",
+     "title": "牛羚大遷徙",
+     "question": "一百多萬頭牛羚跟著雨走，還要渡過滿是鱷魚的馬拉河！你能帶牛羚找到新草、躲開獅子、大家一起衝過河嗎？再看看牠們怎麼當莽原的除草機，擋住野火。",
+     "url": "https://lab.kidsci.app/gnutrek/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/cba903a8047d31727525.jpg"
   },
   {

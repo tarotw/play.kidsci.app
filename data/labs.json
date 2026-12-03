@@ -2156,5 +2156,57 @@
    "200"
   ],
   "game": true
+ },
+ {
+  "id": "B28",
+  "slug": "sentinel",
+  "title": "狐獴哨兵",
+  "question": "站在高高的地方幫家族看著！老鷹從天上來、胡狼和蜜獾從地上來、蛇躲在草裡，每一種都要發不同的警報叫聲。叫錯會出事，亂叫大家就不信你了。再幫「平頭哥」史托菲疊東西越獄！",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/sentinel/",
+  "episodes": [
+   "218",
+   "202"
+  ],
+  "game": true
+ },
+ {
+  "id": "B30",
+  "slug": "gnutrek",
+  "title": "牛羚大遷徙",
+  "question": "一百多萬頭牛羚跟著雨走，還要渡過滿是鱷魚的馬拉河！你能帶牛羚找到新草、躲開獅子、大家一起衝過河嗎？再看看牠們怎麼當莽原的除草機，擋住野火。",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/gnutrek/",
+  "episodes": [
+   "252"
+  ],
+  "game": true
+ },
+ {
+  "id": "B31",
+  "slug": "pythonrhino",
+  "title": "熱感應岩蟒和近視犀牛",
+  "question": "漆黑的夜裡，岩蟒怎麼找到獵物？看不清楚的犀牛，又怎麼知道有人來了？當一條岩蟒去狩獵、護蛋，再當一頭犀牛聽小鳥報信！",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/pythonrhino/",
+  "episodes": [
+   "249",
+   "251"
+  ],
+  "game": true
+ },
+ {
+  "id": "B29",
+  "slug": "hyenaclan",
+  "title": "斑點鬣狗家族：長跑追獵和螞蟻保鑣樹",
+  "question": "鬣狗不是只會撿剩菜的壞蛋！帶著斑點鬣狗家族穩穩長跑，追到角馬累了再咬；叫來夠多的同伴把獅子趕走，照女王家族的順序吃飯，連骨頭都咬碎。再當一棵哨刺金合歡，派螞蟻軍團趕走長頸鹿和大象，撐過乾季！",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/hyenaclan/",
+  "episodes": [
+   "245",
+   "239",
+   "240"
+  ],
+  "game": true
  }
 ]

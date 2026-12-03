@@ -1326,6 +1326,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "icon": "animal:pterosaur",
     "subject": "風神翼龍（白堊紀晚期的巨大翼龍）"
   },
+  "hd9": {
+    "title": "盔甲恐龍大遊行：沙暴來襲！伶盜龍的羽毛和打鬥中的恐龍",
+    "contentKey": "239:5f46e046",
+    "icon": "🦖",
+    "subject": "三角龍、結節龍與伶盜龍等白堊紀晚期恐龍（「打鬥中的恐龍」化石）"
+  },
   "hs1": {
     "title": "好奇號發射！從太空看我們的藍色彈珠——地球",
     "contentKey": "104:634509d8",
