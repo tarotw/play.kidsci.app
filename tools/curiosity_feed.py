@@ -97,6 +97,16 @@ def main() -> None:
     except Exception as err:  # noqa: BLE001
         say(f"好奇號 RSS 失敗：{err}")
         data["rss"] = old.get("rss") or []
+    # Apple 的 Lookup 偶爾會暫時少回一集（2026-12-03 第九集就被漏掉，網站的 Apple 連結和封面跟著消失）。
+    # 上次已經在 Apple 找到、這次沒回來，但 RSS 裡還有的集數，沿用上次的資料。
+    if data["apple"]:
+        have = {r.get("url") for r in data["apple"]} | {r.get("guid") for r in data["apple"] if r.get("guid")}
+        live = {r.get("guid") for r in data["rss"] if r.get("guid")}
+        kept = [r for r in old.get("apple") or []
+                if r.get("url") not in have and r.get("guid") not in have and r.get("guid") in live]
+        if kept:
+            data["apple"] += kept
+            say(f"好奇號 Apple 這次少回 {len(kept)} 集，RSS 還有，沿用上次的資料：" + "、".join(r.get("title", "") for r in kept))
     try:
         show, eps = spotify()
         if show:

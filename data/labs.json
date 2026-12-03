@@ -2311,5 +2311,55 @@
    "c9"
   ],
   "game": true
+ },
+ {
+  "id": "K23",
+  "slug": "laserstar",
+  "title": "雷射假星星：幫望遠鏡戴眼鏡",
+  "question": "星星一直眨眼，是因為空氣把星光推來推去！用會變形的鏡子把星星拉回來、發射雷射點一顆假星星，再讓四座大望遠鏡的光在地下隧道合體！",
+  "topic": "space",
+  "url": "https://lab.kidsci.app/laserstar/",
+  "episodes": [
+   "84",
+   "83"
+  ],
+  "game": true
+ },
+ {
+  "id": "K21",
+  "slug": "blackhole",
+  "title": "黑洞大逃脫",
+  "question": "要飛多快才逃得出地球、白矮星、中子星和黑洞？抓準時機點火，用彈弓效應逃出重力井，小心別被拉成麵條！再當黑洞偵探，從 X 射線和星星的軌道，找出看不見的黑洞。",
+  "topic": "space",
+  "url": "https://lab.kidsci.app/blackhole/",
+  "episodes": [
+   "s25"
+  ],
+  "game": true
+ },
+ {
+  "id": "K24",
+  "slug": "lightday",
+  "title": "一光日外的修理工",
+  "question": "航海家 1 號遠到連光都要走一整天！跟它說一句話，要等兩天才有回音。你要怎麼從那麼遠的地方幫它省電、喚醒推進器、把程式搬家？再當新視野號，抓準時機拍下冥王星的心！",
+  "topic": "space",
+  "url": "https://lab.kidsci.app/lightday/",
+  "episodes": [
+   "s64",
+   "s23"
+  ],
+  "game": true
+ },
+ {
+  "id": "K22",
+  "slug": "cmbecho",
+  "title": "雜音偵探：大霹靂的回音",
+  "question": "1964 年，巨大的號角天線裡有一個怎麼清都清不掉的沙沙聲！趕走鴿子、刷掉鴿子大便、避開太陽，再證明它不是從地球來的，你就會聽到宇宙誕生時留下的回音。再把電磁波大家族派去做對的工作！",
+  "topic": "space",
+  "url": "https://lab.kidsci.app/cmbecho/",
+  "episodes": [
+   "77"
+  ],
+  "game": true
  }
 ]
