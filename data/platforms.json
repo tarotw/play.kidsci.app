@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T01:26:17Z",
+ "generated": "2026-12-03T07:17:03Z",
  "firstory": {
   "https://open.firstory.fm/story/cmdpx4cur00cq01xld19aha50": {
    "spotify": "https://open.spotify.com/episode/3LeJFdsCDBCpJGKXBftJ8v",
@@ -3082,7 +3082,8 @@
    "s8": "2026-10-24",
    "s9": "2026-10-24",
    "s_future": "2026-10-24",
-   "hd4": "2026-11-18"
+   "hd4": "2026-11-18",
+   "hs12": "2026-12-03"
   }
  },
  "spotify": {
@@ -4267,10 +4268,10 @@
   ]
  },
  "log": [
-  "Firstory 單集頁：這次看了 57 頁；148 集裡有 Spotify 連結 148 集、Apple 連結 91 集",
+  "Firstory 單集頁：這次看了 0 頁；148 集裡有 Spotify 連結 148 集、Apple 連結 91 集",
   "Apple：節目共 230 集；Lookup 拿到 151 集",
   "Apple 網頁：全部 227 集，其中訂閱者專屬 73 集",
-  "Apple：一集一集搜尋 0 集；全部共 228 集（之前 228 集）",
+  "Apple：一集一集搜尋 1 集；全部共 228 集（之前 228 集）",
   "Spotify 節目 ID：1eyISRdcgDTwZqIqrP1qKv",
   "Spotify API：235 集"
  ]

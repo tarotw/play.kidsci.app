@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T01:26:17Z",
+ "generated": "2026-12-03T07:17:03Z",
  "shows": {
   "curiosity": {
    "name": "科學好好聽：好奇號・宇宙大冒險",
@@ -5317,6 +5317,26 @@
    "show": "curiosity",
    "series": "恐龍探險系列",
    "artworkLocal": "assets/episode-covers/e9143979cd37d0eab0a2.jpg"
+  },
+  {
+   "code": "hd9",
+   "title": "盔甲恐龍大遊行：沙暴來襲！伶盜龍的羽毛和打鬥中的恐龍",
+   "home": "era:life",
+   "zone": null,
+   "also": [],
+   "state": "public",
+   "listen": {
+    "apple": "https://podcasts.apple.com/tw/podcast/%E7%AC%AC%E4%B9%9D%E9%9B%86-%E6%81%90%E9%BE%8D%E6%8E%A2%E9%9A%AA%E7%B3%BB%E5%88%97-%E7%9B%94%E7%94%B2%E6%81%90%E9%BE%8D%E5%A4%A7%E9%81%8A%E8%A1%8C-%E6%B2%99%E6%9A%B4%E4%BE%86%E8%A5%B2-%E4%BC%B6%E7%9B%9C%E9%BE%8D%E7%9A%84%E7%BE%BD%E6%AF%9B%E5%92%8C%E6%89%93%E9%AC%A5%E4%B8%AD%E7%9A%84%E6%81%90%E9%BE%8D/id6829081115?i=1000805387231",
+    "spotify": "https://open.spotify.com/episode/0BCGgrjhY380dzB1kYQTwT",
+    "duration": 815,
+    "pubDate": "Thu, 03 Dec 2026 02:59:21 GMT"
+   },
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9e/61/7e/9e617e37-15b9-1903-2448-46a20d523f89/mza_16628487700790087784.jpg/600x600bb.jpg",
+   "intro": "好奇號・恐龍時光大冒險第九集！小可和小博來到大約六千七百萬年前北美洲的地獄溪，三角龍頂著大頸盾和角走過河邊。很多三角龍的頸盾上都有舊傷，牠們的角可能不只拿來對付掠食者，也會跟同類比力氣。加拿大挖到的一隻盔甲恐龍化石，連顏色都留下來了，這麼大還要偽裝，牠在躲誰？接著好奇號往過去跳到大約七千五百萬年前的蒙古紅色沙丘，透骨鏡照到伶盜龍手臂上綁羽毛的小凸點。突然沙暴來襲，伶盜龍和原角龍正扭在一起，沙丘也崩下來了……1971 年在戈壁沙漠挖到的「打鬥中的恐龍」，到底是怎麼變成化石的？",
+   "labs": [],
+   "show": "curiosity",
+   "series": "恐龍探險系列",
+   "artworkLocal": "assets/episode-covers/7fdc21a82781f8d71f73.jpg"
   },
   {
    "code": "hs1",
