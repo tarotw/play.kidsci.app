@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-03T14:37:25Z",
+ "generated": "2026-12-03T16:06:20Z",
  "show": {
   "name": "科學好好聽：好奇號・宇宙大冒險",
   "apple": "https://podcasts.apple.com/tw/podcast/%E7%A7%91%E5%AD%B8%E5%A5%BD%E5%A5%BD%E8%81%BD-%E5%A5%BD%E5%A5%87%E8%99%9F-%E5%AE%87%E5%AE%99%E5%A4%A7%E5%86%92%E9%9A%AA/id6829081115",
   "feed": "https://feed.firstory.me/rss/user/cmvvmudw302dy01z7eo8vai9j",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/05/f5/7f/05f57fd1-5cb3-338a-88ab-f4b2af9904bb/mza_11012699215981608276.jpg/600x600bb.jpg",
-  "total": 20,
+  "total": 21,
   "spotify": "https://open.spotify.com/show/2DX3Emz7cUofgW5kjZN5mc"
  },
  "apple": [
@@ -615,7 +615,7 @@
   }
  ],
  "log": [
-  "好奇號 Apple Lookup：科學好好聽：好奇號・宇宙大冒險，共 20 集，拿到 19 集；RSS https://feed.firstory.me/rss/user/cmvvmudw302dy01z7eo8vai9j",
+  "好奇號 Apple Lookup：科學好好聽：好奇號・宇宙大冒險，共 21 集，拿到 20 集；RSS https://feed.firstory.me/rss/user/cmvvmudw302dy01z7eo8vai9j",
   "好奇號 Apple 另一個編號 6829127315：None，共 None 集，拿到 0 集；RSS None",
   "好奇號 Apple 網頁 API 失敗：HTTP Error 404: Not Found",
   "好奇號 RSS：21 集",
