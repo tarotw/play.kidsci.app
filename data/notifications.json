@@ -1,15 +1,39 @@
 {
  "items": [
   {
-   "id": "games:2026-12-04:12",
+   "id": "games:2026-12-04:16",
    "type": "game",
-   "at": "2026-12-04T10:48:30Z",
-   "code": "s34",
-   "title": "站起來走過火山灰",
-   "ep": "站起來的秘密！解鎖人類最早的超能力",
-   "url": "https://lab.kidsci.app/laetoli/",
-   "img": "https://lab.kidsci.app/laetoli/og.jpg",
+   "at": "2026-12-04T12:58:24Z",
+   "code": "c15",
+   "title": "狐狸雪地跳",
+   "ep": "披著狗皮的貓？狐狸的生存黑科技與磁場定位傳奇",
+   "url": "https://lab.kidsci.app/foxjump/",
+   "img": "https://lab.kidsci.app/foxjump/og.jpg",
    "more": [
+    {
+     "slug": "foxjump",
+     "title": "狐狸雪地跳",
+     "code": "c15",
+     "url": "https://lab.kidsci.app/foxjump/"
+    },
+    {
+     "slug": "skunkspray",
+     "title": "臭鼬警告大作戰",
+     "code": "201",
+     "url": "https://lab.kidsci.app/skunkspray/"
+    },
+    {
+     "slug": "pandathumb",
+     "title": "大貓熊竹子大胃王",
+     "code": "209",
+     "url": "https://lab.kidsci.app/pandathumb/"
+    },
+    {
+     "slug": "molerat",
+     "title": "裸鼴鼠地底王國",
+     "code": "c24",
+     "url": "https://lab.kidsci.app/molerat/"
+    },
     {
      "slug": "laetoli",
      "title": "站起來走過火山灰",
