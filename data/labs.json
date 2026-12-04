@@ -2485,5 +2485,17 @@
    "201"
   ],
   "game": true
+ },
+ {
+  "id": "B38",
+  "slug": "pandathumb",
+  "title": "大貓熊竹子大胃王",
+  "question": "大貓熊明明長著肉食動物的腸胃，只吃竹子要怎麼活下去？用第六根「手指」偽拇指抓準時機夾竹子，一直吃一直吃，春天搶竹筍、冬天去新鮮馬糞上打滾、暴風雪縮成一團省電！再到雪地和樹蔭裡找出黑白偽裝的大貓熊，看看寶寶有多小。",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/pandathumb/",
+  "episodes": [
+   "209"
+  ],
+  "game": true
  }
 ]
