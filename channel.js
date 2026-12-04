@@ -357,5 +357,5 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
     if (ev.origin === LAB_ORIGIN && ev.data?.type === 'kidsci-lab-done' && $('#lab').open) addStamp('hand', $('#lab').dataset.code);
   });
 
-  return { openChannel, openJournal, openFavorites, stampMarks };
+  return { openChannel, openJournal, openFavorites, stampMarks, openLab };
 }

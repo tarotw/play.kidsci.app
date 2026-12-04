@@ -785,35 +785,53 @@ body.isle-page .guide.paged { width: min(520px, calc(100vw - 32px)); }
 @media (max-width: 420px) { .sheet .fav-row .badge { display: none; } }
 @media (prefers-reduced-motion: reduce) { .btn.fav.pop { animation: none; } }
 
-/* 📰 宇宙島新鮮事 */
+/* 🔔 通知中心（news.js）：像 Facebook 右上角的通知 */
 .news-btn { position: relative; }
+.news-btn.ring { animation: bell-ring 1.2s ease-in-out 2; transform-origin: 50% 10%; }
+@keyframes bell-ring { 0%, 100% { transform: rotate(0); } 15% { transform: rotate(14deg); } 30% { transform: rotate(-12deg); } 45% { transform: rotate(9deg); } 60% { transform: rotate(-6deg); } 75% { transform: rotate(3deg); } }
 .news-dot { position: absolute; top: -4px; right: -6px; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 999px; background: #ff3b30; color: #fff;
-  font-size: 12px; font-weight: 800; line-height: 20px; text-align: center; box-shadow: 0 2px 6px rgba(0, 0, 0, .35); animation: news-bob 1.6s ease-in-out infinite; }
-@keyframes news-bob { 50% { transform: translateY(-3px) scale(1.08); } }
-@media (prefers-reduced-motion: reduce) { .news-dot { animation: none; } }
-#news .news-h { margin: 18px 0 8px; font-size: 17px; }
-#news .news-h small { font-size: 12px; font-weight: 400; color: var(--muted); margin-left: 4px; }
-#news b.new { display: inline-block; padding: 0 6px; border-radius: 6px; background: #ff3b30; color: #fff; font-size: 11px; line-height: 18px; vertical-align: 2px; }
-.news-items { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-.news-item { display: grid; grid-template-columns: 44px 1fr; gap: 10px; padding: 12px; border-radius: 14px; background: rgba(255, 255, 255, .06); border: 1px solid var(--line); }
-.news-item .em { font-size: 32px; line-height: 1; }
-.news-item h3 { margin: 0 0 4px; font-size: 16px; }
-.news-item p { margin: 0 0 8px; font-size: 14px; }
-.news-item .when { margin: 6px 0 0; font-size: 12px; color: var(--muted); }
-.news-item .btn { min-height: 44px; }
-.news-eps { list-style: none; margin: 0; padding: 0; }
-.news-ep { display: grid; grid-template-columns: 36px 1fr; gap: 2px 10px; width: 100%; padding: 8px 6px; border: 0; border-top: 1px solid var(--line); background: none; color: inherit; text-align: left; cursor: pointer; }
-.news-eps li:first-child .news-ep { border-top: 0; }
-.news-ep .ic { grid-row: span 2; font-size: 26px; display: grid; place-items: center; }
-.news-ep .ic svg { width: 32px; height: 32px; }
-.news-ep .tt { font-weight: 700; font-size: 15px; }
-.news-ep .meta { font-size: 12px; color: var(--muted); }
-.news-eps.star .news-ep { border-radius: 14px; background: linear-gradient(90deg, rgba(255, 210, 90, .22), rgba(255, 210, 90, .05)); border: 1px solid rgba(255, 200, 80, .5); }
-.news-videos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
-.news-video { position: relative; display: block; width: 100%; padding: 0; border: 0; border-radius: 10px; overflow: hidden; cursor: pointer; aspect-ratio: 16 / 9; background: #1c1830; }
-.news-video img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.news-video b.new { position: absolute; top: 6px; left: 6px; }
-.news-foot { margin-top: 16px; }
+  font-size: 12px; font-weight: 800; line-height: 20px; text-align: center; box-shadow: 0 2px 6px rgba(0, 0, 0, .35); }
+@media (prefers-reduced-motion: reduce) { .news-btn.ring { animation: none; } }
+.nt-sheet .inner { padding: 14px 12px 16px; }
+.nt-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 4px; }
+.nt-top h2 { margin: 0; font-size: 22px; }
+.nt-top .close { float: none; margin: 0; }
+.nt-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 6px 4px 4px; }
+.nt-filter { min-height: 36px; padding: 0 14px; border-radius: 999px; border: 0; background: #f0edf9; color: inherit; font-weight: 700; cursor: pointer; }
+.nt-filter.on { background: #e8f1ff; color: #1662d4; }
+.nt-all-read { margin-left: auto; min-height: 36px; padding: 0 8px; border: 0; background: none; color: #1662d4; font-weight: 700; cursor: pointer; }
+.nt-h { margin: 12px 4px 4px; font-size: 16px; }
+.nt-list { list-style: none; margin: 0; padding: 0; }
+.nt { position: relative; border-radius: 12px; }
+.nt + .nt { margin-top: 2px; }
+.nt.unread { background: #e9f2ff; }
+.nt-main { display: grid; grid-template-columns: 60px 1fr 14px; gap: 10px; align-items: center; width: 100%; padding: 8px 40px 8px 8px; border: 0; border-radius: 12px;
+  background: none; color: inherit; text-align: left; cursor: pointer; }
+.nt-main:hover, .nt-main:focus-visible { background: rgba(60, 40, 120, .06); }
+.nt-pic { position: relative; width: 56px; height: 56px; }
+.nt-pic img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; display: block; background: #eee9fb; }
+.nt-emo { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: linear-gradient(135deg, #ffe3a8, #ffb08a); font-size: 28px; }
+.nt-type { position: absolute; right: -4px; bottom: -2px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--panel-solid);
+  font-size: 15px; box-shadow: 0 1px 4px rgba(0, 0, 0, .35); }
+.nt-body { display: grid; gap: 2px; min-width: 0; }
+.nt-head { font-weight: 800; font-size: 15px; line-height: 1.35; }
+.nt-text { font-size: 14px; line-height: 1.4; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.nt-time { font-size: 12px; color: var(--muted); }
+.nt.unread .nt-time { color: #1662d4; font-weight: 700; }
+.nt-dot { width: 12px; height: 12px; border-radius: 50%; background: #3b8bff; }
+.nt-x { position: absolute; top: 6px; right: 4px; width: 32px; height: 32px; border-radius: 50%; border: 0; background: none; color: var(--muted); font-size: 14px; cursor: pointer; opacity: .55; }
+.nt-x:hover, .nt-x:focus-visible { opacity: 1; background: rgba(60, 40, 120, .08); }
+.nt-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 8px 10px 78px; }
+.nt-chip { min-height: 34px; padding: 0 10px; border-radius: 999px; border: 1px solid var(--line); background: #f6f4fd; color: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.nt-chip:hover { background: #ece8fb; }
+.nt-empty { margin: 24px 8px; text-align: center; color: var(--muted); }
+.nt-foot { margin: 14px 6px 0; font-size: 12px; color: var(--muted); }
+@media (max-width: 420px) { .nt-chips { padding-left: 8px; } .nt-main { grid-template-columns: 52px 1fr 12px; } .nt-pic, .nt-pic img, .nt-emo { width: 50px; height: 50px; } }
+/* 大螢幕：從鈴鐺往下掉的小視窗（手機維持整片） */
+@media (min-width: 760px) {
+  dialog.nt-sheet { width: 420px; max-height: calc(100vh - 96px); margin: 70px 16px auto auto; }
+  dialog.nt-sheet::backdrop { background: rgba(3, 8, 18, .25); backdrop-filter: none; }
+}
 /* 主推的島（islands.json 的 promo）：火箭站上的紅色緞帶 */
 .isle-pick .promo { position: absolute; top: -8px; left: 50%; transform: translateX(-50%); padding: 1px 8px; border-radius: 999px; background: #ff3b30; color: #fff;
   font-size: 11px; font-weight: 800; white-space: nowrap; box-shadow: 0 2px 6px rgba(0, 0, 0, .3); }

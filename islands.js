@@ -7,6 +7,7 @@ import { createChannels, esc, stateBadge } from './channel.js';
 import { iconFor } from './explorer.js';
 import { iconMarkup } from './topic-art.js';
 import { createNews } from './news.js';
+import { loadFavorites } from './favorites.js';
 
 const VISIT_KEY = 'kidsci-universe-isles-v1'; // 去過哪些島
 const $ = (sel) => document.querySelector(sel);
@@ -356,11 +357,12 @@ function webglOk() {
 }
 
 async function init() {
-  const [catalog, dialogue, data, newsData] = await Promise.all([
+  const [catalog, dialogue, data, newsData, feed] = await Promise.all([
     fetch('data/catalog.json').then((r) => r.json()),
     fetch('data/dialogue.json').then((r) => r.json()),
     fetch('data/islands.json').then((r) => r.json()),
-    fetch('data/news.json').then((r) => r.json()).catch(() => ({ items: [] })), // 新鮮事讀不到也能玩
+    fetch('data/news.json').then((r) => r.json()).catch(() => ({ items: [] })), // 新鮮事、通知讀不到也能玩
+    fetch('data/notifications.json').then((r) => r.json()).catch(() => ({ items: [] })),
   ]);
   patchDialogs();
   lines = dialogue;
@@ -376,7 +378,9 @@ async function init() {
     onClear: () => { stamps = { ear: [], hand: [], seen: [], missions: [], guess: 0 }; saveStamps(); world.refreshMarks(); renderHud(); },
   });
   news = createNews({
-    news: newsData, episodes: catalog.episodes, dialog: $('#news'), button: $('#news-btn'),
+    news: newsData, feed, episodes: catalog.episodes, isles, dialog: $('#news'), button: $('#news-btn'),
+    getStamps: () => stamps, getVisited: () => visited, getFavorites: () => loadFavorites(),
+    openLab: (url, title, code) => { guide.dismiss(); channels.openLab(url, title, code); },
     openEpisode: (code) => { guide.dismiss(); channels.openChannel(code); },
     goIsle: (id) => { if (world?.current()?.id === id) introduceIsland(isleById.get(id).def); else if (world) go(id); },
   });

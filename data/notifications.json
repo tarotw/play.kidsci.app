@@ -1,0 +1,1194 @@
+{
+ "items": [
+  {
+   "id": "videos:2026-12-04:5",
+   "type": "video",
+   "at": "2026-12-04T03:56:17Z",
+   "code": "hd1",
+   "title": "恐龍探險系列 EP.1｜化石偵探營：時光機啟動！恐龍高速公路和琥珀裡的羽毛",
+   "img": "assets/video-thumbs/A8C1_UFGxs0.jpg",
+   "more": [
+    {
+     "id": "A8C1_UFGxs0",
+     "code": "hd1",
+     "title": "恐龍探險系列 EP.1｜化石偵探營：時光機啟動！恐龍高速公路和琥珀裡的羽毛",
+     "img": "assets/video-thumbs/A8C1_UFGxs0.jpg",
+     "at": "2026-12-04T03:29:47Z"
+    },
+    {
+     "id": "Mb4w-BIGBUY",
+     "code": "hd2",
+     "title": "恐龍探險系列 EP.2｜隱形泡泡出動！兩億三千萬年前，恐龍還不是老大",
+     "img": "assets/video-thumbs/Mb4w-BIGBUY.jpg",
+     "at": "2026-12-04T03:45:08Z"
+    },
+    {
+     "id": "rZBIAdR4OGc",
+     "code": "hd3",
+     "title": "恐龍探險系列 EP.3｜差點被腕龍踩扁！骨頭裡有空氣的長脖子和梁龍甩尾之謎",
+     "img": "assets/video-thumbs/rZBIAdR4OGc.jpg",
+     "at": "2026-12-04T03:47:52Z"
+    },
+    {
+     "id": "-8PlaFC2zeA",
+     "code": "hd4",
+     "title": "恐龍探險系列 EP.4｜劍龍大戰異龍：骨板之謎、尾刺留下的洞和化石翅膀裡的蟲鳴",
+     "img": "assets/video-thumbs/-8PlaFC2zeA.jpg",
+     "at": "2026-12-04T03:50:03Z"
+    },
+    {
+     "id": "1j015BkOsUg",
+     "code": "hd5",
+     "title": "恐龍探險系列 EP.5｜長羽毛的恐龍森林：始祖鳥的小島、火山邊的羽王龍和四隻翅膀的小盜龍",
+     "img": "assets/video-thumbs/1j015BkOsUg.jpg",
+     "at": "2026-12-04T03:56:17Z"
+    }
+   ]
+  },
+  {
+   "id": "games:2026-12-04:8",
+   "type": "game",
+   "at": "2026-12-04T00:03:45Z",
+   "code": "s29",
+   "title": "AI 魔法棒：接龍機和雜訊畫家",
+   "ep": "AI 魔法棒背後的秘密",
+   "url": "https://lab.kidsci.app/wordmagic/",
+   "img": "https://lab.kidsci.app/wordmagic/og.jpg",
+   "more": [
+    {
+     "slug": "wordmagic",
+     "title": "AI 魔法棒：接龍機和雜訊畫家",
+     "code": "s29",
+     "url": "https://lab.kidsci.app/wordmagic/"
+    },
+    {
+     "slug": "climb101",
+     "title": "攀上台北 101",
+     "code": "c10",
+     "url": "https://lab.kidsci.app/climb101/"
+    },
+    {
+     "slug": "aiplay",
+     "title": "打敗電腦大魔王：從深藍到 AlphaGo",
+     "code": "s28",
+     "url": "https://lab.kidsci.app/aiplay/"
+    },
+    {
+     "slug": "robocar",
+     "title": "當自駕車的大腦",
+     "code": "c6",
+     "url": "https://lab.kidsci.app/robocar/"
+    },
+    {
+     "slug": "laserstar",
+     "title": "雷射假星星：幫望遠鏡戴眼鏡",
+     "code": "84",
+     "url": "https://lab.kidsci.app/laserstar/"
+    },
+    {
+     "slug": "blackhole",
+     "title": "黑洞大逃脫",
+     "code": "s25",
+     "url": "https://lab.kidsci.app/blackhole/"
+    },
+    {
+     "slug": "lightday",
+     "title": "一光日外的修理工",
+     "code": "s64",
+     "url": "https://lab.kidsci.app/lightday/"
+    },
+    {
+     "slug": "cmbecho",
+     "title": "雜音偵探：大霹靂的回音",
+     "code": "77",
+     "url": "https://lab.kidsci.app/cmbecho/"
+    }
+   ]
+  },
+  {
+   "id": "ep:259",
+   "type": "ep",
+   "at": "2026-12-03T22:00:00Z",
+   "code": "259",
+   "isle": "wetland",
+   "title": "自然界的土木工程大師：河狸與牠們的太空級水壩",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/30a00c96d58d315ee6d0.jpg"
+  },
+  {
+   "id": "news:anim-island",
+   "type": "news",
+   "at": "2026-12-03T16:00:00Z",
+   "title": "新的島：動畫島！",
+   "text": "科學好好聽有動畫了！坐火箭到動畫島，大螢幕上正在播恐龍探險的動畫，點居民就能看。",
+   "emoji": "🎬",
+   "go": {
+    "isle": "anim"
+   },
+   "label": "🎬 去動畫島看動畫"
+  },
+  {
+   "id": "games:2026-12-03:20",
+   "type": "game",
+   "at": "2026-12-03T14:37:03Z",
+   "code": "s54",
+   "title": "細胞工廠大亨",
+   "ep": "解密人體微觀宇宙",
+   "url": "https://lab.kidsci.app/cellfactory/",
+   "img": "https://lab.kidsci.app/cellfactory/og.jpg",
+   "more": [
+    {
+     "slug": "cellfactory",
+     "title": "細胞工廠大亨",
+     "code": "s54",
+     "url": "https://lab.kidsci.app/cellfactory/"
+    },
+    {
+     "slug": "musclepull",
+     "title": "肌肉只會拉！",
+     "code": "s55",
+     "url": "https://lab.kidsci.app/musclepull/"
+    },
+    {
+     "slug": "momhero",
+     "title": "媽媽是超級英雄",
+     "code": "c13",
+     "url": "https://lab.kidsci.app/momhero/"
+    },
+    {
+     "slug": "brainlink",
+     "title": "大腦接線員：幫記憶找到路",
+     "code": "c9",
+     "url": "https://lab.kidsci.app/brainlink/"
+    },
+    {
+     "slug": "hoverbird",
+     "title": "當一天蜂鳥",
+     "code": "222",
+     "url": "https://lab.kidsci.app/hoverbird/"
+    },
+    {
+     "slug": "skypirate",
+     "title": "天空海盜軍艦鳥和森林 DJ 琴鳥",
+     "code": "215",
+     "url": "https://lab.kidsci.app/skypirate/"
+    },
+    {
+     "slug": "wingshape",
+     "title": "翅膀王牌飛行員",
+     "code": "193",
+     "url": "https://lab.kidsci.app/wingshape/"
+    },
+    {
+     "slug": "canopyhunt",
+     "title": "樹冠刺客角鵰：雨林怪咖大調查",
+     "code": "216",
+     "url": "https://lab.kidsci.app/canopyhunt/"
+    },
+    {
+     "slug": "sentinel",
+     "title": "狐獴哨兵",
+     "code": "218",
+     "url": "https://lab.kidsci.app/sentinel/"
+    },
+    {
+     "slug": "gnutrek",
+     "title": "牛羚大遷徙",
+     "code": "252",
+     "url": "https://lab.kidsci.app/gnutrek/"
+    },
+    {
+     "slug": "pythonrhino",
+     "title": "熱感應岩蟒和近視犀牛",
+     "code": "249",
+     "url": "https://lab.kidsci.app/pythonrhino/"
+    },
+    {
+     "slug": "hyenaclan",
+     "title": "斑點鬣狗家族：長跑追獵和螞蟻保鑣樹",
+     "code": "245",
+     "url": "https://lab.kidsci.app/hyenaclan/"
+    },
+    {
+     "slug": "glowsquid",
+     "title": "深海巨眼大魷魚",
+     "code": "c12",
+     "url": "https://lab.kidsci.app/glowsquid/"
+    },
+    {
+     "slug": "orcawave",
+     "title": "虎鯨浪花戰術",
+     "code": "231",
+     "url": "https://lab.kidsci.app/orcawave/"
+    },
+    {
+     "slug": "reefguard",
+     "title": "珊瑚礁守護隊",
+     "code": "241",
+     "url": "https://lab.kidsci.app/reefguard/"
+    },
+    {
+     "slug": "oldshark",
+     "title": "400 歲的慢動作鯊魚",
+     "code": "200",
+     "url": "https://lab.kidsci.app/oldshark/"
+    },
+    {
+     "slug": "fossilbury",
+     "title": "快埋成化石！岩層裡的生命之書",
+     "code": "150",
+     "url": "https://lab.kidsci.app/fossilbury/"
+    },
+    {
+     "slug": "dinoclan",
+     "title": "恐龍家族分隊：看骨盆認恐龍",
+     "code": "151",
+     "url": "https://lab.kidsci.app/dinoclan/"
+    },
+    {
+     "slug": "seamonster",
+     "title": "史前海洋霸主：滄龍、巨齒鯊、梅爾維爾鯨",
+     "code": "170",
+     "url": "https://lab.kidsci.app/seamonster/"
+    },
+    {
+     "slug": "rexhunt",
+     "title": "當一隻雷克斯暴龍：埋伏狩獵和恐龍末日",
+     "code": "153",
+     "url": "https://lab.kidsci.app/rexhunt/"
+    }
+   ]
+  },
+  {
+   "id": "ep:hd9",
+   "type": "ep",
+   "at": "2026-12-03T02:59:21Z",
+   "code": "hd9",
+   "isle": "dino",
+   "title": "盔甲恐龍大遊行：沙暴來襲！伶盜龍的羽毛和打鬥中的恐龍",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/7fdc21a82781f8d71f73.jpg"
+  },
+  {
+   "id": "games:2026-12-02:4",
+   "type": "game",
+   "at": "2026-12-01T22:22:23Z",
+   "code": "93",
+   "title": "原子能量屋和甜甜圈跑道",
+   "ep": "原子小積木的變身秀",
+   "url": "https://lab.kidsci.app/reactor/",
+   "img": "https://lab.kidsci.app/reactor/og.jpg",
+   "more": [
+    {
+     "slug": "reactor",
+     "title": "原子能量屋和甜甜圈跑道",
+     "code": "93",
+     "url": "https://lab.kidsci.app/reactor/"
+    },
+    {
+     "slug": "matforge",
+     "title": "材料英雄鍛造坊",
+     "code": "61",
+     "url": "https://lab.kidsci.app/matforge/"
+    },
+    {
+     "slug": "fireworks",
+     "title": "煙火師的化學密碼",
+     "code": "59",
+     "url": "https://lab.kidsci.app/fireworks/"
+    },
+    {
+     "slug": "atomlab",
+     "title": "原子積木工廠",
+     "code": "58",
+     "url": "https://lab.kidsci.app/atomlab/"
+    }
+   ]
+  },
+  {
+   "id": "ep:127",
+   "type": "ep",
+   "at": "2026-12-01T22:02:05Z",
+   "code": "127",
+   "isle": "volcano",
+   "title": "潛入火山肚子裡！大碗公湖與噴水鬧鐘",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/203d9abc429559c0fba8.jpg"
+  },
+  {
+   "id": "games:2026-12-01:4",
+   "type": "game",
+   "at": "2026-12-01T15:17:04Z",
+   "code": "63",
+   "title": "簡單機械大力士",
+   "ep": "隱形魔法師大顯身手",
+   "url": "https://lab.kidsci.app/machinist/",
+   "img": "https://lab.kidsci.app/machinist/og.jpg",
+   "more": [
+    {
+     "slug": "machinist",
+     "title": "簡單機械大力士",
+     "code": "63",
+     "url": "https://lab.kidsci.app/machinist/"
+    },
+    {
+     "slug": "soundheat",
+     "title": "聲音和熱的小精靈",
+     "code": "85",
+     "url": "https://lab.kidsci.app/soundheat/"
+    },
+    {
+     "slug": "tidespin",
+     "title": "甩出去！轉圈圈和月亮的拔河",
+     "code": "72",
+     "url": "https://lab.kidsci.app/tidespin/"
+    },
+    {
+     "slug": "energyswap",
+     "title": "能量變身大接力",
+     "code": "75",
+     "url": "https://lab.kidsci.app/energyswap/"
+    }
+   ]
+  },
+  {
+   "id": "games:2026-11-30:4",
+   "type": "game",
+   "at": "2026-11-30T14:13:32Z",
+   "code": "91",
+   "title": "電力小精靈大冒險",
+   "ep": "電力小精靈的大冒險",
+   "url": "https://lab.kidsci.app/powertrip/",
+   "img": "https://lab.kidsci.app/powertrip/og.jpg",
+   "more": [
+    {
+     "slug": "powertrip",
+     "title": "電力小精靈大冒險",
+     "code": "91",
+     "url": "https://lab.kidsci.app/powertrip/"
+    },
+    {
+     "slug": "faraday",
+     "title": "法拉第的發電魔術",
+     "code": "70",
+     "url": "https://lab.kidsci.app/faraday/"
+    },
+    {
+     "slug": "compass",
+     "title": "磁鐵的隱形手",
+     "code": "64",
+     "url": "https://lab.kidsci.app/compass/"
+    },
+    {
+     "slug": "zapstorm",
+     "title": "靜電英雄：氣球和閃電",
+     "code": "90",
+     "url": "https://lab.kidsci.app/zapstorm/"
+    }
+   ]
+  },
+  {
+   "id": "ep:c65",
+   "type": "ep",
+   "at": "2026-11-29T22:00:00Z",
+   "code": "c65",
+   "isle": "ocean",
+   "title": "倒立吃飯的海邊小火山：藤壺的驚奇一生",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/6d7dc5e1670501532a69.jpg"
+  },
+  {
+   "id": "ep:hd8",
+   "type": "ep",
+   "at": "2026-11-29T13:53:00Z",
+   "code": "hd8",
+   "isle": "dino",
+   "title": "跟風神翼龍一起飛：穿過雷雨，被長嘴戳泡泡！",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/e9143979cd37d0eab0a2.jpg"
+  },
+  {
+   "id": "games:2026-11-29:29",
+   "type": "game",
+   "at": "2026-11-29T02:55:33Z",
+   "code": "259",
+   "title": "河狸的水壩和祕密小屋",
+   "ep": "自然界的土木工程大師",
+   "url": "https://lab.kidsci.app/beaver/",
+   "img": "https://lab.kidsci.app/beaver/og.jpg",
+   "more": [
+    {
+     "slug": "beaver",
+     "title": "河狸的水壩和祕密小屋",
+     "code": "259",
+     "url": "https://lab.kidsci.app/beaver/"
+    },
+    {
+     "slug": "filter",
+     "title": "鯨鯊的大嘴和星空密碼",
+     "code": null,
+     "url": "https://lab.kidsci.app/filter/"
+    },
+    {
+     "slug": "spotid",
+     "title": "鯨鯊偵探：牠是誰？游去哪？",
+     "code": null,
+     "url": "https://lab.kidsci.app/spotid/"
+    },
+    {
+     "slug": "seisloc",
+     "title": "地震偵探：找出震央",
+     "code": null,
+     "url": "https://lab.kidsci.app/seisloc/"
+    },
+    {
+     "slug": "plates",
+     "title": "推一推板塊，山就長出來",
+     "code": "hs1",
+     "url": "https://lab.kidsci.app/plates/"
+    },
+    {
+     "slug": "gasrise",
+     "title": "火山為什麼會爆炸？",
+     "code": "126",
+     "url": "https://lab.kidsci.app/gasrise/"
+    },
+    {
+     "slug": "barnacle",
+     "title": "倒立吃飯的藤壺",
+     "code": "c65",
+     "url": "https://lab.kidsci.app/barnacle/"
+    },
+    {
+     "slug": "magshield",
+     "title": "地球的隱形斗篷",
+     "code": "122",
+     "url": "https://lab.kidsci.app/magshield/"
+    },
+    {
+     "slug": "atmos",
+     "title": "地球的五件空氣衣",
+     "code": "124",
+     "url": "https://lab.kidsci.app/atmos/"
+    },
+    {
+     "slug": "earthcore",
+     "title": "地心探險記：切開洋蔥地球",
+     "code": "123",
+     "url": "https://lab.kidsci.app/earthcore/"
+    },
+    {
+     "slug": "dinotrack",
+     "title": "恐龍腳印偵探",
+     "code": "hd1",
+     "url": "https://lab.kidsci.app/dinotrack/"
+    },
+    {
+     "slug": "moonface",
+     "title": "月亮變臉秀：永遠看不到的背面",
+     "code": "hs2",
+     "url": "https://lab.kidsci.app/moonface/"
+    },
+    {
+     "slug": "marsrover",
+     "title": "遙控毅力號：火星上的豹紋石頭",
+     "code": "hs6",
+     "url": "https://lab.kidsci.app/marsrover/"
+    },
+    {
+     "slug": "hotplanet",
+     "title": "最熱的行星是誰？",
+     "code": "hs4",
+     "url": "https://lab.kidsci.app/hotplanet/"
+    },
+    {
+     "slug": "sunmaze",
+     "title": "陽光擠出迷宮：太陽大廚的火熱廚房",
+     "code": "hs3",
+     "url": "https://lab.kidsci.app/sunmaze/"
+    },
+    {
+     "slug": "ringrace",
+     "title": "閃不到的小行星帶，排隊跑步的土星環",
+     "code": "hs7",
+     "url": "https://lab.kidsci.app/ringrace/"
+    },
+    {
+     "slug": "penplanet",
+     "title": "用筆尖找行星",
+     "code": "hs9",
+     "url": "https://lab.kidsci.app/penplanet/"
+    },
+    {
+     "slug": "cometchase",
+     "title": "追彗星！兩條尾巴和橡皮鴨",
+     "code": "hs12",
+     "url": "https://lab.kidsci.app/cometchase/"
+    },
+    {
+     "slug": "seasnake",
+     "title": "口渴的海蛇找淡水",
+     "code": "258",
+     "url": "https://lab.kidsci.app/seasnake/"
+    },
+    {
+     "slug": "sawfish",
+     "title": "鯊魚劍不是鯊魚！拿著鋸子的魟魚",
+     "code": null,
+     "url": "https://lab.kidsci.app/sawfish/"
+    },
+    {
+     "slug": "angler",
+     "title": "深海釣魚高手鮟鱇魚",
+     "code": null,
+     "url": "https://lab.kidsci.app/angler/"
+    },
+    {
+     "slug": "chopsticks",
+     "title": "用筷子夾火箭",
+     "code": "c37",
+     "url": "https://lab.kidsci.app/chopsticks/"
+    },
+    {
+     "slug": "starlight",
+     "title": "星光偵探：看見看不見的宇宙",
+     "code": "116",
+     "url": "https://lab.kidsci.app/starlight/"
+    },
+    {
+     "slug": "minimoon",
+     "title": "迷你月亮偵探：石頭還是火箭殼？",
+     "code": "c39",
+     "url": "https://lab.kidsci.app/minimoon/"
+    },
+    {
+     "slug": "kingcrab",
+     "title": "帝王蟹偵探：假螃蟹與消失的雪蟹",
+     "code": "c35",
+     "url": "https://lab.kidsci.app/kingcrab/"
+    },
+    {
+     "slug": "apollo",
+     "title": "登月大冒險：阿波羅 11 號",
+     "code": "117",
+     "url": "https://lab.kidsci.app/apollo/"
+    },
+    {
+     "slug": "titanoboa",
+     "title": "泰坦巨蟒：比公車還長的化石溫度計",
+     "code": "s63",
+     "url": "https://lab.kidsci.app/titanoboa/"
+    },
+    {
+     "slug": "orbitlife",
+     "title": "太空站過一天，衛星住幾樓？",
+     "code": "114",
+     "url": "https://lab.kidsci.app/orbitlife/"
+    },
+    {
+     "slug": "dinotime",
+     "title": "好奇號時光機：恐龍時代大冒險",
+     "code": "hd2",
+     "url": "https://lab.kidsci.app/dinotime/"
+    }
+   ]
+  },
+  {
+   "id": "news:lab-games",
+   "type": "news",
+   "at": "2026-11-28T16:00:00Z",
+   "title": "聽完故事，來玩實驗遊戲",
+   "text": "很多故事都有自己的實驗遊戲：夾火箭、追彗星、當自駕車的大腦！故事卡片上的橘色按鈕就是遊戲。",
+   "emoji": "🎮",
+   "go": {
+    "game": true
+   },
+   "label": "🎮 玩一個實驗遊戲"
+  },
+  {
+   "id": "ep:258",
+   "type": "ep",
+   "at": "2026-11-26T22:00:00Z",
+   "code": "258",
+   "isle": "ocean",
+   "title": "尋水特種部隊：黃唇青斑海蛇的解渴大作戰！",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/a1be13ce0ef561246de6.jpg"
+  },
+  {
+   "id": "ep:hd7",
+   "type": "ep",
+   "at": "2026-11-26T09:42:14Z",
+   "code": "hd7",
+   "isle": "dino",
+   "title": "海怪出沒注意：魚龍在海裡生小魚龍，滄龍咬住好奇號！",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/abda7fbee81b505e8805.jpg"
+  },
+  {
+   "id": "ep:126",
+   "type": "ep",
+   "at": "2026-11-24T22:01:58Z",
+   "code": "126",
+   "isle": "volcano",
+   "title": "地球也會長青春痘？火山三兄弟來了！",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/9fe9326169b4ecd4111f.jpg"
+  },
+  {
+   "id": "ep:hd6",
+   "type": "ep",
+   "at": "2026-11-24T03:46:25Z",
+   "code": "hd6",
+   "isle": "dino",
+   "title": "地球史上最危險的河：棘龍是潛水高手，還是超大鷺鷥？",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/a90a4b713a7d6548650b.jpg"
+  },
+  {
+   "id": "ep:c37",
+   "type": "ep",
+   "at": "2026-11-22T22:00:00Z",
+   "code": "c37",
+   "isle": "moon",
+   "title": "用筷子夾住太空船！星艦 Starship 第一次從太空回家被「接住」",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/de2ab739073b43e70207.jpg"
+  },
+  {
+   "id": "ep:c39",
+   "type": "ep",
+   "at": "2026-11-22T03:32:59Z",
+   "code": "c39",
+   "isle": "moon",
+   "title": "地球偷偷多了一顆月亮！迷你月亮十二月就要說再見",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/3fda3b27277afc6bf8b2.jpg"
+  },
+  {
+   "id": "ep:hd5",
+   "type": "ep",
+   "at": "2026-11-21T14:36:29Z",
+   "code": "hd5",
+   "isle": "dino",
+   "title": "長羽毛的恐龍森林：始祖鳥的小島、火山邊的羽王龍和四隻翅膀的小盜龍",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/94e827249f70e957c36a.jpg"
+  },
+  {
+   "id": "ep:257",
+   "type": "ep",
+   "at": "2026-11-18T22:00:00Z",
+   "code": "257",
+   "isle": "ocean",
+   "title": "海蛇的藍色華爾茲：船槳尾巴、跨物種獵殺聯盟與「假頭」騙術大揭密",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/c47481755f16f7d92053.jpg"
+  },
+  {
+   "id": "ep:124",
+   "type": "ep",
+   "at": "2026-11-17T22:02:01Z",
+   "code": "124",
+   "isle": "sky",
+   "title": "地球穿了五件衣服？「空氣衣」與流星終結者！",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/fada13e117ef417c3708.jpg"
+  },
+  {
+   "id": "ep:hd4",
+   "type": "ep",
+   "at": "2026-11-17T07:17:31Z",
+   "code": "hd4",
+   "isle": "dino",
+   "title": "劍龍大戰異龍：骨板之謎、尾刺留下的洞和化石翅膀裡的蟲鳴",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/e4462982f575cbbdfb58.jpg"
+  },
+  {
+   "id": "ep:s64",
+   "type": "ep",
+   "at": "2026-11-16T22:00:00Z",
+   "code": "s64",
+   "isle": "planets",
+   "title": "一光日的距離：航海家 1 號飛了快五十年，遠到連光都要走一整天！",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/ab532b2380831898698a.jpg"
+  },
+  {
+   "id": "ep:123",
+   "type": "ep",
+   "at": "2026-11-15T22:02:03Z",
+   "code": "123",
+   "isle": "volcano",
+   "title": "地心探險記！洋蔥地球的內心戲",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/4ecdde8aa99e3ed3d989.jpg"
+  },
+  {
+   "id": "ep:hd3",
+   "type": "ep",
+   "at": "2026-11-14T02:11:45Z",
+   "code": "hd3",
+   "isle": "dino",
+   "title": "差點被腕龍踩扁！骨頭裡有空氣的長脖子和梁龍甩尾之謎",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/32bff6a58c29df44c3c5.jpg"
+  },
+  {
+   "id": "ep:256",
+   "type": "ep",
+   "at": "2026-11-11T22:02:01Z",
+   "code": "256",
+   "isle": "ocean",
+   "title": "湛藍的海洋掃地機器人：揭開藍指海星的奇妙生存術",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/52e8751646e0ad552b52.jpg"
+  },
+  {
+   "id": "ep:122",
+   "type": "ep",
+   "at": "2026-11-10T22:02:06Z",
+   "code": "122",
+   "isle": "volcano",
+   "title": "地球有超能力？隱形斗篷與變形身材的秘密！",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/c366c48d5372c9a8582f.jpg"
+  },
+  {
+   "id": "ep:hd2",
+   "type": "ep",
+   "at": "2026-11-10T22:02:06Z",
+   "code": "hd2",
+   "isle": "dino",
+   "title": "隱形泡泡出動！兩億三千萬年前，恐龍還不是老大",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/4734ed1e6ce002eb454e.jpg"
+  },
+  {
+   "id": "isle:volcano",
+   "type": "isle",
+   "at": "2026-11-10T22:02:06Z",
+   "isle": "volcano",
+   "title": "🌋 火山島",
+   "text": "火山在冒煙！這裡可以聽到地震、板塊和各種岩石的故事。"
+  },
+  {
+   "id": "ep:hd1",
+   "type": "ep",
+   "at": "2026-11-10T01:19:33Z",
+   "code": "hd1",
+   "isle": "dino",
+   "title": "化石偵探營：時光機啟動！恐龍高速公路和琥珀裡的羽毛",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/35330a9fd89bc3100451.jpg"
+  },
+  {
+   "id": "ep:255",
+   "type": "ep",
+   "at": "2026-11-09T22:02:07Z",
+   "code": "255",
+   "isle": "ocean",
+   "title": "海洋中的毒堡壘與隱形斗篷：揭開小丑魚與海葵的終極生存密碼",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/a4b8e32f6ea2fb60b2e4.jpg"
+  },
+  {
+   "id": "ep:121",
+   "type": "ep",
+   "at": "2026-11-08T22:01:58Z",
+   "code": "121",
+   "isle": "dino",
+   "title": "地球小時候是個大火球？揭開地球的成長相簿！",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/cfdd521de8aa4f8dd797.jpg"
+  },
+  {
+   "id": "ep:106",
+   "type": "ep",
+   "at": "2026-11-06T22:02:01Z",
+   "code": "106",
+   "isle": "planets",
+   "title": "太陽系衝鋒號(下)：氣體巨人的奇幻國度",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/fe3bbedcfb05e75447fb.jpg"
+  },
+  {
+   "id": "ep:hs12",
+   "type": "ep",
+   "at": "2026-11-06T12:02:03Z",
+   "code": "hs12",
+   "isle": "planets",
+   "title": "好奇號特別任務：追彗星！",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/13049231bddbd924d6cd.jpg"
+  },
+  {
+   "id": "ep:105",
+   "type": "ep",
+   "at": "2026-11-05T23:01:41Z",
+   "code": "105",
+   "isle": "planets",
+   "title": "太陽系衝鋒號(上)：勇闖內行星的冰火世界",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/9aa10f30d09d6730de40.jpg"
+  },
+  {
+   "id": "ep:254",
+   "type": "ep",
+   "at": "2026-11-04T22:00:00Z",
+   "code": "254",
+   "isle": "ocean",
+   "title": "海洋中的絕美刺客：釉彩蠟膜蝦與棘冠海星的生死鬥",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/3a3455f4b67cb1bf45ce.jpg"
+  },
+  {
+   "id": "ep:120",
+   "type": "ep",
+   "at": "2026-11-03T22:02:05Z",
+   "code": "120",
+   "isle": "stars",
+   "title": "宇宙透視眼：從「W」女王到不可見光的彩色秘密",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/cd4a584643f8c31be90e.jpg"
+  },
+  {
+   "id": "ep:hs11",
+   "type": "ep",
+   "at": "2026-11-03T15:24:24Z",
+   "code": "hs11",
+   "isle": "planets",
+   "title": "好奇號最後一站冥王星！大愛心、親一下就抓住，然後回家",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/ca1e663c8eab6911b36c.jpg"
+  },
+  {
+   "id": "ep:hs10",
+   "type": "ep",
+   "at": "2026-11-03T15:22:59Z",
+   "code": "hs10",
+   "isle": "planets",
+   "title": "好奇號直達海王星！用筆尖發現的行星，和倒退走的崔頓",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/c1457a9416cd98916fef.jpg"
+  },
+  {
+   "id": "ep:c36",
+   "type": "ep",
+   "at": "2026-11-02T22:00:00Z",
+   "code": "c36",
+   "isle": "ocean",
+   "title": "深海霸主帝王蟹(下)：與死神共舞的白令海捕蟹人",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/55edd5cfb68b512196ad.jpg"
+  },
+  {
+   "id": "ep:hs9",
+   "type": "ep",
+   "at": "2026-11-02T13:47:20Z",
+   "code": "hs9",
+   "isle": "planets",
+   "title": "好奇號拜訪天王星！躺著走路，還偷偷放熱的藍色怪咖",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/a554f6de717099fa6ea8.jpg"
+  },
+  {
+   "id": "ep:hs8",
+   "type": "ep",
+   "at": "2026-11-02T13:36:06Z",
+   "code": "hs8",
+   "isle": "planets",
+   "title": "好奇號訪土星！會下雨的呼拉圈，降落甲烷湖邊的泰坦",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/efe17d3a14f52aa81cab.jpg"
+  },
+  {
+   "id": "ep:hs7",
+   "type": "ep",
+   "at": "2026-11-02T13:25:02Z",
+   "code": "hs7",
+   "isle": "planets",
+   "title": "好奇號闖木星！窗外空空的小行星帶，和一片鬆餅大紅斑",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/6f930a0cd72d974190f7.jpg"
+  },
+  {
+   "id": "ep:c35",
+   "type": "ep",
+   "at": "2026-11-01T22:02:01Z",
+   "code": "c35",
+   "isle": "ocean",
+   "title": "深海霸主帝王蟹(上)：披著鎧甲的「假螃蟹」",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/203fd38a4d34d3527b8c.jpg"
+  },
+  {
+   "id": "ep:hs6",
+   "type": "ep",
+   "at": "2026-11-01T14:00:57Z",
+   "code": "hs6",
+   "isle": "planets",
+   "title": "好奇號登火星！生鏽的紅色星球、豹紋石頭和機器人探險隊",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/51b19a56fbe0d4824fb5.jpg"
+  },
+  {
+   "id": "ep:hs5",
+   "type": "ep",
+   "at": "2026-11-01T05:07:20Z",
+   "code": "hs5",
+   "isle": "planets",
+   "title": "好奇號探金星！地球的雙胞胎，竟然是會飆車的火山女王",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/6145967bc43243bad60f.jpg"
+  },
+  {
+   "id": "ep:hs4",
+   "type": "ep",
+   "at": "2026-10-31T14:07:52Z",
+   "code": "hs4",
+   "isle": "planets",
+   "title": "好奇號闖水星！最近卻最難到的小不點，和它藏起來的冰與鑽石",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/c2829e36770e3a7c41c6.jpg"
+  },
+  {
+   "id": "ep:hs3",
+   "type": "ep",
+   "at": "2026-10-31T07:58:10Z",
+   "code": "hs3",
+   "isle": "planets",
+   "title": "好奇號直擊太陽！宇宙大廚的火熱廚房和壞脾氣",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/1b3ce22b454f68f05d87.jpg"
+  },
+  {
+   "id": "ep:hs2",
+   "type": "ep",
+   "at": "2026-10-31T07:29:08Z",
+   "code": "hs2",
+   "isle": "moon",
+   "title": "好奇號登月！月亮的身世、變臉秀和離家出走的秘密",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/862b253eb8125ecee633.jpg"
+  },
+  {
+   "id": "ep:hs1",
+   "type": "ep",
+   "at": "2026-10-31T04:15:09Z",
+   "code": "hs1",
+   "isle": "planets",
+   "title": "好奇號發射！從太空看我們的藍色彈珠——地球",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/be2156bf16782dbc85b3.jpg"
+  },
+  {
+   "id": "ep:253",
+   "type": "ep",
+   "at": "2026-10-29T22:00:00Z",
+   "code": "253",
+   "isle": "savanna",
+   "title": "狂野草原謎團！斑馬為什麼不能像馬一樣被我們騎？",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/61261d5db9a22222f779.jpg"
+  },
+  {
+   "id": "ep:119",
+   "type": "ep",
+   "at": "2026-10-28T22:02:01Z",
+   "code": "119",
+   "isle": "stars",
+   "title": "穿越光年的對話：從哥白尼到哈伯，揭開宇宙的「時光膠囊」",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/2b266d6f37e79b3ed625.jpg"
+  },
+  {
+   "id": "ep:s63",
+   "type": "ep",
+   "at": "2026-10-27T22:01:59Z",
+   "code": "s63",
+   "isle": "dino",
+   "title": "穿越六千萬年的綠色夢魘：解密「泰坦巨蟒」的絞殺神力",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/56b82616cc90b378e7ba.jpg"
+  },
+  {
+   "id": "ep:118",
+   "type": "ep",
+   "at": "2026-10-26T22:02:01Z",
+   "code": "118",
+   "isle": "moon",
+   "title": "登月全紀錄：40 萬公里的太空芭蕾與月球上的 382 公斤寶藏",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/d678ed826affffcc3476.jpg"
+  },
+  {
+   "id": "ep:117",
+   "type": "ep",
+   "at": "2026-10-21T22:02:10Z",
+   "code": "117",
+   "isle": "moon",
+   "title": "登月大冒險：阿波羅 11 號、史上最強火箭與人類的一大步",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/50ddfa093197d7d0b355.jpg"
+  },
+  {
+   "id": "ep:s62",
+   "type": "ep",
+   "at": "2026-10-20T22:00:00Z",
+   "code": "s62",
+   "isle": "wetland",
+   "title": "穿越一億年的淡水「水中裝甲車」：解密鱷雀鱔的雙排利齒、防彈硬鱗與長生基因之謎",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/b4c7d9e13a915d22fcec.jpg"
+  },
+  {
+   "id": "ep:c34",
+   "type": "ep",
+   "at": "2026-10-18T23:00:00Z",
+   "code": "c34",
+   "isle": "city",
+   "title": "貼地飛行的太空火箭(下)：特斯拉第二代 Roadster 的推進器、馬赫環與牛頓第三定律",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/7b6289b5be601f4289fa.jpg"
+  },
+  {
+   "id": "ep:c33",
+   "type": "ep",
+   "at": "2026-10-18T22:02:13Z",
+   "code": "c33",
+   "isle": "city",
+   "title": "貼地飛行的太空火箭：特斯拉第二代 Roadster 的慣性與抓地力黑科技",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/446ce093fefba53b8368.jpg"
+  },
+  {
+   "id": "ep:252",
+   "type": "ep",
+   "at": "2026-10-15T22:00:00Z",
+   "code": "252",
+   "isle": "savanna",
+   "title": "地表生存黑科技：非洲牛羚的瘋狂大遷徙與氣候守護神傳奇",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/cba903a8047d31727525.jpg"
+  },
+  {
+   "id": "ep:116",
+   "type": "ep",
+   "at": "2026-10-14T22:02:20Z",
+   "code": "116",
+   "isle": "stars",
+   "title": "隱形的光芒：用神奇的太空望遠鏡，看見「看不見」的宇宙",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/a4737460ab3062aea3ac.jpg"
+  },
+  {
+   "id": "ep:c32",
+   "type": "ep",
+   "at": "2026-10-12T22:00:00Z",
+   "code": "c32",
+   "isle": "force",
+   "title": "魔術般的熱量大搬家：冷氣如何把房間變冰箱？暖氣如何從冰雪中榨出熱能？解開冷暖空調的運作奧秘",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/5c5023e7cc72e832027f.jpg"
+  },
+  {
+   "id": "ep:115",
+   "type": "ep",
+   "at": "2026-10-11T22:02:20Z",
+   "code": "115",
+   "isle": "stars",
+   "title": "星空藏寶圖：從巨石陣到哈伯望遠鏡的天文奇幻旅程",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/d7362c2e61573fcac319.jpg"
+  },
+  {
+   "id": "ep:251",
+   "type": "ep",
+   "at": "2026-10-07T22:00:00Z",
+   "code": "251",
+   "isle": "savanna",
+   "title": "陸地重裝坦克：犀牛的史前傳說與科技救援行動",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/e7397e93cc32ec145bbf.jpg"
+  },
+  {
+   "id": "ep:114",
+   "type": "ep",
+   "at": "2026-10-06T22:02:09Z",
+   "code": "114",
+   "isle": "moon",
+   "title": "太空軌道生活指南：星圖座標、無重力挑戰與神奇人造衛星",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/7b3620f93c02cee4acc1.jpg"
+  },
+  {
+   "id": "ep:c31",
+   "type": "ep",
+   "at": "2026-10-05T22:00:00Z",
+   "code": "c31",
+   "isle": "desert",
+   "title": "荒漠極速超跑鳥：有翅膀卻不愛飛、專吃毒蛇的「走鵑」傳奇",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/d8cd07d3ea1f5472a1ef.jpg"
+  }
+ ]
+}
