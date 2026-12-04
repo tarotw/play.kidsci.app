@@ -1292,7 +1292,7 @@ export const REVIEWED_EPISODE_ICONS = {
   },
   "hd2": {
     "title": "隱形泡泡出動！兩億三千萬年前，恐龍還不是老大",
-    "contentKey": "220:f1aa4bc6",
+    "contentKey": "221:9d8ab99b",
     "icon": "🦖",
     "subject": "三疊紀的早期恐龍"
   },

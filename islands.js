@@ -6,11 +6,12 @@ import { createGuide } from './guide.js';
 import { createChannels, esc, stateBadge } from './channel.js';
 import { iconFor } from './explorer.js';
 import { iconMarkup } from './topic-art.js';
+import { createNews } from './news.js';
 
 const VISIT_KEY = 'kidsci-universe-isles-v1'; // 去過哪些島
 const $ = (sel) => document.querySelector(sel);
 
-let world, guide, channels, lines, byCode, isles, isleById, startId, groupDefs = [];
+let world, guide, channels, news, lines, byCode, isles, isleById, startId, groupDefs = [];
 
 // ---------- 航行日誌 ----------
 let stamps = loadProgress();
@@ -135,7 +136,7 @@ function openStation() {
       return `<h3 class="isle-group">${g.emoji} ${esc(g.name)}</h3><ul class="isle-grid">${list.map(({ def, eps }) => {
         const seen = eps.filter((e) => stamps.seen.includes(e.code)).length;
         return `<li><button type="button" class="isle-pick${def.id === here ? ' here' : ''}" data-go="${def.id}" ${def.id === here ? 'aria-current="true"' : ''}>
-          <span class="em">${def.emoji}</span><span class="nm">${esc(def.name)}</span>
+          ${def.promo ? `<span class="promo">${esc(def.promo)}</span>` : ''}<span class="em">${def.emoji}</span><span class="nm">${esc(def.name)}</span>
           <span class="ct">${def.id === startId && eps.length ? `⭐ 最新 ${eps.length} 集` : eps.length ? `${eps.length} 位居民${seen ? ` · 👋 ${seen}` : ''}` : '母島・玩法說明'}</span>${def.id === here ? '<span class="you">你在這裡</span>' : visited.has(def.id) ? '<span class="been">✓</span>' : ''}</button></li>`;
       }).join('')}</ul>`;
     }).join('')}</div>`;
@@ -201,19 +202,8 @@ function placeLabels() {
     return { l: r.left - 4, r: r.right + 4, t: r.top - 4, b: r.bottom + 4 };
   });
   const placed = [];
-  // 全景：每個群島的名字（動物群島、科學群島…），先排，島名標籤會讓開
-  groupLabels.forEach((el) => { el.style.visibility = 'hidden'; });
-  if (mode === 'overview') world.groupScreens().forEach((g) => {
-    const el = groupLabels.get(g.id); if (!el || g.behind) return;
-    const w = el.offsetWidth || 120, h = el.offsetHeight || 30, r = { l: g.x - w / 2, r: g.x + w / 2, t: g.y - h / 2, b: g.y + h / 2 };
-    // 跑出畫面就推回來；被按鈕、標題蓋住或跟別的群島名疊在一起就先不顯示
-    const dx = Math.max(0, 6 - r.l) - Math.max(0, r.r - (W - 6)); r.l += dx; r.r += dx;
-    if (r.t < 4 || r.b > H - 4 || hud.some((q) => r.l < q.r && q.l < r.r && r.t < q.b && q.t < r.b) || placed.some((q) => r.l < q.r && q.l < r.r && r.t < q.b && q.t < r.b)) return;
-    el.style.visibility = ''; el.style.transform = `translate3d(${r.l.toFixed(1)}px, ${r.t.toFixed(1)}px, 0)`;
-    placed.push(r);
-  });
   const over = (r, list) => list.some((q) => r.l < q.r && q.l < r.r && r.t < q.b && q.t < r.b);
-  world.islandScreens().sort((a, b) => a.dist - b.dist).forEach((s) => {
+  const placeIsle = (s) => {
     const b = labels.get(s.id);
     let show = mode !== 'flight' && !s.behind && !(mode === 'island' && s.here) && s.x > -60 && s.x < W + 60 && s.y > 40 && s.y < H - 40;
     if (show) {
@@ -233,7 +223,23 @@ function placeLabels() {
       } else show = false; // 擠不下（或被按鈕蓋住）：這一格先不顯示，島本身還是點得到
     }
     b.style.visibility = show ? '' : 'hidden';
+  };
+  // 母島和動畫島先排（手機全景很擠時，牠們的名字一定看得到，群島名會讓開），再排群島名，其他島照遠近
+  const screens = world.islandScreens().sort((a, b) => a.dist - b.dist);
+  const first = (s) => s.id === startId || isleById.get(s.id)?.def.videos;
+  screens.filter(first).forEach(placeIsle);
+  // 全景：每個群島的名字（動物群島、科學群島…），排在其他島名前面，其他島名會讓開
+  groupLabels.forEach((el) => { el.style.visibility = 'hidden'; });
+  if (mode === 'overview') world.groupScreens().forEach((g) => {
+    const el = groupLabels.get(g.id); if (!el || g.behind || isles.filter((x) => x.def.group === g.id).length < 2) return; // 只有一座島的群島（動畫群島）：島名就夠了
+    const w = el.offsetWidth || 120, h = el.offsetHeight || 30, r = { l: g.x - w / 2, r: g.x + w / 2, t: g.y - h / 2, b: g.y + h / 2 };
+    // 跑出畫面就推回來；被按鈕、標題蓋住或跟別的群島名疊在一起就先不顯示
+    const dx = Math.max(0, 6 - r.l) - Math.max(0, r.r - (W - 6)); r.l += dx; r.r += dx;
+    if (r.t < 4 || r.b > H - 4 || hud.some((q) => r.l < q.r && q.l < r.r && r.t < q.b && q.t < r.b) || placed.some((q) => r.l < q.r && q.l < r.r && r.t < q.b && q.t < r.b)) return;
+    el.style.visibility = ''; el.style.transform = `translate3d(${r.l.toFixed(1)}px, ${r.t.toFixed(1)}px, 0)`;
+    placed.push(r);
   });
+  screens.filter((s) => !first(s)).forEach(placeIsle);
 }
 // 量下面大按鈕、播放器、上方標題的高度，給 CSS 排隊長泡泡和按鈕的位置用（才不會互相蓋住）
 function measureHud() {
@@ -260,7 +266,8 @@ function go(id) {
 // 每次進島都顯示該島介紹；到訪紀錄只用來標記地圖，不限制介紹次數。
 function introduceIsland(def) {
   guide.on = true;
-  if (def.tour?.length) { guide.showPages(def.tour, { onDone: openStation }); return; }
+  // 母島導覽：第一頁是「宇宙島新鮮事」（新功能、新居民、今天的明星居民），再來才是玩法說明
+  if (def.tour?.length) { guide.showPages([...(news ? [news.tourPage()] : []), ...def.tour], { onDone: openStation }); return; }
   guide.say([{ who: 'captain', text: def.intro }], { urgent: true, topic: 'isle' });
 }
 
@@ -275,6 +282,7 @@ function openGuideMenu() {
   guide.say([{ who: 'captain', text: '需要幫忙嗎？', actions: [
     ...(fresh ? [{ label: `👋 介紹一個居民給我`, run: () => meet(fresh.code) }] : []),
     { label: '🚀 去別的島', run: openStation },
+    { label: '📰 宇宙島新鮮事', run: () => news.openPanel() },
     { label: '🏝️ 回好好聽島', run: () => go(startId) },
     ...(next ? [{ label: `🏝️ 帶我去${next.def.name}`, run: () => go(next.def.id) }] : []),
     { label: '🤫 先不要說話', run: () => { guide.on = false; } },
@@ -348,10 +356,11 @@ function webglOk() {
 }
 
 async function init() {
-  const [catalog, dialogue, data] = await Promise.all([
+  const [catalog, dialogue, data, newsData] = await Promise.all([
     fetch('data/catalog.json').then((r) => r.json()),
     fetch('data/dialogue.json').then((r) => r.json()),
     fetch('data/islands.json').then((r) => r.json()),
+    fetch('data/news.json').then((r) => r.json()).catch(() => ({ items: [] })), // 新鮮事讀不到也能玩
   ]);
   patchDialogs();
   lines = dialogue;
@@ -365,6 +374,11 @@ async function init() {
     byCode, lines, getStamps: () => stamps, addStamp,
     onOpen: () => { idleNags = 0; $('#isle-tip').hidden = true; },
     onClear: () => { stamps = { ear: [], hand: [], seen: [], missions: [], guess: 0 }; saveStamps(); world.refreshMarks(); renderHud(); },
+  });
+  news = createNews({
+    news: newsData, episodes: catalog.episodes, dialog: $('#news'), button: $('#news-btn'),
+    openEpisode: (code) => { guide.dismiss(); channels.openChannel(code); },
+    goIsle: (id) => { if (world?.current()?.id === id) introduceIsland(isleById.get(id).def); else if (world) go(id); },
   });
   if (!webglOk()) {
     $('#loading-text').innerHTML = '這台裝置沒辦法顯示 3D 的宇宙島。<br><a class="btn" href="knob.html?gl=0">改用平面的萬物地圖</a>';

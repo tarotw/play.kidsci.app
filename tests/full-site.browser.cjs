@@ -39,6 +39,8 @@ const report = { base, completed: false, islands: [], checks: [], errors: [] };
    await page.waitForFunction(id=>window.__isles.world.mode()==='island'&&window.__isles.world.current().id===id,def.id);
    assert.equal(new URL(page.url()).searchParams.get('isle'),def.id);
    assert.ok((await page.locator('#isle-name').innerText()).includes(def.name));
+   // 母島導覽的第一頁是「宇宙島新鮮事」（news.js），下一頁才是母島介紹
+   if(def.tour?.length){await page.waitForFunction(()=>document.querySelector('.guide-page-title').textContent==='🆕 宇宙島新鮮事');await page.locator('[data-guide-next]').tap();}
    await page.waitForFunction(text=>document.querySelector('.guide-text').textContent===text,def.intro);
    assert.ok(await silent());
    await page.locator('.guide-avatar-play').tap();

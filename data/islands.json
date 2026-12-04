@@ -1,13 +1,13 @@
 {
-  "_comment": "宇宙島：每一集都住在一座島上。sources 是 catalog.json 的 home（或 home:zone），一集只會住一座島（由上往下第一個符合的）；都不符合的會住在 start 那座島。tier 決定高度：sea 比較低、sky 高一點、space 最高（越往上越是太空）。group 是這座島屬於哪一個群島（動物、遠古、科學、科技、太空、動畫），videos: true 的島（動畫島）住的是有 YouTube 動畫的集數（data/animations.json），是分身，原本的島照樣有牠。同一群的島排在一起。冰雪島現在沒有 sources（企鵝、雪豹住在天空冰原島），之後要分開再把 sources 加回來。",
+  "_comment": "宇宙島：每一集都住在一座島上。sources 是 catalog.json 的 home（或 home:zone），一集只會住一座島（由上往下第一個符合的）；都不符合的會住在 start 那座島。tier 決定高度：sea 比較低、sky 高一點、space 最高（越往上越是太空）。group 是這座島屬於哪一個群島（動畫、動物、遠古、科學、科技、太空；動畫島是使用者 2026-12-04 要主推的，排第一），videos: true 的島（動畫島）住的是有 YouTube 動畫的集數（data/animations.json），是分身，原本的島照樣有牠。同一群的島排在一起。冰雪島現在沒有 sources（企鵝、雪豹住在天空冰原島），之後要分開再把 sources 加回來。",
   "start": "studio",
   "groups": [
+    {"id": "movies", "name": "動畫群島", "emoji": "🎬"},
     {"id": "animals", "name": "動物群島", "emoji": "🐾"},
     {"id": "ancient", "name": "遠古群島", "emoji": "🦴"},
     {"id": "science", "name": "科學群島", "emoji": "🔬"},
     {"id": "tech", "name": "科技群島", "emoji": "🚀"},
-    {"id": "space", "name": "太空群島", "emoji": "🌌"},
-    {"id": "movies", "name": "動畫群島", "emoji": "🎬"}
+    {"id": "space", "name": "太空群島", "emoji": "🌌"}
   ],
   "islands": [
     {"id": "studio", "name": "好好聽島", "emoji": "🏝️", "biome": "studio", "tier": "home", "sources": ["studio"],
@@ -18,6 +18,8 @@
         {"title": "👋 找居民聽故事", "text": "到別的島後，點下方三個小居民的圖案，就能打開居民名單。每個居民都是一集科學故事。選個故事，點隊長聽短介紹，或按 Podcast 播放鍵聽完整故事。"},
         {"title": "🧭 探索小祕訣", "text": "拖曳畫面轉著看，兩指捏合拉近拉遠。綠色播放圖案表示可以聽，金色皇冠是 VIP，請大人幫忙。準備好了，坐火箭出發吧！"}
       ] },
+    {"id": "anim", "name": "動畫島", "emoji": "🎬", "biome": "cinema", "tier": "land", "sources": [], "videos": true, "group": "movies", "promo": "🆕 新的島",
+      "intro": "歡迎來到動畫島！大螢幕正在播科學好好聽的動畫。這裡的居民都有自己的動畫，點一個居民，就能看動畫、聽故事！" },
     {"id": "rainforest", "name": "雨林島", "emoji": "🌴", "biome": "rainforest", "tier": "land", "sources": ["l03:雨林"], "group": "animals",
       "intro": "好濕好熱！雨林島上有好高的大樹和瀑布，樹懶、巨嘴鳥都住在這裡。" },
     {"id": "savanna", "name": "莽原島", "emoji": "🦁", "biome": "savanna", "tier": "land", "sources": ["l03:莽原"], "group": "animals",
@@ -59,8 +61,6 @@
     {"id": "planets", "name": "行星島", "emoji": "🪐", "biome": "planets", "tier": "space", "sources": ["l07"], "group": "space",
       "intro": "太陽和八大行星在頭上轉圈圈！這裡是太陽系的故事。" },
     {"id": "stars", "name": "星星天文台島", "emoji": "🔭", "biome": "stars", "tier": "space", "sources": ["l08", "l09", "l10"], "group": "space",
-      "intro": "用大望遠鏡看星星、銀河和黑洞，還有整個宇宙有多大！" },
-    {"id": "anim", "name": "動畫島", "emoji": "🎬", "biome": "cinema", "tier": "land", "sources": [], "videos": true, "group": "movies",
-      "intro": "歡迎來到動畫島！大螢幕正在播科學好好聽的動畫。這裡的居民都有自己的動畫，點一個居民，就能看動畫、聽故事！" }
+      "intro": "用大望遠鏡看星星、銀河和黑洞，還有整個宇宙有多大！" }
   ]
 }

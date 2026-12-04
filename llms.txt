@@ -7,6 +7,10 @@
 - 聽完動手玩：[科學好好聽 實驗遊戲](https://lab.kidsci.app/)，每個實驗遊戲都搭配一集（https://lab.kidsci.app/llms.txt）
 - 不用登入，手機和電腦的瀏覽器都能看
 
+## 🎬 動畫群島
+
+- [🎬 動畫島](https://play.kidsci.app/isle/anim/)：歡迎來到動畫島！大螢幕正在播科學好好聽的動畫。這裡的居民都有自己的動畫，點一個居民，就能看動畫、聽故事！（5 集）
+
 ## 🐾 動物群島
 
 - [🌴 雨林島](https://play.kidsci.app/isle/rainforest/)：好濕好熱！雨林島上有好高的大樹和瀑布，樹懶、巨嘴鳥都住在這裡。（14 集）
@@ -41,10 +45,6 @@
 - [🌙 月亮島](https://play.kidsci.app/isle/moon/)：我們登月了！月亮島上有坑洞、登月小艇和人造衛星。（11 集）
 - [🪐 行星島](https://play.kidsci.app/isle/planets/)：太陽和八大行星在頭上轉圈圈！這裡是太陽系的故事。（22 集）
 - [🔭 星星天文台島](https://play.kidsci.app/isle/stars/)：用大望遠鏡看星星、銀河和黑洞，還有整個宇宙有多大！（9 集）
-
-## 🎬 動畫群島
-
-- [🎬 動畫島](https://play.kidsci.app/isle/anim/)：歡迎來到動畫島！大螢幕正在播科學好好聽的動畫。這裡的居民都有自己的動畫，點一個居民，就能看動畫、聽故事！（5 集）
 
 ## 常見問題
 

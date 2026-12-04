@@ -22,18 +22,21 @@ await p.waitForSelector('#guide.paged[data-page="1"]');
 assert.ok(await p.evaluate(()=>window.__audios.every(a=>a.paused&&!a.getAttribute('src'))));
 assert.equal(await p.evaluate(()=>window.__isles.world.sound.ctx),null);
 await p.screenshot({path:`${artifacts}/home-tour-${tag}.png`});
+// 第一頁是「宇宙島新鮮事」（news.js 動態產生），之後才是 islands.json 的玩法說明
+assert.equal(await p.locator('.guide-page-title').innerText(),'🆕 宇宙島新鮮事');assert.ok((await p.locator('.guide-action').count())>=2);
+await p.locator('[data-guide-next]').click();await p.waitForSelector('#guide[data-page="2"]');
 const narration=[];
 for(let i=0;i<home.tour.length;i++){
  assert.equal(await p.locator('.guide-text').innerText(),home.tour[i].text);
  assert.equal(await p.locator('.guide-page-title').innerText(),home.tour[i].title);
- await p.locator('.guide-text').click();assert.equal(await p.locator('#guide').getAttribute('data-page'),String(i+1));
+ await p.locator('.guide-text').click();assert.equal(await p.locator('#guide').getAttribute('data-page'),String(i+2));
  await p.locator('.guide-avatar-play').click();await p.waitForFunction(()=>window.__audios.some(a=>!a.paused&&a.currentTime>.1),null,{polling:100});
  const audio=await p.evaluate(()=>window.__audios.filter(a=>!a.paused).map(a=>({src:a.src,time:a.currentTime,duration:a.duration}))[0]);
  const expected=await p.evaluate(async text=>(await import('./narration-audio.js')).narrationReady.then(m=>m.get(text)),home.tour[i].text);
  assert.equal(audio.src,expected);narration.push({page:i+1,actualAudio:true,duration:audio.duration});
  if(i===0){await p.locator('.guide-avatar-play').click();const paused=await p.evaluate(()=>window.__audios.find(a=>a.src)?.currentTime);assert.ok(await p.evaluate(()=>window.__audios.every(a=>a.paused)));await p.locator('.guide-avatar-play').click();await p.waitForFunction(t=>window.__audios.some(a=>!a.paused&&a.currentTime>t+.1),paused,{polling:100});}
  await p.locator('[data-guide-next]').click();
- if(i<home.tour.length-1){await p.waitForSelector(`#guide[data-page="${i+2}"]`);assert.ok(await p.evaluate(()=>window.__audios.every(a=>a.paused)));}
+ if(i<home.tour.length-1){await p.waitForSelector(`#guide[data-page="${i+3}"]`);assert.ok(await p.evaluate(()=>window.__audios.every(a=>a.paused)));}
 }
 await p.waitForSelector('#station[open]');assert.equal(await p.locator('#guide').isVisible(),false);
 assert.ok((await p.locator('#station [data-go="studio"]').innerText()).includes('好好聽島'));
@@ -59,8 +62,8 @@ await p.locator('#guide-btn').click();await p.waitForSelector('#guide.paged[data
 await p.evaluate(()=>{localStorage.setItem('kidsci-universe-guide',JSON.stringify({on:false,voice:true}));localStorage.setItem('kidsci-universe-isles-v1',JSON.stringify(['studio','rainforest']))});
 await p.reload({waitUntil:'domcontentloaded'});await p.waitForFunction(()=>window.__isles&&document.body.classList.contains('ready'));await p.waitForSelector('#guide.paged[data-page="1"]');
 assert.ok(await p.evaluate(()=>window.__audios.every(a=>a.paused)));
-// Confirm the previous narration is cancelled when a story is opened.
-await p.locator('.guide-avatar-play').click();await p.waitForFunction(()=>window.__audios.some(a=>!a.paused&&a.currentTime>.1),null,{polling:100});
+// Confirm the previous narration is cancelled when a story is opened (page 2: a tour page with bundled audio; page 1 is the dynamic news page).
+await p.locator('[data-guide-next]').click();await p.waitForSelector('#guide[data-page="2"]');await p.locator('.guide-avatar-play').click();await p.waitForFunction(()=>window.__audios.some(a=>!a.paused&&a.currentTime>.1),null,{polling:100});
 await p.evaluate(()=>{const t=document.createElement('button');t.dataset.openCh='217';document.body.append(t);t.click();t.remove()});await p.waitForSelector('#channel[open]');
 assert.equal(await p.locator('#guide').isVisible(),false);assert.ok(await p.evaluate(()=>window.__audios.every(a=>a.paused)));
 await p.evaluate(()=>new Promise(resolve=>{const d=document.querySelector('#channel');d.addEventListener('close',resolve,{once:true});d.close()}));
