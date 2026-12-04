@@ -35,6 +35,12 @@
 - 代碼＝系列字首＋第幾集：太陽系系列 `hs1`…、恐龍探險系列 `hd1`…。同系列的新集數依 `build_catalog.py` 的 `SERIES_HOME` 自動住進該系列的島（恐龍探險 → 恐龍化石島；太陽系先照關鍵字，對不到就住行星島），不會掉進母島。**出現新系列**時代碼會是暫時的 `hx…`：在 `CURIOSITY_SERIES` 加字首、在 `SERIES_HOME` 加這個系列的島，再照上面的流程選圖示。
 - 放島和選圖示跟主頻道一樣（`placements.json`、`episode-icon-review.json`），只是 `source` 用 `https://podcasts.apple.com/tw/podcast/id6829081115?i=單集編號`。Apple 還沒上架的集數（`new_episodes.py` 說「沒有 Apple 連結」）先用 Spotify 單集網址當 `source`，等 Apple 出現後再換成 Apple 的。
 
+### 動畫島（YouTube 動畫，使用者 2026-12-04 要求）
+- 🎬 動畫島（`islands.json` 的 `anim`，`videos: true`，群組「動畫群島」）住的是有 YouTube 動畫的集數，是分身（原本的島照樣有牠，跟母島的最新推薦一樣）。卡片上方有「🎬 這一集有動畫」縮圖，點了才載入 youtube-nocookie 播放器；單集頁 `ep/代碼/` 有動畫和 VideoObject 結構化資料；3D 島的大螢幕輪播動畫縮圖（`isleprops.js` 的 `cinema`）。
+- **使用者給新的播放清單**：在 `data/animation_playlists.json` 的 `playlists` 加 `{"id": 播放清單編號, "name": …, "prefix": 集數代碼字首}`（恐龍探險 `hd`、太陽系 `hs`，主頻道的就不寫 prefix、改用 `manual`）。標題要有「EP.N」才對得到；對不到的在 `manual` 寫 `"影片編號": "集數代碼"`。然後 `python3 tools/animations_feed.py && python3 tools/build_catalog.py && python3 tools/cache_episode_artwork.py && python3 tools/build_seo.py`，`new_episodes.py` 會列出對不到集數的動畫。
+- 同一個播放清單之後上傳的新動畫，每天的 `status.yml` 會自動抓進來（YouTube 播放清單 RSS 只給最新 15 支，超過時舊的會沿用上次的資料）。
+- 這個環境要能連 `www.youtube.com`、`i.ytimg.com`（已加進雲端環境的允許清單）；隊長語音要 `speech.platform.bing.com`。
+
 ### 判斷規則（已經定案，不用再問）
 - **免費或 VIP 以 Apple Podcasts 為準**（`build_catalog.py` 自動處理）；網站只放 Apple 或 Firstory 公開 RSS 上找得到的集數，預告片和找不到的都不放。
 - **沒有任何集數的島不會出現**，第一集上架就會自動出現（火山島在 EP.122 上架時第一次出現；目前每座有 sources 的島都有集數，只有冰雪島沒有 sources）。

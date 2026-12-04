@@ -2,7 +2,8 @@
 """合併位置、上架狀態、實驗與單集內容，產生網站讀的 data/catalog.json。
 
 輸入：data/source_titles.tsv、data/placements.json、data/tag_rules.json、data/labs.json、
-data/status.json（status_check.py 產生）、data/episodes/<代碼>.json（build_episodes.py 產生，可缺）。
+data/status.json（status_check.py 產生）、data/episodes/<代碼>.json（build_episodes.py 產生，可缺）、
+data/animations.json（animations_feed.py 產生，動畫島的 YouTube 動畫，可缺）。
 """
 from __future__ import annotations
 
@@ -281,6 +282,13 @@ def main() -> None:
 
     curiosity, more = curiosity_episodes(placements, rules, levels, labs_by_code)
     episodes += more
+    # 動畫島：有 YouTube 動畫的集數（tools/animations_feed.py 抓的 data/animations.json）
+    if (DATA / "animations.json").exists():
+        by_code = {e["code"]: e for e in episodes}
+        for v in load("animations.json").get("videos", []):
+            e = by_code.get(v.get("code"))
+            if e is not None:
+                e.setdefault("videos", []).append({k: v[k] for k in ("id", "title", "thumb", "playlist", "published") if v.get(k)})
     (DATA / "catalog.json").write_text(json.dumps({
         "generated": load("status.json")["generated"] if (DATA / "status.json").exists() else None,
         **({"shows": {"curiosity": curiosity}} if curiosity else {}),

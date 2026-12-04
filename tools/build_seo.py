@@ -59,7 +59,9 @@ def main() -> None:
     per = assign(islands, episodes)
     total = sum(len(x) for x in per)
     free = sum(1 for x in per for e in x if e["state"] == "public")
-    live = [(i, x) for i, x in zip(islands, per) if x or i['id'] == data['start']]
+    # 動畫島（videos: true）：住的是有 YouTube 動畫的集數（分身，不算進總集數、不另外產生單集頁）
+    video_eps = sorted((e for e in episodes if e.get("videos")), key=lambda e: (e["videos"][0].get("playlist", ""), int(re.sub(r"\D+", "", e["code"]) or 0)))
+    live = [(i, video_eps if i.get("videos") else x) for i, x in zip(islands, per) if x or i['id'] == data['start'] or (i.get("videos") and video_eps)]
 
     # ---- 標題、描述（集數寫真的數字）----
     title = "科學好好聽-宇宙島｜兒童科普 Podcast 3D 互動地圖"
@@ -191,6 +193,11 @@ def write_llms(live, groups, start, total, free, faq) -> None:
         for isl, eps in sel:
             short.append(f"- [{isl['emoji']} {isl['name']}]({SITE}isle/{isl['id']}/)：{isl['intro']}（{len(eps)} 集）")
             full += [f"## {isl['emoji']} {isl['name']}（{len(eps)} 集）", "", f"{isl['intro']}", f"島的頁面：{SITE}isle/{isl['id']}/", ""]
+            if isl.get("videos"):  # 動畫島：只列動畫（每一集的詳細介紹在牠住的島那一節）
+                for e in eps:
+                    for v in e["videos"]:
+                        full += [f"### {v['title']}", f"- YouTube 動畫：https://www.youtube.com/watch?v={v['id']}", f"- 搭配的單集：{clean(e['title'])}（{SITE}ep/{e['code']}/）", ""]
+                continue
             for e in sorted(eps, key=lambda x: day(x), reverse=True):
                 listen = e.get("listen") or {}
                 bits = [day(e), "VIP 訂閱集數" if e["state"] == "subscriber" else "免費收聽"]

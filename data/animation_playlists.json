@@ -1,0 +1,7 @@
+{
+  "_comment": "動畫島的 YouTube 播放清單。使用者給新的播放清單就在 playlists 加一筆；tools/animations_feed.py 每天抓（status.yml），抓到的影片存在 data/animations.json。prefix＋標題裡的「EP.N」＝集數代碼（恐龍探險系列 EP.3 → hd3）。對不到的影片在 manual 寫「影片編號: 集數代碼」。",
+  "playlists": [
+    {"id": "PLT6RQQKtxib8", "name": "科學好好聽-恐龍探險系列", "prefix": "hd"}
+  ],
+  "manual": {}
+}

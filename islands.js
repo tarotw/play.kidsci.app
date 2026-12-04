@@ -65,6 +65,12 @@ function assign(defs, episodes) {
   const have = new Set(home.eps.map((e) => e.code));
   home.eps.push(...[...episodes].filter((e) => !have.has(e.code)).sort((a, b) => when(b) - when(a)).slice(0, LATEST_PICKS)
     .map((e) => ({ ...e, icon: iconFor(e), pick: true, homeName: homeName.get(e.code) })));
+  // 動畫島（videos: true）：有 YouTube 動畫的集數住一份分身，照動畫上架的順序（同一個播放清單裡照 EP 排）
+  out.filter(({ def }) => def.videos).forEach((isle) => {
+    const order = (e) => e.videos[0].playlist + String(Number(e.code.replace(/\D+/g, '')) || 0).padStart(5, '0');
+    isle.eps.push(...episodes.filter((e) => e.videos?.length).sort((a, b) => order(a).localeCompare(order(b)))
+      .map((e) => ({ ...e, icon: iconFor(e), pick: true, video: true, homeName: homeName.get(e.code) })));
+  });
   // 還沒有任何一集上架的島先不出現（有集數上架就會自動出現）
   return out.filter((x) => x.eps.length || x.def.id === startId);
 }
@@ -145,12 +151,12 @@ function openPeople() {
   const rows = x.eps.map((e) => `
     <li><button type="button" class="ep ${e.state}" data-ep="${esc(e.code)}">
       <span class="ic">${iconMarkup(e.icon)}</span><span class="tt">${esc(e.title)}</span>
-      <span class="tg">${stateBadge(e)}${e.pick && e.homeName ? `<span class="badge home">住在${esc(e.homeName)}</span>` : ''}${e.labs.length ? (e.labs.some((l) => l.game) ? '<span class="badge lab game">🎮 實驗遊戲</span>' : '<span class="badge lab">實驗</span>') : ''}${stamps.seen.includes(e.code) ? '<span class="badge seen">✓ 拜訪過</span>' : ''}</span></button></li>`).join('');
+      <span class="tg">${stateBadge(e)}${e.video ? '<span class="badge video">🎬 動畫</span>' : ''}${e.pick && e.homeName ? `<span class="badge home">住在${esc(e.homeName)}</span>` : ''}${e.labs.length ? (e.labs.some((l) => l.game) ? '<span class="badge lab game">🎮 實驗遊戲</span>' : '<span class="badge lab">實驗</span>') : ''}${stamps.seen.includes(e.code) ? '<span class="badge seen">✓ 拜訪過</span>' : ''}</span></button></li>`).join('');
   $('#people').innerHTML = `<div class="inner">
     <button class="close" type="button" data-close aria-label="關閉">✕</button>
     <p class="hero" aria-hidden="true">${def.emoji}</p>
     <h2 id="people-title">${esc(def.name)}${def.id === startId ? '的最新推薦' : '的居民'}</h2>
-    <p class="hint">${def.id === startId ? `最新上架的 ${x.eps.length} 集故事，先到母島來打招呼；牠們也住在自己的島上。` : `${x.eps.length} 個故事住在這裡。`}</p>
+    <p class="hint">${def.id === startId ? `最新上架的 ${x.eps.length} 集故事，先到母島來打招呼；牠們也住在自己的島上。` : def.videos ? `${x.eps.length} 集故事有動畫：點一個，就能看動畫、聽故事。牠們也住在自己的島上。` : `${x.eps.length} 個故事住在這裡。`}</p>
     <p class="legend"><span class="lg can">▶ 綠色：免費聽</span><span class="lg vip">👑 金色：訂閱收聽（在 App 訂閱就能聽，第一個月免費）</span></p>
     <ul class="eps">${rows}</ul></div>`;
   $('#people').showModal();

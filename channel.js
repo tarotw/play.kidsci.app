@@ -85,6 +85,11 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
       ? `<div class="card"><h3>🃏 ${esc(content.card.name)}</h3><p>${esc(content.card.description)}</p><ul>${content.card.knowledge.map((k) => `<li>${esc(k)}</li>`).join('')}</ul></div>` : '';
     const question = content?.question
       ? `<div class="question"><strong>科學隊長問你：</strong>${esc(content.question.text)}</div>` : '';
+    // 動畫：有 YouTube 動畫的集數先放縮圖，點了才載入播放器（不點就不連 YouTube）
+    const videos = (e.videos || []).map((v) => `<button type="button" class="video-thumb" data-video="${esc(v.id)}" data-code="${esc(code)}" aria-label="播放動畫：${esc(v.title)}">
+        <img src="${esc(v.thumb || `https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`)}" alt="" width="640" height="360" loading="lazy" decoding="async">
+        <span class="video-play" aria-hidden="true">▶</span></button>`).join('');
+    const anim = videos ? `<section class="anim-box" aria-label="這一集的動畫"><p class="anim-cap">🎬 這一集有動畫！點一下就能看</p>${videos}</section>` : '';
     talk = shortIntro(e, content);
     currentCode = code;
     const captain = lines.cast.captain;
@@ -107,7 +112,7 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
         </div>
       </header>
       ${embed}</section>
-      ${intro}${platforms}${labs ? (hasGame ? `<div class="actions games" aria-label="實驗遊戲"><span class="game-cap">🎮 聽完來玩實驗遊戲</span>${labs}</div>` : `<div class="actions">${labs}</div>`) : ''}${takeaways}${card}${question}</div>`;
+      ${anim}${intro}${platforms}${labs ? (hasGame ? `<div class="actions games" aria-label="實驗遊戲"><span class="game-cap">🎮 聽完來玩實驗遊戲</span>${labs}</div>` : `<div class="actions">${labs}</div>`) : ''}${takeaways}${card}${question}</div>`;
     watchArtwork($('#channel'));
     if (!$('#channel').open) $('#channel').showModal();
     mountPodcast(); // 故事卡保持安靜；介紹只由孩子點隊長圖像播放。
@@ -201,6 +206,21 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
 
   // ---------- 分享 ----------
   // 手機打開系統分享選單（LINE、Facebook……）；電腦複製網址，按鈕上直接顯示「已複製」（對話框蓋在最上層，一般的提示框會被擋住）
+  // 點動畫縮圖：換成 YouTube 播放器（youtube-nocookie，不看就不設 cookie），停下隊長的介紹、蓋耳朵章
+  function playVideo(btn) {
+    const id = btn.dataset.video;
+    if (!/^[\w-]{11}$/.test(id)) return;
+    stopTalk();
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1&modestbranding=1`;
+    f.title = btn.getAttribute('aria-label') || '動畫';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    f.className = 'video-frame';
+    btn.replaceWith(f);
+    addStamp('ear', btn.dataset.code);
+  }
   function shareLink(btn) {
     const url = btn.dataset.share, title = btn.dataset.shareTitle || document.title;
     if (!url) return;
@@ -297,6 +317,8 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
     const t = ev.target;
     const lab = t.closest('[data-lab]');
     if (lab) { openLab(lab.dataset.lab, lab.dataset.labTitle, lab.dataset.code); return; }
+    const video = t.closest('[data-video]');
+    if (video) { playVideo(video); return; }
     const shareBtn = t.closest('[data-share]');
     if (shareBtn) { shareLink(shareBtn); return; }
     const favBtn = t.closest('[data-fav]');
@@ -323,6 +345,7 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
     if ($('#channel').open) return;
     stopTalk();
     $('#channel .embed')?.remove(); // 關掉卡片：播放器一起拿掉，聲音才會停
+    $('#channel .anim-box')?.remove();
     const params = new URLSearchParams(location.search);
     params.delete('ch');
     history.replaceState(null, '', params.toString() ? `?${params}` : location.pathname);

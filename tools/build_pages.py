@@ -102,6 +102,10 @@ ul.eps li{padding:10px 0;border-top:1px solid var(--line)}
 ul.eps li:first-child{border-top:0}
 ul.eps a{font-weight:700}
 ul.eps p{margin:2px 0 0;color:var(--muted);font-size:15px}
+iframe.video{height:auto;aspect-ratio:16/9;background:#000}
+ul.videos{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+ul.videos a{display:block;font-weight:700;font-size:14px;color:inherit}
+ul.videos img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:4px}
 footer{color:var(--muted);font-size:14px;margin:24px 0 8px}
 """
 
@@ -198,6 +202,21 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
         intro = f"<p>{esc(e['intro'])}</p>" if show_intro and e.get("intro") else ""
         return f'<li><a href="/ep/{e["code"]}/">{esc((icon + " ") if icon else "")}{esc(clean(e["title"]))}</a>{vip}{intro}</li>'
 
+    anim = next((i for i, _ in live if i.get("videos")), None)
+
+    def video_grid(eps: list[dict]) -> str:
+        return '<ul class="videos">' + "".join(
+            f'<li><a href="/ep/{e["code"]}/"><img src="/{esc(v["thumb"])}" alt="" width="320" height="180" loading="lazy"><span>{esc(v["title"])}</span></a></li>'
+            for e in eps for v in e["videos"] if v.get("thumb")) + "</ul>"
+
+    def video_ld(v: dict, title: str) -> dict:
+        ld = {"@type": "VideoObject", "name": v["title"], "description": f"《{title}》的動畫", "embedUrl": f"https://www.youtube.com/embed/{v['id']}",
+              "url": f"https://www.youtube.com/watch?v={v['id']}", "thumbnailUrl": [site + v["thumb"] if v.get("thumb") else f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg"],
+              "inLanguage": "zh-TW", "publisher": {"@id": ORG["@id"]}}
+        if v.get("published"):
+            ld["uploadDate"] = v["published"]
+        return ld
+
     # ---- 每一集 ----
     for isl, eps in zip(islands, per):
         for e in eps:
@@ -223,6 +242,12 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
             games = (f'<section class="card"><h2>🎮 聽完來玩實驗遊戲</h2><p class="meta">闖關、收集、破案！動手玩，就知道故事裡的科學是怎麼回事。</p><div class="buttons">'
                      + "".join(f'<a class="btn go" href="{esc(lab["url"])}">🎮 {esc(lab["title"])}</a>' for lab in e.get("labs") or [] if lab.get("game"))
                      + '</div></section>\n') if any(lab.get("game") for lab in e.get("labs") or []) else ""
+            videos = e.get("videos") or []
+            watch = (f'<section class="card"><h2>🎬 看這一集的動畫</h2>'
+                     + "".join(f'<iframe class="video" title="{esc(v["title"])}" src="https://www.youtube-nocookie.com/embed/{esc(v["id"])}?rel=0" loading="lazy" '
+                               'allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>'
+                               f'<p class="meta"><a href="https://www.youtube.com/watch?v={esc(v["id"])}" rel="noopener">在 YouTube 看：{esc(v["title"])}</a></p>' for v in videos)
+                     + (f'<p class="meta">更多動畫住在 <a href="/isle/{anim["id"]}/">{esc(anim["emoji"])} {esc(anim["name"])}</a></p>' if anim else "") + '</section>\n') if videos else ""
             others = sorted((x for x in eps if x["code"] != code), key=newest)[:12]
             more = (f'<section class="card"><h2>{esc(isl["emoji"])} {esc(isl["name"])}的其他故事</h2><ul class="eps">'
                     + "".join(ep_item(x, False) for x in others)
@@ -233,10 +258,10 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
 <div class="hero"><img src="{cover}" alt="《{esc(title)}》封面" width="180" height="180">
 <div><h1>{esc((icon + " ") if icon else "")}{esc(title)}</h1>
 <p class="meta">{tags}{esc(" · ".join(x for x in meta if x))}</p>
-<p class="meta">住在 <a href="/isle/{isl['id']}/">{esc(isl['emoji'])} {esc(isl['name'])}</a></p></div></div>
+<p class="meta">住在 <a href="/isle/{isl['id']}/">{esc(isl['emoji'])} {esc(isl['name'])}</a>{f'，也住在 <a href="/isle/{anim["id"]}/">{esc(anim["emoji"])} {esc(anim["name"])}</a>' if videos and anim else ''}</p></div></div>
 </article>
 <section class="card"><div class="captain"><img src="/assets/avatar-captain.png" alt="科學隊長" width="56" height="56"><div><p class="label">科學隊長的小介紹</p><p>{esc(intro)}</p></div></div></section>
-<section class="card"><h2>🎧 收聽這一集</h2><p class="meta">{how}</p>{player}<div class="buttons">{buttons}</div></section>
+{watch}<section class="card"><h2>🎧 收聽這一集</h2><p class="meta">{how}</p>{player}<div class="buttons">{buttons}</div></section>
 {games}<section class="card"><h2>🚀 到宇宙島找這位小居民</h2><p class="meta">每一集故事都住在浮空島上。坐火箭到{esc(isl['name'])}，拖曳轉動畫面，還能拜訪其他故事。</p>
 <div class="buttons"><a class="btn go" href="/#ch={code}">到宇宙島看這一集</a></div></section>
 {more}
@@ -251,6 +276,8 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
                         for lab in e.get("labs") or [] if lab.get("url", "").startswith("https://lab.kidsci.app/")]
             if games_ld:
                 ep_ld["subjectOf"] = games_ld  # 這一集延伸出來的實驗遊戲（實驗頁那邊用 isBasedOn 指回來）
+            if videos:
+                ep_ld["video"] = [video_ld(v, title) for v in videos]  # 這一集的 YouTube 動畫
             if dt:
                 ep_ld["datePublished"] = dt.strftime("%Y-%m-%d")
             if listen.get("duration"):
@@ -271,14 +298,14 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
         if isl["id"] == start:
             continue
         url = f"{site}isle/{isl['id']}/"
-        eps = sorted(eps, key=newest)
+        eps = eps if isl.get("videos") else sorted(eps, key=newest)  # 動畫島照 EP 順序
         group = groups.get(isl.get("group") or "")
         group_line = f"{esc(group['emoji'])} {esc(group['name'])}的一座島 · " if group else ""
         tour = "".join(f"<h3>{esc(p['title'])}</h3><p>{esc(p['text'])}</p>" for p in isl.get("tour", []))
         body = f"""<nav class="crumbs" aria-label="位置"><a href="/">宇宙島</a> › {esc(isl['emoji'])} {esc(isl['name'])}</nav>
 <main>
-<section class="card"><h1>{esc(isl['emoji'])} {esc(isl['name'])}</h1><p class="meta">{group_line}住著 {len(eps)} 集故事</p>
-<p>{esc(isl['intro'])}</p>{tour}
+<section class="card"><h1>{esc(isl['emoji'])} {esc(isl['name'])}</h1><p class="meta">{group_line}{f'{len(eps)} 集故事有動畫' if isl.get('videos') else f'住著 {len(eps)} 集故事'}</p>
+<p>{esc(isl['intro'])}</p>{tour}{video_grid(eps) if isl.get('videos') else ''}
 <div class="buttons"><a class="btn go" href="/#isle={isl['id']}">🚀 坐火箭到{esc(isl['name'])}</a></div></section>
 <section class="card"><h2>島上的故事</h2><ul class="eps">{"".join(ep_item(e) for e in eps)}</ul></section>
 <section class="card"><h2>其他的島</h2><p>{" · ".join(f'<a href="/isle/{o["id"]}/">{esc(o["emoji"])} {esc(o["name"])}</a>' for o, _ in live if o["id"] not in (start, isl["id"]))}</p></section>

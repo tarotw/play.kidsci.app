@@ -74,8 +74,14 @@ def main() -> int:
         print(f"   待辦：{'；'.join(whys)}")
         print(f"   簡介：{e.get('intro')}")
         print(f"   Apple：{(e.get('listen') or {}).get('apple')}")
-    print(f"\n目錄 {len(catalog)} 集，待處理 {len(todo)} 集" if todo else f"目錄 {len(catalog)} 集，都處理好了")
-    return 1 if todo else 0
+    # 動畫島：對不到集數的 YouTube 動畫（在 data/animation_playlists.json 的 manual 寫「影片編號: 集數代碼」）
+    anim = ROOT / "data/animations.json"
+    stray = [v for v in json.loads(anim.read_text(encoding="utf-8")).get("videos", []) if v.get("code") not in by] if anim.exists() else []
+    for v in stray:
+        print(f"\n== 動畫 {v['id']}：{v['title']}")
+        print(f"   待辦：對不到集數（代碼 {v.get('code')}），在 data/animation_playlists.json 的 manual 指定")
+    print(f"\n目錄 {len(catalog)} 集，待處理 {len(todo)} 集" + (f"、{len(stray)} 支動畫" if stray else "") if todo or stray else f"目錄 {len(catalog)} 集，都處理好了")
+    return 1 if todo or stray else 0
 
 
 if __name__ == "__main__":

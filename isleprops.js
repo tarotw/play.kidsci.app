@@ -74,6 +74,7 @@ const BIOMES = {
   moon: { ground: 0xeceef4, edge: 0xd2d6e2, soil: [0xc2c6d4, 0xa8adbf, 0x8e94a8], cliff: 0xaab0c0 },
   planets: { ground: 0xffe6c2, edge: 0xf8cc98, soil: [0xf2b088, 0xe09470, 0xc8785c], cliff: 0xe09470 },
   stars: { ground: 0xd6c8ff, edge: 0xbca8ff, soil: [0xa892f6, 0x8c74e6, 0x705ad2], cliff: 0x9a86e0 },
+  cinema: { ground: 0xb2e48a, edge: 0x92cc6c, soil: [0xf4b8a6, 0xe09c92, 0xc4807e], cliff: 0xd49a8e },
 };
 
 // ---------- 擺東西的工具 ----------
@@ -579,6 +580,14 @@ const TERRAIN = {
     k.flat(-4, -3, 3.6, 0); k.flat(k.R * 0.45, k.R * 0.35, 1.2);
     spikes.forEach(([px, pz, , pr]) => k.obst.push({ x: px, z: pz, r: pr * 0.85 }));
     return (x, z, y) => (y > 1.2 ? [0xf6e6ff, Math.min(0.85, (y - 1.2) / 2.5)] : null);
+  },
+  cinema(k) {
+    // 大螢幕放在島的後面（剛到島上時鏡頭的對面），中間是一大片給居民走的草地；螢幕兩邊後面各有一座小丘
+    const sa = Math.atan2(-Math.cos(0.6), -Math.sin(0.6)), w = waves(12.7);
+    const h1 = polar(k, sa - 0.62, 0.82), h2 = polar(k, sa + 0.62, 0.82);
+    k.cine = { sa, sx: Math.cos(sa) * k.R * 0.55, sz: Math.sin(sa) * k.R * 0.55, h1, h2 };
+    k.hraw = (x, z) => 0.3 * w(x, z, 0.25) + 2.6 * gauss(x, z, ...h1, 3) + 2.4 * gauss(x, z, ...h2, 2.8);
+    k.flat(0, 0, 6.5, 0); k.flat(k.cine.sx, k.cine.sz, 5.6, 0, 1.4);
   },
 };
 function terrainColor(k, biome, x, z, y, slope, special) {
@@ -1269,6 +1278,136 @@ const BUILD = {
     gal.scale.set(9, 9, 1); gal.position.set(-k.R * 0.6, 14, k.R * 0.5);
     k.add(gal, (t) => { gal.material.rotation = t * 0.1; });
   },
+  cinema(k) {
+    const { sa, sx, sz } = k.cine, R = k.R;
+    // ---- 戶外大螢幕（地標）：舞台、紅色柱子和布幕，螢幕會輪流播動畫的畫面 ----
+    const sry = Math.atan2(-sx, -sz), W = 9, H = (W * 9) / 16, B = 2.0, CY = B + H / 2;
+    const p = k.at(sx, sz, sry);
+    p(k.S.box, 0xffc25a, 0, 0.55, 0.7, W + 2.4, 1.1, 2.2);
+    p(k.S.box, 0xff8a5c, 0, 1.13, 1.81, W + 2.4, 0.1, 0.06);
+    p(k.S.box, 0xffe6a8, 0, 0.28, 2.1, 3.4, 0.56, 0.7);
+    p(k.S.box, 0x3a3f63, 0, CY, -0.3, W + 0.8, H + 0.8, 0.4);
+    p(k.S.box, 0x2c3048, 0, CY - 1, -1.0, W * 0.7, H, 1.0);
+    [-1, 1].forEach((sd) => {
+      p(k.S.box, 0xff5c7a, sd * (W / 2 + 0.75), (B + H + 1.2) / 2, -0.15, 0.8, B + H + 1.2, 0.8);
+      p(k.S.ball, 0xffd25a, sd * (W / 2 + 0.75), B + H + 1.55, -0.15, 0.45);
+      // 布幕（往兩邊收起來的紅色皺摺）
+      for (let i = 0; i < 3; i++) p(k.S.capsule, i % 2 ? 0xd8384e : 0xec4f66, sd * (W / 2 + 0.15 - i * 0.34), CY + 0.15, 0.2 + i * 0.03, 0.62, H / 2 + 0.1, 0.42);
+    });
+    p(k.S.box, 0xff5c7a, 0, B + H + 0.75, -0.15, W + 2.3, 0.9, 0.8);
+    for (let i = 0; i < 9; i++) p(k.S.half, i % 2 ? 0xffd25a : 0xec4f66, -W / 2 + 0.55 + (i * (W - 1.1)) / 8, B + H + 0.32, 0.18, 0.55, 0.42, 0.3, 0, Math.PI);
+    // 螢幕頂上的大星星
+    p(k.S.octa, 0xffd25a, 0, B + H + 1.9, -0.15, 0.95, 1.05, 0.3);
+    p(k.S.octa, 0xffe68a, 0, B + H + 1.9, -0.15, 1.05, 0.7, 0.3, 0, 0, Math.PI / 4);
+    [-3.2, 0, 3.2].forEach((x) => k.block(sx + x * Math.cos(sry) + 0.6 * Math.sin(sry), sz - x * Math.sin(sry) + 0.6 * Math.cos(sry), 2.2, false));
+    [-1, 1].forEach((sd) => k.block(sx + sd * 5.4 * Math.cos(sry), sz - sd * 5.4 * Math.sin(sry), 1.1, false));
+    const scr = new THREE.Mesh(new THREE.PlaneGeometry(W, H), new THREE.MeshBasicMaterial({ color: 0xfff6dc }));
+    scr.position.set(sx, CY, sz); scr.rotation.y = sry;
+    k.add(scr);
+    cinemaScreen(k, scr.material);
+    // 跑馬燈：兩組燈泡輪流亮（兩個 InstancedMesh，兩次繪製）
+    const bulbs = [0, 1].map(() => new THREE.InstancedMesh(k.S.bead, new THREE.MeshStandardMaterial({ color: 0xfff6c8, emissive: 0xffc83c, emissiveIntensity: 0.8, roughness: 0.5 }), 12));
+    const used = [0, 0], mtx = new THREE.Matrix4(), c = Math.cos(sry), sn = Math.sin(sry);
+    const bulb = (lx, ly, lz, i) => { const q = bulbs[i % 2]; mtx.makeScale(0.17, 0.17, 0.17).setPosition(sx + lx * c + lz * sn, ly, sz - lx * sn + lz * c); q.setMatrixAt(used[i % 2]++, mtx); };
+    for (let i = 0; i < 12; i++) bulb(-W / 2 - 0.4 + (i * (W + 0.8)) / 11, B + H + 0.85, 0.27, i);
+    for (let i = 0; i < 5; i++) [-1, 1].forEach((sd, j) => bulb(sd * (W / 2 + 0.75), 0.9 + i * ((B + H - 0.6) / 4), 0.27, i + j));
+    bulbs.forEach((q, i) => { q.count = used[i]; q.frustumCulled = false; q.userData.free = true; k.add(q); });
+    k.ticks.push((t) => { const on = Math.floor(t * 2.5) % 2; bulbs[0].material.emissiveIntensity = on ? 1.1 : 0.12; bulbs[1].material.emissiveIntensity = on ? 0.12 : 1.1; });
+
+    // ---- 放映室：小房子屋頂上有一台放映機，捲盤會轉，一道光照到螢幕上 ----
+    const ba = sa - 2.2, bx = Math.cos(ba) * R * 0.62, bz = Math.sin(ba) * R * 0.62, bry = Math.atan2(sx - bx, sz - bz);
+    const b = k.at(bx, bz, bry);
+    b(k.S.box, 0xff8a5c, 0, 0.15, 0, 3.1, 0.3, 2.7);
+    b(k.S.box, 0xfff4e0, 0, 1.35, 0, 2.9, 2.4, 2.5);
+    b(k.S.box, 0x6cb8ff, 0, 2.68, 0, 3.4, 0.3, 3.0);
+    b(k.S.box, 0xfff2a8, 0, 1.75, 1.26, 1.2, 0.75, 0.06);
+    b(k.S.box, 0x8a5a3a, 1.46, 0.75, 0, 0.06, 1.5, 0.8);
+    for (let i = 0; i < 5; i++) b(k.S.box, i % 2 ? 0xffffff : 0xff5c5c, -1.2 + i * 0.6, 2.25, 1.55, 0.6, 0.07, 0.75, 0, 0.55);
+    b(k.S.box, 0x4a5f8a, 0, 3.35, 0, 1.2, 1.0, 1.9);
+    b(k.S.cyl, 0x2c3048, 0, 3.35, 1.2, 0.34, 0.6, 0.34, 0, Math.PI / 2);
+    b(k.S.cyl, 0xfff6c8, 0, 3.35, 1.52, 0.26, 0.06, 0.26, 0, Math.PI / 2);
+    b(k.S.box, 0x2c3048, 0, 4.1, 0.05, 0.06, 0.08, 1.0);
+    k.block(bx, bz, 2.3);
+    const reelMat = M(0xb8c2d6, { metal: 0.3, rough: 0.4 }), spokeMat = M(0x3a3f63);
+    [-0.5, 0.55].forEach((lz, i) => {
+      const r = new THREE.Group();
+      r.add(k.mesh(k.S.disc, reelMat, 0, 0, 0, 0.68, 1.5, 0.68), k.mesh(k.S.box, spokeMat, 0, 0, 0, 0.18, 1.2, 0.22), k.mesh(k.S.box, spokeMat, 0, 0, 0, 0.18, 0.22, 1.2));
+      r.children[0].rotation.z = Math.PI / 2;
+      r.position.set(bx + lz * Math.sin(bry), 4.55, bz + lz * Math.cos(bry));
+      r.rotation.order = 'YXZ'; r.rotation.y = bry;
+      k.add(r, (t) => { r.rotation.x = t * (1.6 + i * 0.4); });
+    });
+    // 放映的光：從鏡頭張開成一個長長的光錐，打到螢幕上，會一閃一閃
+    const g0 = k.ground(bx, bz), lens = new THREE.Vector3(bx + 1.55 * Math.sin(bry), 3.35 + g0, bz + 1.55 * Math.cos(bry));
+    const aim = new THREE.Vector3(sx, CY + k.ground(sx, sz), sz), L = lens.distanceTo(aim);
+    const beamMat = new THREE.MeshBasicMaterial({ color: 0xfff2c0, transparent: true, opacity: 0.2, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide });
+    const beam = new THREE.Group(); beam.userData.free = true;
+    const cone = k.mesh(new THREE.ConeGeometry(1, 1, 20, 1, true), beamMat, 0, 0, L / 2, W * 0.4, L, H * 0.4);
+    cone.rotation.x = -Math.PI / 2; beam.add(cone);
+    beam.position.copy(lens); beam.lookAt(aim);
+    const lensGlow = glowSprite(0xfff2b0, 2.4); lensGlow.position.copy(lens); lensGlow.userData.free = true;
+    k.add(lensGlow);
+    const glowA = lensGlow.material.opacity;
+    k.add(beam, (t) => { const f = 0.85 + 0.15 * Math.sin(t * 23) * Math.sin(t * 7.3); beamMat.opacity = 0.2 * f; lensGlow.material.opacity = glowA * f; });
+
+    // ---- 大場記板：上面的板子會「啪」一聲合起來 ----
+    // 板子大致朝著剛到島上時的鏡頭（螢幕的正前方），再稍微轉向島心
+    const ca = sa - Math.PI - 0.95, cx = Math.cos(ca) * R * 0.6, cz = Math.sin(ca) * R * 0.6, toC = Math.atan2(-cx, -cz) - sry, cry = sry + Math.atan2(Math.sin(toC), Math.cos(toC)) * 0.3;
+    const q = k.at(cx, cz, cry);
+    [-1.1, 1.1].forEach((x) => { q(k.S.box, 0x2c3048, x, 0.2, 0, 0.35, 0.4, 1.3); });
+    q(k.S.box, 0x2c3048, 0, 1.6, 0, 3.0, 2.2, 0.22);
+    q(k.S.box, 0x3a3f63, 0, 1.2, -0.55, 0.16, 2.2, 0.16, 0, 0.45);
+    k.block(cx, cz, 1.8);
+    const cc = Math.cos(cry), cs = Math.sin(cry), cg = k.ground(cx, cz);
+    const slate = new THREE.Mesh(new THREE.PlaneGeometry(2.8, 1.95), new THREE.MeshStandardMaterial({ map: slateTexture(), roughness: 0.9 }));
+    slate.position.set(cx + 0.12 * cs, 1.6, cz + 0.12 * cc); slate.rotation.y = cry;
+    k.add(slate);
+    const stripeMat = new THREE.MeshStandardMaterial({ map: clapTexture(), roughness: 0.6 });
+    const low = k.mesh(k.S.box, stripeMat, cx, 2.9, cz, 3.0, 0.38, 0.26); low.rotation.y = cry; k.add(low);
+    const hinge = new THREE.Group();
+    hinge.position.set(cx - 1.5 * cc, 3.1 + cg, cz + 1.5 * cs); hinge.userData.free = true;
+    hinge.rotation.order = 'YXZ'; hinge.rotation.y = cry;
+    hinge.add(k.mesh(k.S.box, stripeMat, 1.55, 0.2, 0, 3.1, 0.38, 0.26));
+    k.add(hinge, (t) => { const u = t % 3.2; hinge.rotation.z = u < 0.12 ? 0.6 * (1 - u / 0.12) : u < 0.7 ? 0 : 0.6 * smooth01((u - 0.7) / 0.9); });
+
+    // ---- 爆米花車和超大爆米花桶 ----
+    const pa = sa - 1.48, px = Math.cos(pa) * R * 0.6, pz = Math.sin(pa) * R * 0.6, pp = k.at(px, pz, Math.atan2(-px, -pz));
+    pp(k.S.box, 0xff5c5c, 0, 1.05, 0, 2.0, 1.1, 1.1);
+    [-0.6, 0, 0.6].forEach((x) => pp(k.S.box, 0xffffff, x, 1.05, 0, 0.26, 1.1, 1.12));
+    [-0.7, 0.7].forEach((x) => [-0.6, 0.6].forEach((z) => pp(k.S.cyl, 0x3a3f63, x, 0.42, z, 0.4, 0.12, 0.4, 0, Math.PI / 2)));
+    pp(k.S.box, 0xfff0b0, 0, 2.1, 0, 1.7, 1.0, 0.95);
+    [-0.85, 0.85].forEach((x) => [-0.47, 0.47].forEach((z) => pp(k.S.box, 0x9fdcff, x, 2.1, z, 0.08, 1.0, 0.08)));
+    pp(k.S.box, 0xffc25a, 0, 2.65, 0, 1.9, 0.12, 1.1);
+    [-0.9, 0.9].forEach((x) => pp(k.S.cyl6, 0xb8c2d6, x, 3.1, -0.45, 0.05, 1.0, 0.05));
+    pp(k.S.cone4, 0xff5c5c, 0, 3.95, -0.1, 1.75, 0.8, 1.2, Math.PI / 4);
+    pp(k.S.ball, 0xffffff, 0, 4.4, -0.1, 0.18);
+    pp(k.S.cyl6, 0xb8c2d6, 1.3, 1.5, 0, 0.05, 0.9, 0.05, 0, 0, 0.6);
+    for (let i = 0; i < 7; i++) pp(k.S.ball, i % 3 ? 0xfffbe8 : 0xffe08a, -0.6 + i * 0.2, 2.72 + (i % 2) * 0.08, 0.38 - (i % 3) * 0.2, 0.14);
+    const bk = k.at(px, pz, Math.atan2(-px, -pz)), bxo = -2.1;
+    bk(new THREE.CylinderGeometry(1, 0.72, 1, 16), 0xffffff, bxo, 0.85, 0.4, 0.95, 1.7, 0.95);
+    for (let i = 0; i < 8; i++) { const a = (i / 8) * TAU; bk(k.S.box, 0xff5c5c, bxo + Math.cos(a) * 0.84, 0.85, 0.4 + Math.sin(a) * 0.84, 0.3, 1.72, 0.05, Math.PI / 2 - a, 0.15); }
+    bk(k.S.half, 0xfff4c8, bxo, 1.68, 0.4, 0.9, 0.5, 0.9);
+    for (let i = 0; i < 12; i++) { const a = i * 2.4, d = 0.25 + (i % 3) * 0.25; bk(k.S.ball, i % 4 ? 0xfffbe8 : 0xffe08a, bxo + Math.cos(a) * d, 1.95 + (2 - (i % 3)) * 0.12, 0.4 + Math.sin(a) * d, 0.2); }
+    k.block(px, pz, 1.8);
+    const [bwx, bwz] = [px + bxo * Math.cos(Math.atan2(-px, -pz)) + 0.4 * Math.sin(Math.atan2(-px, -pz)), pz - bxo * Math.sin(Math.atan2(-px, -pz)) + 0.4 * Math.cos(Math.atan2(-px, -pz))];
+    k.block(bwx, bwz, 1.1, false);
+
+    // ---- 立起來的大膠卷，底片一路拖到草地上（底片是平的，居民可以走過去） ----
+    const ra = sa - 0.98, rx = Math.cos(ra) * R * 0.7, rz = Math.sin(ra) * R * 0.7, rry = Math.atan2(-rx, -rz), rp = k.at(rx, rz, rry);
+    [-0.28, 0.28].forEach((z) => rp(k.S.disc, 0x8a96b0, 0, 1.95, z, 1.75, 0.9, 1.75, 0, Math.PI / 2));
+    rp(k.S.cyl, 0x4a3a52, 0, 1.95, 0, 1.25, 0.5, 1.25, 0, Math.PI / 2);
+    rp(k.S.cyl, 0xdfe6f2, 0, 1.95, 0, 0.3, 0.75, 0.3, 0, Math.PI / 2);
+    for (let i = 0; i < 5; i++) { const a = (i / 5) * TAU; rp(k.S.cyl, 0x3a3f63, Math.cos(a) * 1.05, 1.95 + Math.sin(a) * 1.05, 0.33, 0.36, 0.06, 0.36, 0, Math.PI / 2); }
+    rp(k.S.box, 0x8a96b0, 0, 0.15, 0, 1.8, 0.3, 1.2);
+    k.block(rx, rz, 1.9);
+    const rc = Math.cos(rry), rs = Math.sin(rry), frames = [0xffd6c2, 0xc8e6ff, 0xfff0b8, 0xe6d6ff, 0xc8f2dc];
+    for (let i = 0; i < 7; i++) {
+      const lz = 0.9 + i * 0.95, lx = Math.sin(lz * 0.7) * 0.9, dir = Math.atan2(Math.cos(lz * 0.7) * 0.63, 1);
+      const wx = rx + lx * rc + lz * rs, wz = rz - lx * rs + lz * rc;
+      k.part(k.S.box, 0x3a3046, wx, 0.05, wz, 0.95, 0.06, 0.98, rry + dir);
+      k.part(k.S.box, frames[i % 5], wx, 0.07, wz, 0.62, 0.06, 0.72, rry + dir);
+    }
+  },
 };
 
 // ---------- 會動的小效果 ----------
@@ -1787,6 +1926,67 @@ function pterosaur(k) {
   k.add(g, (t) => { const a = t * 0.2; g.position.set(Math.cos(a) * k.R * 0.9, 11 + Math.sin(t * 0.7) * 1.2, Math.sin(a) * k.R * 0.9); g.rotation.y = -a + Math.PI; const w = Math.sin(t * 3) * 0.5; L.rotation.z = w; Rw.rotation.z = -w; });
 }
 
+/** 動畫島的大螢幕：讀 data/animations.json 的縮圖，一次只載一張、每 6 秒換下一張（島在附近才會載）；讀不到就是一片亮亮的白幕。 */
+function cinemaScreen(k, mat) {
+  let list = null, idx = -1, next = 0, busy = false, swap = -9, now = 0;
+  fetch('data/animations.json').then((r) => (r.ok ? r.json() : null)).then((d) => { list = (d?.videos || []).map((v) => v.thumb).filter(Boolean); }).catch(() => {});
+  const loader = new THREE.TextureLoader();
+  k.ticks.push((t) => {
+    now = t;
+    const flick = 0.96 + 0.04 * Math.sin(t * 23) * Math.sin(t * 7.3);
+    if (mat.map) mat.color.setScalar(flick * (0.35 + 0.65 * smooth01((t - swap) / 0.6)));
+    else mat.color.setRGB(flick, flick * 0.97, flick * 0.86);
+    if (!list?.length || busy || t < next) return;
+    busy = true; idx = (idx + 1) % list.length;
+    loader.load(list[idx], (tex) => {
+      tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
+      const old = mat.map; mat.map = tex;
+      if (old) old.dispose(); else mat.needsUpdate = true;
+      swap = now; next = now + 6; busy = false;
+    }, undefined, () => { next = now + 2; busy = false; });
+  });
+}
+function slateTexture() {
+  return cached('slate', () => {
+    const c = document.createElement('canvas'); c.width = 512; c.height = 356; const g = c.getContext('2d');
+    g.fillStyle = '#2c3048'; g.fillRect(0, 0, 512, 356);
+    g.strokeStyle = 'rgba(255,255,255,0.85)'; g.lineWidth = 5;
+    g.beginPath(); g.moveTo(20, 150); g.lineTo(492, 150); g.moveTo(20, 250); g.lineTo(492, 250); g.moveTo(256, 150); g.lineTo(256, 250); g.stroke();
+    g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#ffffff';
+    g.font = `64px ${EMOJI_FONT}`; g.fillText('🎬', 110, 78);
+    g.font = '800 76px "Noto Sans TC","PingFang TC",sans-serif'; g.fillText('動畫島', 300, 80);
+    g.font = '700 34px sans-serif'; g.fillStyle = '#ffe9a8'; g.fillText('SCENE 1', 138, 202); g.fillText('TAKE 1', 374, 202);
+    g.font = '700 38px "Noto Sans TC","PingFang TC",sans-serif'; g.fillStyle = '#a8e0ff'; g.fillText('科學好好聽', 256, 304);
+    return c;
+  });
+}
+function clapTexture() {
+  return cached('clap', () => {
+    const c = document.createElement('canvas'); c.width = 256; c.height = 32; const g = c.getContext('2d');
+    g.fillStyle = '#23263a'; g.fillRect(0, 0, 256, 32); g.fillStyle = '#ffffff';
+    for (let x = -16; x < 256; x += 48) { g.beginPath(); g.moveTo(x, 32); g.lineTo(x + 22, 32); g.lineTo(x + 40, 0); g.lineTo(x + 18, 0); g.fill(); }
+    return c;
+  });
+}
+/** 戴著紅藍 3D 眼鏡、抱著爆米花看電影的小恐龍。 */
+function movieDino(k, x, z, ry) {
+  const p = k.at(x, z, ry, 0.95), col = 0x7fd46a, dark = 0x62b852;
+  p(k.S.ball, col, 0, 1.5, -0.1, 0.95, 1.2, 0.9, 0, -0.2);
+  p(k.S.ball, 0xd8f0a8, 0, 1.4, 0.4, 0.62, 0.85, 0.45);
+  p(k.S.box, col, 0, 2.85, 0.35, 0.95, 0.78, 1.15);
+  p(k.S.box, col, 0, 2.55, 0.45, 0.85, 0.28, 1.0);
+  p(k.S.ball, 0xff8aa8, -0.42, 2.62, 0.75, 0.12); p(k.S.ball, 0xff8aa8, 0.42, 2.62, 0.75, 0.12);
+  p(k.S.box, 0xffffff, 0, 3.02, 0.94, 1.04, 0.3, 0.06);
+  p(k.S.box, 0xff4a5c, -0.24, 3.02, 0.97, 0.36, 0.2, 0.05); p(k.S.box, 0x3ac8f0, 0.24, 3.02, 0.97, 0.36, 0.2, 0.05);
+  p(k.S.cone, col, 0, 0.55, -1.35, 0.42, 1.9, 0.42, 0, -Math.PI / 2 + 0.15);
+  [-0.55, 0.55].forEach((sx) => { p(k.S.ball, dark, sx, 0.55, 0.15, 0.45); p(k.S.box, dark, sx, 0.12, 0.55, 0.4, 0.24, 0.6); });
+  [-0.38, 0.38].forEach((sx) => p(k.S.capsule, col, sx, 1.85, 0.75, 0.16, 0.3, 0.16, 0, 1.1));
+  p(k.S.cyl, 0xffffff, 0, 1.55, 0.95, 0.26, 0.42, 0.26); p(k.S.cyl, 0xff5c5c, 0, 1.58, 0.95, 0.265, 0.14, 0.265);
+  [[0, 0], [0.12, 0.05], [-0.1, 0.06]].forEach(([dx, dz]) => p(k.S.ball, 0xfffbe8, dx, 1.82, 0.95 + dz, 0.12));
+  [0, 0.4, 0.8].forEach((y) => p(k.S.cone4, 0xffc25a, 0, 2.4 - y, -0.55 - y * 0.35, 0.18, 0.4, 0.18, 0, -0.3));
+  k.block(x, z, 1.4);
+}
+
 const EXTRA = {
   stoneage(k) {
     // 天上飛過的鳥，溪邊的釣魚叉架
@@ -2042,6 +2242,35 @@ const EXTRA = {
   stars(k) {
     k.scatter(3, k.R * 0.45, k.R * 0.85, 1.6, (x, z) => radioDish(k, x, z));
     k.scatter(5, 2, k.R * 0.85, 0.4, (x, z) => { k.part(k.S.cyl6, 0xb8a6f0, x, 0.8, z, 0.05, 1.6, 0.05); k.part(k.S.octa, 0xfff08a, x, 1.8, z, 0.3, 0.45, 0.3); });
+  },  cinema(k) {
+    const { sa, sx, sz, h1, h2 } = k.cine, R = k.R, sry = Math.atan2(-sx, -sz);
+    // 螢幕兩邊小丘上的探照燈：兩道光在天上掃來掃去
+    const spotMat = new THREE.MeshBasicMaterial({ color: 0xfff6d0, transparent: true, opacity: 0.07, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide });
+    const spotGeo = new THREE.ConeGeometry(1, 1, 16, 1, true);
+    [h1, h2].forEach(([x, z], i) => {
+      k.part(k.S.cyl, 0x8a96b0, x, 0.3, z, 0.75, 0.6, 0.75);
+      k.block(x, z, 1, false);
+      const g = new THREE.Group(); g.rotation.order = 'YXZ';
+      g.add(k.mesh(k.S.cyl, M(0x3a3f63), 0, 0.35, 0, 0.45, 0.9, 0.45), k.mesh(k.S.disc, M(0xfff6c8, { e: 0xffe08a, ei: 1 }), 0, 0.82, 0, 0.4, 1, 0.4));
+      const c = k.mesh(spotGeo, spotMat, 0, 7.3, 0, 1.6, 13, 1.6); c.rotation.x = Math.PI; g.add(c);
+      g.position.set(x, 0.6, z);
+      const out = Math.atan2(x, z), ph = i * 2.1;
+      k.add(g, (t) => { g.rotation.y = out + Math.sin(t * 0.45 + ph) * 0.9; g.rotation.x = 0.45 + Math.sin(t * 0.3 + ph) * 0.12; });
+    });
+    // 舞台右前方：戴 3D 眼鏡、抱著爆米花的小恐龍，朝著觀眾
+    const dc = Math.cos(sry), ds = Math.sin(sry), dx = sx + 6.0 * dc + 3.5 * ds, dz = sz - 6.0 * ds + 3.5 * dc;
+    if (k.free(dx, dz, 1.0)) movieDino(k, dx, dz, sry - 0.35);
+    // 草地上的野餐墊（平的，居民可以走上去）
+    const pc = Math.cos(sa + Math.PI / 2), ps = Math.sin(sa + Math.PI / 2), fc = Math.cos(sa), fs = Math.sin(sa);
+    [[0, 1.2, 0xffb6c8], [-3.6, -0.6, 0xa8dcff], [3.6, -0.4, 0xfff0a0]].forEach(([u, v, col]) => {
+      const x = pc * u + fc * v, z = ps * u + fs * v, b = k.at(x, z, sry + u * 0.06);
+      b(k.S.box, col, 0, 0.04, 0, 2.0, 0.05, 1.6);
+      b(k.S.box, 0xffffff, -0.5, 0.05, -0.4, 0.5, 0.05, 0.4); b(k.S.box, 0xffffff, 0.5, 0.05, 0.4, 0.5, 0.05, 0.4);
+    });
+    // 螢幕後面的樹，島邊的灌木，天上的氣球
+    [-0.3, 0.3].forEach((d) => { const [x, z] = polar(k, sa + d, 0.86); if (k.free(x, z, 1.2)) k.tree(x, z, k.rand(0.9, 1.15)); });
+    k.scatter(5, R * 0.72, R * 0.9, 0.9, (x, z) => k.bush(x, z, k.rand(0.6, 0.9)));
+    balloons(k, 4);
   },
 };
 
@@ -2067,7 +2296,17 @@ const FILL = {
   flight: (k, x, z) => (k.r() < 0.5 ? k.part(k.S.cone, 0xff8a3c, x, 0.35, z, 0.25, 0.7, 0.25) : k.part(k.S.cyl, 0x5c8ad8, x, 0.45, z, 0.35, 0.9, 0.35)),
   moon: (k, x, z) => k.rock(x, z, k.rand(0.3, 0.6), k.pick([0xd2d6e2, 0xc2c6d4])),
   planets: (k, x, z) => { k.part(k.S.cyl6, 0xe8d8c0, x, 0.6, z, 0.05, 1.2, 0.05); k.part(k.S.ball, k.pick([0xff7a5c, 0x5cb8ff, 0xf6d89a, 0x9ae8f0]), x, 1.3, z, 0.3); },
-  stars: (k, x, z) => (k.r() < 0.5 ? k.crystal(x, z, 0.55, k.pick([0xb98cff, 0x8cb8ff, 0xff9ad8])) : k.part(k.S.octa, 0xfff08a, x, 0.5, z, 0.3, 0.5, 0.3)),
+  stars: (k, x, z) => (k.r() < 0.5 ? k.crystal(x, z, 0.55, k.pick([0xb98cff, 0x8cb8ff, 0xff9ad8])) : k.part(k.S.octa, 0xfff08a, x, 0.5, z, 0.3, 0.5, 0.3)),  // 小爆米花、星星燈、小膠卷
+  cinema: (k, x, z) => {
+    const r = k.r(), ry = k.rand(0, TAU);
+    if (r < 0.34) {
+      k.part(k.S.cyl, 0xffffff, x, 0.22, z, 0.22, 0.44, 0.22); k.part(k.S.cyl, 0xff5c5c, x, 0.26, z, 0.225, 0.14, 0.225);
+      [[0, 0], [0.1, 0.06], [-0.08, 0.07]].forEach(([dx, dz]) => k.part(k.S.ball, 0xfffbe8, x + dx, 0.48, z + dz, 0.11));
+    } else if (r < 0.67) {
+      k.part(k.S.cyl6, 0xb8c2d6, x, 0.8, z, 0.05, 1.6, 0.05);
+      k.part(k.S.octa, 0xffd25a, x, 1.78, z, 0.3, 0.38, 0.12, ry); k.part(k.S.octa, 0xffe68a, x, 1.78, z, 0.3, 0.22, 0.12, ry, 0, Math.PI / 4);
+    } else { k.part(k.S.disc, 0xb8c2d6, x, 0.42, z, 0.42, 1.4, 0.42, ry, Math.PI / 2); k.part(k.S.ball, 0x3a3f63, x, 0.42, z, 0.12); }
+  },
 };
 function details(k, def, biome, pad) {
   const R = k.R;
