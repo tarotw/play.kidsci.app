@@ -151,7 +151,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/0b/74/ad/0b74ad37-e9d1-74d7-b3b7-9fa8449e7f5e/a5c30f0c-0d3c-466c-aae5-3171fcb1729f.jpg/600x600bb.jpg",
    "intro": "為什麼狐狸在雪地裡捕鼠時，朝向東北方跳躍的成功率會翻倍？為什麼被人類馴養的狐狸會長出像小狗一樣的垂耳與捲尾？這集我們要走進狐狸的世界，揭開牠們隱藏在「狡猾」面紗下的演化奇蹟，看牠們如何利用地球磁場與出神入化的生存智慧成為自然界的生存大師！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B36",
+     "title": "狐狸雪地跳",
+     "question": "雪下的老鼠看不見，紅狐怎麼一跳就撲中？用耳朵聽聲音、轉向東北方，讓地球磁場幫忙量距離，跳高高、頭朝下撲進雪裡！再當 60 年的狐狸農場主人，每一代只挑最溫順的狐狸，看看耳朵和尾巴會變成什麼樣子。",
+     "url": "https://lab.kidsci.app/foxjump/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/33f0cc5bfa8536912426.jpg"
   },
   {
@@ -346,7 +354,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/51/71/74/5171746c-f2e7-ecc8-7598-de954bcd136d/d0b7f92a-7cc2-4c22-882d-5a630273fb9b.jpg/600x600bb.jpg",
    "intro": "如果有一種動物外表像粉紅熱狗、長著大門牙，卻擁有不怕痛、不衰老、不會得癌症，甚至能在沒氧氣時「變身植物」吃果糖存活的神奇超能力，你相信嗎？牠就是生活在東非地底下的「裸鼴鼠」！牠們不只擁有階級分明的地底王國，還用「女王香水」統治臣民、用王國方言辨認同胞。快跟著科學隊長與好奇博士，一起鑽進地底探索這位超級英雄的長壽奧秘吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B37",
+     "title": "裸鼴鼠地底王國",
+     "question": "裸鼴鼠像一根粉紅色的熱狗，卻是地底下的超級英雄！用門牙挖隧道、大家接力把土踢出去，找到塊莖吃一半留一半；深處沒有氧氣就開「果糖模式」，蛇鑽進來就派兵鼠擋住。再到王國的大門，聽啾啾聲分辨誰會說自己家的方言。",
+     "url": "https://lab.kidsci.app/molerat/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/9e246053fd6ba49ed407.jpg"
   },
   {
@@ -2906,7 +2922,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/49/fa/4a/49fa4ae1-8334-90af-03d2-49836d425cc0/mza_4302911401626682156.jpg/600x600bb.jpg",
    "intro": "在北美洲的後院，如果你看到一個黑白相間、走路搖搖晃晃的毛茸茸生物，所有人的第一反應都是——快跑。今天，我們要帶你深入臭鼬的微觀化學世界、雜技般的防禦舞蹈，以及 2024-2025 年間的最新發現。",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B39",
+     "title": "臭鼬警告大作戰",
+     "question": "臭鼬的臭液很珍貴，噴完要好幾天才補滿！當一隻臭鼬：跺腳、豎尾巴、假衝刺、倒立，先警告；真的不走才轉身噴，還要小心風向和不怕臭的大鵰鴞。再到除臭化學實驗室，幫被噴到的小狗洗澡：番茄汁、清水、還是雙氧水配方？",
+     "url": "https://lab.kidsci.app/skunkspray/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/ffbeb7484177fb402e58.jpg"
   },
   {
@@ -3127,7 +3151,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3e/36/74/3e36745f-1595-8d8a-761f-6e3701d46f54/mza_9223374063559406473.jpg/600x600bb.jpg",
    "intro": "大貓熊，這位演化史上的「活化石」，其實充滿了生理上的矛盾。牠們明明是吃素的，卻長著肉食動物的腸胃；為了抓竹子，牠們演化出了第六根「手指」；為了禦寒，牠們竟然會往身上塗馬糞！從基因突變到極端早產，今天讓我們揭開這位呆萌國寶背後驚人的生存故事。",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B38",
+     "title": "大貓熊竹子大胃王",
+     "question": "大貓熊明明長著肉食動物的腸胃，只吃竹子要怎麼活下去？用第六根「手指」偽拇指抓準時機夾竹子，一直吃一直吃，春天搶竹筍、冬天去新鮮馬糞上打滾、暴風雪縮成一團省電！再到雪地和樹蔭裡找出黑白偽裝的大貓熊，看看寶寶有多小。",
+     "url": "https://lab.kidsci.app/pandathumb/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/cc891521716a42600fb0.jpg"
   },
   {
