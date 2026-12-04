@@ -876,6 +876,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "icon": "🐍",
     "subject": "黃唇青斑海蛇怎麼找淡水喝"
   },
+  "259": {
+    "title": "自然界的土木工程大師：河狸與牠們的太空級水壩",
+    "contentKey": "129:6a8941d9",
+    "icon": "🦫",
+    "subject": "河狸（會蓋水壩的齧齒動物）"
+  },
   "c10": {
     "title": "懸掛在 508 公尺高的極限科學：艾力克斯攀登台北 101 的技術真相",
     "contentKey": "84:bd2a64cf",

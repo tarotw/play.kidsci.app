@@ -2361,5 +2361,56 @@
    "77"
   ],
   "game": true
+ },
+ {
+  "id": "L14",
+  "slug": "wordmagic",
+  "title": "AI 魔法棒：接龍機和雜訊畫家",
+  "question": "會聊天的 AI 其實是超級接龍高手：一個詞一個詞，猜下一個最可能的詞。可是「聽起來最像」不一定是真的！幫接龍機翻書查證、別被抓到胡說八道；再念對咒語，把一整片雜訊變成你要的圖！",
+  "topic": "digital",
+  "url": "https://lab.kidsci.app/wordmagic/",
+  "episodes": [
+   "s29",
+   "s30"
+  ],
+  "game": true
+ },
+ {
+  "id": "I21",
+  "slug": "climb101",
+  "title": "攀上台北 101",
+  "question": "台北 101 的玻璃牆又光滑、又往外傾，攀岩家要怎麼抓得住？抹止滑粉、用指尖扣小點、在凹角左右撐、在平台休息，綁好安全繩一段一段爬上去！再到大腦的害怕警報站，學會讓警報變小，分清楚「風險」和「後果」。",
+  "topic": "physics",
+  "url": "https://lab.kidsci.app/climb101/",
+  "episodes": [
+   "c10",
+   "c11"
+  ],
+  "game": true
+ },
+ {
+  "id": "L13",
+  "slug": "aiplay",
+  "title": "打敗電腦大魔王：從深藍到 AlphaGo",
+  "question": "電腦下棋為什麼這麼強？和越算越深的機器人下圈圈叉叉，看它的搜尋樹一枝一枝長出來；再用骨頭教一隻 AI 小狗自己走回家！",
+  "topic": "digital",
+  "url": "https://lab.kidsci.app/aiplay/",
+  "episodes": [
+   "s28",
+   "s27"
+  ],
+  "game": true
+ },
+ {
+  "id": "L15",
+  "slug": "robocar",
+  "title": "當自駕車的大腦",
+  "question": "晚上、大霧、下大雨，沒有人開的車子要怎麼「看」路？戴上攝影機、雷達、光達三副眼鏡，煞車、換車道、停下來讓行人！再讓紅綠燈和車子講悄悄話，排出一路綠燈的「綠波」。",
+  "topic": "digital",
+  "url": "https://lab.kidsci.app/robocar/",
+  "episodes": [
+   "c6"
+  ],
+  "game": true
  }
 ]

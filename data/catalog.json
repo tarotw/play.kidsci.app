@@ -24,7 +24,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3e/aa/2f/3eaa2fa8-b0eb-65b0-f9a1-88d9b4c95092/mza_16476294906037830925.jpg/600x600bb.jpg",
    "intro": "當艾力克斯掛在 101 的外牆時，你以為他只是在玩命？其實這是一場精密計算的科學盛宴！從 7 度偏差的重力陷阱到國家級的資安護盾，帶你拆解這場世界級奇蹟背後的理工浪漫！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I21",
+     "title": "攀上台北 101",
+     "question": "台北 101 的玻璃牆又光滑、又往外傾，攀岩家要怎麼抓得住？抹止滑粉、用指尖扣小點、在凹角左右撐、在平台休息，綁好安全繩一段一段爬上去！再到大腦的害怕警報站，學會讓警報變小，分清楚「風險」和「後果」。",
+     "url": "https://lab.kidsci.app/climb101/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/e94645f424104582efe3.jpg"
   },
   {
@@ -42,7 +50,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7b/c3/90/7bc39012-43dc-20e3-aea2-628e938ca769/mza_9543066611054284501.jpg/600x600bb.jpg",
    "intro": "想像一下，如果你要爬上一棟比台北101還高的岩壁，而且身上完全沒有繩子保護，你會害怕嗎？今天我們要來認識攀岩界的傳奇人物亞歷克斯·霍諾德，看看他是如何訓練自己的大腦，把恐懼變成冷靜的超能力，最終征服那座高達914公尺的酋長岩！這不僅是攀岩的故事，更是關於勇氣與極致準備的科學。",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I21",
+     "title": "攀上台北 101",
+     "question": "台北 101 的玻璃牆又光滑、又往外傾，攀岩家要怎麼抓得住？抹止滑粉、用指尖扣小點、在凹角左右撐、在平台休息，綁好安全繩一段一段爬上去！再到大腦的害怕警報站，學會讓警報變小，分清楚「風險」和「後果」。",
+     "url": "https://lab.kidsci.app/climb101/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/c5f91e2716acace39337.jpg"
   },
   {
@@ -691,7 +707,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a4/ce/a3/a4cea3fb-9aab-98a0-83a2-c63dd2e4310a/mza_4264325354149830741.jpg/600x600bb.jpg",
    "intro": "無人車是怎麼「看路」的？原來它有不怕黑的雷射眼，還會跟紅綠燈講悄悄話！揭開自動駕駛背後的黑科技秘密。",
-   "labs": [],
+   "labs": [
+    {
+     "id": "L15",
+     "title": "當自駕車的大腦",
+     "question": "晚上、大霧、下大雨，沒有人開的車子要怎麼「看」路？戴上攝影機、雷達、光達三副眼鏡，煞車、換車道、停下來讓行人！再讓紅綠燈和車子講悄悄話，排出一路綠燈的「綠波」。",
+     "url": "https://lab.kidsci.app/robocar/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/4c6399154ba4f3034664.jpg"
   },
   {
@@ -868,7 +892,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2a/0d/e6/2a0de649-f7ad-4ccd-f663-4547297b49fd/mza_4989403963521702329.jpg/600x600bb.jpg",
    "intro": "你知道你的手機裡住著一位隱形的室友嗎？它不只知道你喜歡看什麼影片，甚至還認得你剛睡醒的臉！今天我們要來聊聊這位既聰明又有點神祕的 AI 朋友，它到底是怎麼學會讀心術的？它真的懂我們的心情嗎？快來聽聽這場充滿驚奇的數位冒險吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "L13",
+     "title": "打敗電腦大魔王：從深藍到 AlphaGo",
+     "question": "電腦下棋為什麼這麼強？和越算越深的機器人下圈圈叉叉，看它的搜尋樹一枝一枝長出來；再用骨頭教一隻 AI 小狗自己走回家！",
+     "url": "https://lab.kidsci.app/aiplay/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/61237fc70b46bb3792e3.jpg"
   },
   {
@@ -886,7 +918,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ac/17/67/ac1767a5-39d5-4060-fff8-a1ccb00bd58f/mza_3809167970822792233.jpg/600x600bb.jpg",
    "intro": "AI 竟然也會玩遊戲？而且還玩到了世界冠軍！從只會死算術的「深藍」，到下出外星招式的「AlphaGo」，AI 的進化速度簡直比超級賽亞人還快！但你知道嗎？AI 這麼會玩遊戲，其實是為了幫人類解決更難的問題喔！快來聽聽這場精彩的 AI 遊戲爭霸戰！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "L13",
+     "title": "打敗電腦大魔王：從深藍到 AlphaGo",
+     "question": "電腦下棋為什麼這麼強？和越算越深的機器人下圈圈叉叉，看它的搜尋樹一枝一枝長出來；再用骨頭教一隻 AI 小狗自己走回家！",
+     "url": "https://lab.kidsci.app/aiplay/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/915ce3029c513d3055de.jpg"
   },
   {
@@ -904,7 +944,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cc/04/22/cc042217-9e2b-3516-4e63-3049d1fd9c1d/mza_15383276052504863986.jpg/600x600bb.jpg",
    "intro": "你想過為什麼 ChatGPT 這麼會聊天嗎？其實它是一個超級厲害的「文字接龍高手」喔！還有那些超漂亮的 AI 繪圖，竟然是從一堆像雜訊一樣的點點變出來的？今天我們要來拆解這根「數位魔法棒」，看看它是怎麼運作的，還有我們要怎麼唸對「咒語」，才能讓它變出我們想要的東西！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "L14",
+     "title": "AI 魔法棒：接龍機和雜訊畫家",
+     "question": "會聊天的 AI 其實是超級接龍高手：一個詞一個詞，猜下一個最可能的詞。可是「聽起來最像」不一定是真的！幫接龍機翻書查證、別被抓到胡說八道；再念對咒語，把一整片雜訊變成你要的圖！",
+     "url": "https://lab.kidsci.app/wordmagic/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/d831120bd804e67d57d8.jpg"
   },
   {
@@ -922,7 +970,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ba/89/e1/ba89e108-3dc3-b667-7544-c19434031148/mza_9570675830924066790.jpg/600x600bb.jpg",
    "intro": "想要一個像鋼鐵人「賈維斯」一樣的萬能管家嗎？2026 年就是夢想成真的一年！現在的 AI 不只會聊天，還能幫你當翻譯、當家教、甚至是幫醫生看病的超級助手！還有那些能去火星探險的機器人，它們正在改變我們的世界。快來聽聽這些 AI 代理人（Agent）如何成為我們的最強外掛！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "L14",
+     "title": "AI 魔法棒：接龍機和雜訊畫家",
+     "question": "會聊天的 AI 其實是超級接龍高手：一個詞一個詞，猜下一個最可能的詞。可是「聽起來最像」不一定是真的！幫接龍機翻書查證、別被抓到胡說八道；再念對咒語，把一整片雜訊變成你要的圖！",
+     "url": "https://lab.kidsci.app/wordmagic/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/4bcc28f45b6aa63c9297.jpg"
   },
   {
