@@ -2461,5 +2461,29 @@
    "s38"
   ],
   "game": true
+ },
+ {
+  "id": "B36",
+  "slug": "foxjump",
+  "title": "狐狸雪地跳",
+  "question": "雪下的老鼠看不見，紅狐怎麼一跳就撲中？用耳朵聽聲音、轉向東北方，讓地球磁場幫忙量距離，跳高高、頭朝下撲進雪裡！再當 60 年的狐狸農場主人，每一代只挑最溫順的狐狸，看看耳朵和尾巴會變成什麼樣子。",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/foxjump/",
+  "episodes": [
+   "c15"
+  ],
+  "game": true
+ },
+ {
+  "id": "B39",
+  "slug": "skunkspray",
+  "title": "臭鼬警告大作戰",
+  "question": "臭鼬的臭液很珍貴，噴完要好幾天才補滿！當一隻臭鼬：跺腳、豎尾巴、假衝刺、倒立，先警告；真的不走才轉身噴，還要小心風向和不怕臭的大鵰鴞。再到除臭化學實驗室，幫被噴到的小狗洗澡：番茄汁、清水、還是雙氧水配方？",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/skunkspray/",
+  "episodes": [
+   "201"
+  ],
+  "game": true
  }
 ]
