@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh api repos/tarotw/play.kidsci.app/actions/runs*)",
+      "Bash(gh api repos/tarotw/play.kidsci.app/actions/jobs/*)"
+    ]
+  }
+}
