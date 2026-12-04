@@ -1074,7 +1074,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f6/68/fc/f668fc96-fcdb-1581-9855-bd97646681fd/mza_15434399374643414696.jpg/600x600bb.jpg",
    "intro": "早在三百多萬年前，就有一個「人類」媽媽牽著她的小孩，在火山灰上散步耶！這不是電影，是科學家發現的真實腳印喔！想知道為什麼「站起來」是我們老祖宗最重要的一場豪賭，還因此解鎖了超能力嗎？快來聽聽這集故事！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "L16",
+     "title": "站起來走過火山灰",
+     "question": "三百多萬年前，我們的老祖宗為什麼要冒險「站起來」用兩隻腳走路？左腳、右腳抓好節奏，空出雙手搬果子、站高看見草裡的獅子、少曬一點太陽，最後走過 366 萬年前雷托利的火山灰，留下會變成化石的腳印！",
+     "url": "https://lab.kidsci.app/laetoli/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/a36d7e1033ed9b98c8b2.jpg"
   },
   {
@@ -1092,7 +1100,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/df/be/df/dfbedfb8-69d7-f51c-642e-b7d595b2bafe/mza_4544332747754052982.jpg/600x600bb.jpg",
    "intro": "你知道嗎？一百萬年前的「科技新品」居然是一把石頭做的萬用瑞士刀！更酷的是，我們的祖先舉辦了史上第一場BBQ派對，結果竟然讓大腦變大了！這到底是怎麼回事？快來聽聽石器時代最酷的秘密！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "L17",
+     "title": "敲出手斧，辦第一場 BBQ",
+     "question": "一顆鵝卵石怎麼變成史前的萬用瑞士刀？石錘要敲在角度小於 90 度的邊、力氣要剛好，兩面輪流打出對稱的水滴形手斧！再顧好營火把食物烤熟，看看熟食怎麼讓嚼的時間變短，省下能量給大腦。",
+     "url": "https://lab.kidsci.app/knapfire/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/93fee98e73ef321df6bb.jpg"
   },
   {
@@ -1110,7 +1126,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/32/99/4e/32994ee8-fcc5-de59-a560-a377dec848da/mza_4752541398539609454.jpg/600x600bb.jpg",
    "intro": "你以為住在山洞裡的史前人類都只會敲石頭嗎？大錯特錯！考古學家發現，溫柔的尼安德塔人竟然會照顧受傷失明的夥伴長達20年，甚至還有將近50萬年前蓋的「史前豪宅」被找到了！快來聽聽這些顛覆你想像的遠古秘密！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "L18",
+     "title": "尼安德塔家族的冬天",
+     "question": "冰河時期的冬天，尼安德塔人怎麼活下去？敲骨頭吃骨髓、採植物、趁退潮撿貝類、顧好營火，還要照顧受傷的夥伴：他不能打獵，卻讓整個家族更強！再當 DNA 幽靈偵探，找出住在我們身體裡的遠古親戚。",
+     "url": "https://lab.kidsci.app/neanderkin/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/89c20de4ec844b487c52.jpg"
   },
   {
@@ -1128,7 +1152,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/df/ba/c8/dfbac81b-53dd-2631-365b-a64c55f23817/mza_13664637354739452101.jpg/600x600bb.jpg",
    "intro": "你以為石器時代的人類天天都在開烤肉派對嗎？大錯特錯！他們不但會烤地瓜、辦海鮮全餐，甚至還會從樹皮跟黴菌裡找出天然的OK繃！更酷的是，這些遠古親戚的「幽靈」可能還偷偷住在你的身體裡喔！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "L18",
+     "title": "尼安德塔家族的冬天",
+     "question": "冰河時期的冬天，尼安德塔人怎麼活下去？敲骨頭吃骨髓、採植物、趁退潮撿貝類、顧好營火，還要照顧受傷的夥伴：他不能打獵，卻讓整個家族更強！再當 DNA 幽靈偵探，找出住在我們身體裡的遠古親戚。",
+     "url": "https://lab.kidsci.app/neanderkin/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/de721dced695b0af2628.jpg"
   },
   {
@@ -1146,7 +1178,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b4/cf/8b/b4cf8b4d-a572-d773-c9bd-c0b303991274/mza_5031361250925543211.jpg/600x600bb.jpg",
    "intro": "你知道人類最早的「全球化」不是手機也不是網路，而是一塊錫礦嗎？青銅時代的祖先為了找到錫，開通了跨越數千公里的貿易路線；古埃及法老手上的刀，竟然是從外太空掉下來的隕石做的！超酷的金屬故事等你來聽！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I22",
+     "title": "青銅商船大冒險",
+     "question": "純銅太軟，加多少錫才能變成又硬又不會碎的青銅？錫好稀少，要開船到遠方去載，貨太重船會沉！當青銅匠拉風箱、倒進模子，用失蠟法鑄小銅牛，再重現 3300 年前烏魯布倫號那一趟。最後當金屬偵探，找出圖坦卡門那把從天上掉下來的刀。",
+     "url": "https://lab.kidsci.app/bronzeage/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/996c00927ea202bfb39e.jpg"
   },
   {

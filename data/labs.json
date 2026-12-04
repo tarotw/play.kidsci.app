@@ -2412,5 +2412,54 @@
    "c6"
   ],
   "game": true
+ },
+ {
+  "id": "L16",
+  "slug": "laetoli",
+  "title": "站起來走過火山灰",
+  "question": "三百多萬年前，我們的老祖宗為什麼要冒險「站起來」用兩隻腳走路？左腳、右腳抓好節奏，空出雙手搬果子、站高看見草裡的獅子、少曬一點太陽，最後走過 366 萬年前雷托利的火山灰，留下會變成化石的腳印！",
+  "topic": "biology",
+  "url": "https://lab.kidsci.app/laetoli/",
+  "episodes": [
+   "s34"
+  ],
+  "game": true
+ },
+ {
+  "id": "L17",
+  "slug": "knapfire",
+  "title": "敲出手斧，辦第一場 BBQ",
+  "question": "一顆鵝卵石怎麼變成史前的萬用瑞士刀？石錘要敲在角度小於 90 度的邊、力氣要剛好，兩面輪流打出對稱的水滴形手斧！再顧好營火把食物烤熟，看看熟食怎麼讓嚼的時間變短，省下能量給大腦。",
+  "topic": "biology",
+  "url": "https://lab.kidsci.app/knapfire/",
+  "episodes": [
+   "s35"
+  ],
+  "game": true
+ },
+ {
+  "id": "L18",
+  "slug": "neanderkin",
+  "title": "尼安德塔家族的冬天",
+  "question": "冰河時期的冬天，尼安德塔人怎麼活下去？敲骨頭吃骨髓、採植物、趁退潮撿貝類、顧好營火，還要照顧受傷的夥伴：他不能打獵，卻讓整個家族更強！再當 DNA 幽靈偵探，找出住在我們身體裡的遠古親戚。",
+  "topic": "biology",
+  "url": "https://lab.kidsci.app/neanderkin/",
+  "episodes": [
+   "s36",
+   "s37"
+  ],
+  "game": true
+ },
+ {
+  "id": "I22",
+  "slug": "bronzeage",
+  "title": "青銅商船大冒險",
+  "question": "純銅太軟，加多少錫才能變成又硬又不會碎的青銅？錫好稀少，要開船到遠方去載，貨太重船會沉！當青銅匠拉風箱、倒進模子，用失蠟法鑄小銅牛，再重現 3300 年前烏魯布倫號那一趟。最後當金屬偵探，找出圖坦卡門那把從天上掉下來的刀。",
+  "topic": "physics",
+  "url": "https://lab.kidsci.app/bronzeage/",
+  "episodes": [
+   "s38"
+  ],
+  "game": true
  }
 ]
