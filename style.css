@@ -237,6 +237,9 @@ dialog::backdrop { background: rgba(3, 8, 18, 0.55); backdrop-filter: blur(2px);
   .scene h1 { font-size: 19px; }
   .logbook { padding: 0 10px; font-size: 14px; }
   .hud-top { flex-wrap: wrap; }
+  /* 🔔 跟 Facebook 一樣固定在最右上角（跟標誌同一行），其他按鈕在下一行 */
+  .hud-top .news-btn { position: absolute; top: calc(10px + env(safe-area-inset-top)); right: 16px; }
+  .hud-buttons { margin-right: 48px; }
   .scene { order: 3; flex-basis: 100%; }
   .preview-note { top: calc(150px + env(safe-area-inset-top)); max-width: 200px; }
   /* 手機：縮放鍵放到標題下面，避開導覽框（它的 ✕ 也在右邊）和下方旋鈕；導覽框出現時先收起來，雙指一樣能縮放 */
