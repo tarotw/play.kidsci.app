@@ -337,7 +337,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/e8/3f/f5/e83ff50d-7fa7-4d2c-33d2-9efbc0825e4a/174175a3-bbed-45d3-b3a4-b0f6069496ae.jpg/600x600bb.jpg",
    "intro": "如果你的作業被老師評為最低分，你會放棄還是繼續堅持？19 世紀的瑞典年輕人阿瑞尼斯，因為提出「食鹽在水裡會自動拆開成離子」的神奇觀點，被教授打極低分數；但 20 年後，這份論文竟讓他拿下瑞典史上第一個諾貝爾化學獎！他不只揭開了「夏天食物為什麼容易壞」、「數蟋蟀叫聲就能量氣溫」的化學密碼，甚至在百年前就手算出全球暖化的預言。快跟著科學隊長與浩奇博士，一起聆聽這段驚天動地的科學逆襲傳奇！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I24",
+     "title": "阿瑞尼斯的鹽水燈泡",
+     "question": "鹽倒進水裡就「不見」了？阿瑞尼斯說：鹽會拆成帶電的離子，讓電流通過！倒鹽、攪拌、加水，讓燈泡亮得剛剛好，太多會燒掉；再找出哪一罐是糖、把冰水加熱，最後在 1884 年的教授面前證明給他們看。再到溫度密碼：便當、蟋蟀和 1896 年手算的地球溫度。",
+     "url": "https://lab.kidsci.app/svante/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/6e9df591d8a29a230803.jpg"
   },
   {
@@ -435,7 +443,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/e4/be/4a/e4be4aa3-9bf5-1a3d-1323-2cd3292d6bbf/24673687-06a6-4cdb-9ccd-109406f98f35.jpg/600x600bb.jpg",
    "intro": "牛頓除了萬有引力和三大運動定律，他還有更多神操作！他親手熬夜磨出改變天文史的反射望遠鏡、嫌數學不夠用就乾脆自己發明微積分，晚年還化身倫敦臥底神探，把「偽幣之王」關進監獄！最酷的是——你口袋裡硬幣側邊那圈凹凸齒痕，正是 300 年前牛頓設計的防偽智慧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "I23",
+     "title": "牛頓抓偽幣",
+     "question": "牛頓晚年當上皇家鑄幣廠的督察，要怎麼抓剪邊幣和偽幣集團？用秤量重量、用放大鏡看齒痕、像阿基米德一樣把硬幣放進水裡看排開多少水，分出真假硬幣，把偽幣之王查洛納送上法庭！再磨一面凹面鏡，做出沒有彩色邊的牛頓反射望遠鏡。",
+     "url": "https://lab.kidsci.app/coinhunt/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/30cf80d18054e940c13c.jpg"
   },
   {
@@ -452,7 +468,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/f9/19/cd/f919cd7c-2027-6abd-f7ae-67f407d3767b/71073635-956f-45c1-a65a-3af535d75b7d.jpg/600x600bb.jpg",
    "intro": "如果有人要拿一根 65 公分長的管子插進自己的手臂一路推進跳動的心臟，大家一定覺得他瘋了！但 1929 年 25 歲的德國年輕醫師維爾納．福斯曼正是用這場不可思議的自體實驗，打破了心臟碰不得的百年禁忌，更為現代心導管手術奠定了救人無數的基石！想知道他是如何在地下室 X 光室看著管子鑽進心臟、甚至在被嘲笑放逐 27 年後榮獲諾貝爾獎的嗎？快跟著科學隊長與好奇博士一起揭開這場驚心動魄的醫學傳奇吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "L20",
+     "title": "心導管大冒險",
+     "question": "1929 年，年輕醫師福斯曼把一根細細的管子從手肘的靜脈一路推進心臟！管子要怎麼轉彎、不戳到血管壁、在分岔路口選對路，最後停在右心房？再帶小紅血球走一圈心臟的四個房間。",
+     "url": "https://lab.kidsci.app/heartpath/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/d01af98b10b3a0c38062.jpg"
   },
   {
@@ -2539,18 +2563,11 @@
    "intro": "你們知道魚類其實是深海裡的「物理大師」嗎？牠們不用導航就能在黑暗中躲避障礙，有的魚甚至能像飛機一樣在海面上滑翔！今天科學隊長和好奇博士要帶大家潛入深海，拆解這群水下法拉利的超強構造，保證讓你聽完後，下次去水族館會盯著魚尾巴看個不停！",
    "labs": [
     {
-     "id": "B01",
-     "title": "魚尾任務：直游與轉彎",
-     "question": "同一條尾巴，在兩種任務都最好嗎？",
-     "url": "https://lab.kidsci.app/fintask/",
-     "game": false
-    },
-    {
-     "id": "B02",
-     "title": "鯊魚的三種垂直力",
-     "question": "停游之後，浮力也會消失嗎？",
-     "url": "https://lab.kidsci.app/sharkup/",
-     "game": false
+     "id": "C05",
+     "title": "鯊魚超能力大冒險",
+     "question": "鯊魚沒有魚鰾，停下來就會沉！按住一直游、用盾鱗皮膚衝過強強的洋流、悄悄滑過去不讓魚的側線發現，最後在黑漆漆的水裡，靠鼻子上的羅倫氏壺腹感覺躲在沙裡的魚發出的微弱電。再到鯊魚身體工作坊，比一比油肝、尾巴和皮膚。",
+     "url": "https://lab.kidsci.app/sharkel/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/8304604c87f1c1fa86fe.jpg"
@@ -2572,18 +2589,11 @@
    "intro": "大家知道嗎？大白鯊其實是海洋裡的「超級英雄」！牠們不但穿著能消除噪音的「隱形盔甲」，還內建了能感應心跳的「第六感雷達」，甚至一生要換三萬顆牙齒呢！快跟著科學隊長和浩奇博士，一起潛入深海，看看人類科學家是怎麼跟這位神祕導師學習最新科技的吧！",
    "labs": [
     {
-     "id": "B03",
-     "title": "盾鱗靈感：細槽的尺度",
-     "question": "粗糙面，在任何方向與速度都減阻嗎？",
-     "url": "https://lab.kidsci.app/riblets/",
-     "game": false
-    },
-    {
      "id": "C05",
-     "title": "鯊魚鼻子的電場線索",
-     "question": "轉動電源，鼻子的正負訊號會改變嗎？",
+     "title": "鯊魚超能力大冒險",
+     "question": "鯊魚沒有魚鰾，停下來就會沉！按住一直游、用盾鱗皮膚衝過強強的洋流、悄悄滑過去不讓魚的側線發現，最後在黑漆漆的水裡，靠鼻子上的羅倫氏壺腹感覺躲在沙裡的魚發出的微弱電。再到鯊魚身體工作坊，比一比油肝、尾巴和皮膚。",
      "url": "https://lab.kidsci.app/sharkel/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/52d186e9feb8d0736f05.jpg"
@@ -3016,18 +3026,11 @@
    "intro": "地球上最大的動物竟然不是恐龍？藍鯨的心臟大到像輛高爾夫球車，死後還能化身為深海中維持百年的生命綠洲！快來聽聽這場壯麗的生命交響曲",
    "labs": [
     {
-     "id": "B07",
-     "title": "藍鯨的磷蝦能量帳",
-     "question": "一大口水，真的每次都划算嗎？",
-     "url": "https://lab.kidsci.app/krill/",
-     "game": false
-    },
-    {
      "id": "B09",
-     "title": "鯨魚聲音：距離與噪聲",
-     "question": "聲音還在，為什麼更難分辨？",
+     "title": "藍鯨大口吞・抹香鯨喀答",
+     "question": "藍鯨一口吞下一大池水，什麼時候才划算？深潛要怎麼省氧氣？大船開過來時，同伴還聽得到你的歌嗎？再學抹香鯨用「喀答」的節奏找到家人！",
      "url": "https://lab.kidsci.app/whalsnd/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/288a13cce25a0502b6d1.jpg"
@@ -3049,11 +3052,11 @@
    "intro": "你知道世界上最大的有牙齒的動物是誰嗎？答案就是抹香鯨！牠除了頭超級大，還擁有神奇的「鯨腦油」讓牠變身深海潛水艇！更酷的是，科學家發現牠們竟然有自己的語言，還會聊八卦？快跟我們一起潛入深海，揭開抹香鯨的神秘面紗！",
    "labs": [
     {
-     "id": "B10",
-     "title": "抹香鯨節奏：五段間隔",
-     "question": "兩段節奏很像，就知道牠們說什麼嗎？",
-     "url": "https://lab.kidsci.app/codalab/",
-     "game": false
+     "id": "B09",
+     "title": "藍鯨大口吞・抹香鯨喀答",
+     "question": "藍鯨一口吞下一大池水，什麼時候才划算？深潛要怎麼省氧氣？大船開過來時，同伴還聽得到你的歌嗎？再學抹香鯨用「喀答」的節奏找到家人！",
+     "url": "https://lab.kidsci.app/whalsnd/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/5e962107e39080269fb2.jpg"
@@ -4088,30 +4091,9 @@
     {
      "id": "E01",
      "title": "螳螂蝦的彈簧拳",
-     "question": "慢慢存能量，怎麼快速出拳？",
+     "question": "雀尾螳螂蝦怎麼出拳快到讓海水冒泡？當一隻螳螂蝦：按住把手臂裡的彈簧壓緊、卡榫鎖住，放開就出拳敲開螺殼；出拳夠快，空化泡還會打第二下！再戴上螳螂蝦眼鏡，找出只有偏振光才看得到的祕密訊息。",
      "url": "https://lab.kidsci.app/shrimp/",
-     "game": false
-    },
-    {
-     "id": "C10",
-     "title": "螳螂蝦的偏振訊息",
-     "question": "顏色相同，光的振動方向也相同嗎？",
-     "url": "https://lab.kidsci.app/poleye/",
-     "game": false
-    },
-    {
-     "id": "E02",
-     "title": "螳螂蝦的空化泡",
-     "question": "槌速相同，水壓更高還會起泡嗎？",
-     "url": "https://lab.kidsci.app/cavibub/",
-     "game": false
-    },
-    {
-     "id": "E03",
-     "title": "螳螂蝦的旋轉纖維層",
-     "question": "同樣點數，轉向最多就一定最好嗎？",
-     "url": "https://lab.kidsci.app/twistply/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/45ffd2f8bd509f85807d.jpg"
@@ -4390,17 +4372,10 @@
    "labs": [
     {
      "id": "F09",
-     "title": "小丑魚與海葵的交換",
-     "question": "合作的好處和成本，兩邊都一樣嗎？",
+     "title": "小丑魚的隱形斗篷",
+     "question": "海葵的觸手會螫死小魚，小丑魚怎麼住在裡面？當一隻小丑魚：在觸手尖端慢慢碰，做出黏液的隱形斗篷；大魚來了躲進毒堡壘、當保鑣趕走吃海葵的蝴蝶魚、媽媽不見了爸爸變媽媽、夜裡在觸手間搧水。再當條紋偵探：數白紋認出搶地盤的同類、數背鰭的刺分出公子小丑和真小丑。",
      "url": "https://lab.kidsci.app/reefpair/",
-     "game": false
-    },
-    {
-     "id": "F10",
-     "title": "小丑魚的條紋分類工作台",
-     "question": "同樣三條白紋，就一定是同一種？",
-     "url": "https://lab.kidsci.app/fishsort/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/a4b8e32f6ea2fb60b2e4.jpg"
@@ -5168,7 +5143,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/53/ab/0b/53ab0bb0-4b7a-54ea-ba26-ece3f77114d6/mza_11531979027869570436.jpg/600x600bb.jpg",
    "intro": "為什麼我們可以跟住在國外的阿公阿嬤視訊？為什麼手機地圖知道我們在哪裡？答案就在我們頭頂上面的太空裡唷！有一群揹著發電機翅膀、跑得跟光一樣快的「太空小幫手」正在默默幫忙。快跟著我們一起搭上想像力的太空船，看看通訊衛星是如何完成這些超級快遞任務的吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "K25",
+     "title": "GPS 偵探找小狗",
+     "question": "GPS 衛星在 2 萬公里高的太空，怎麼知道你在哪裡？聽衛星的「逼」，用時間 × 光速算出距離、畫出圈圈，三個圈圈交在一點就找到走失的小狗！再用通訊衛星接力，把視訊送到地球另一邊。",
+     "url": "https://lab.kidsci.app/gpsfind/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/048aa07a33f60339cee5.jpg"
   },
   {
@@ -5186,7 +5169,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b5/0e/0f/b50e0f38-9516-42fd-001e-5a7b6d7552e0/mza_13252300442426585493.jpg/600x600bb.jpg",
    "intro": "有沒有覺得很神氣，每次出門玩，爸爸媽媽車上的導航總能精準找到路？這可不是仙子的魔法，而是天上有24位住在兩萬公里高空的「宇宙偵探」在幫忙喔！他們會跟我們的手機玩一種跟光一樣快的「計時遊戲」。趕快穿上太空衣，跟著隊長和博士一起揭開GPS的秘密吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "K25",
+     "title": "GPS 偵探找小狗",
+     "question": "GPS 衛星在 2 萬公里高的太空，怎麼知道你在哪裡？聽衛星的「逼」，用時間 × 光速算出距離、畫出圈圈，三個圈圈交在一點就找到走失的小狗！再用通訊衛星接力，把視訊送到地球另一邊。",
+     "url": "https://lab.kidsci.app/gpsfind/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/107bde5b388b550f7e86.jpg"
   },
   {
