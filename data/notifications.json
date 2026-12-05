@@ -1,15 +1,63 @@
 {
  "items": [
   {
-   "id": "games:2026-12-05:6",
+   "id": "games:2026-12-05:14",
    "type": "game",
-   "at": "2026-12-05T09:03:54Z",
-   "code": "c31",
-   "title": "荒漠極速走鵑",
-   "ep": "荒漠極速超跑鳥",
-   "url": "https://lab.kidsci.app/roadrunner/",
-   "img": "https://lab.kidsci.app/roadrunner/og.jpg",
+   "at": "2026-12-05T13:00:38Z",
+   "code": "244",
+   "title": "螳螂蝦的彈簧拳",
+   "ep": "海底最強生化戰士",
+   "url": "https://lab.kidsci.app/shrimp/",
+   "img": "https://lab.kidsci.app/shrimp/og.jpg",
    "more": [
+    {
+     "slug": "shrimp",
+     "title": "螳螂蝦的彈簧拳",
+     "code": "244",
+     "url": "https://lab.kidsci.app/shrimp/"
+    },
+    {
+     "slug": "reefpair",
+     "title": "小丑魚的隱形斗篷",
+     "code": "255",
+     "url": "https://lab.kidsci.app/reefpair/"
+    },
+    {
+     "slug": "whalsnd",
+     "title": "藍鯨大口吞・抹香鯨喀答",
+     "code": "203",
+     "url": "https://lab.kidsci.app/whalsnd/"
+    },
+    {
+     "slug": "sharkel",
+     "title": "鯊魚超能力大冒險",
+     "code": "184",
+     "url": "https://lab.kidsci.app/sharkel/"
+    },
+    {
+     "slug": "gpsfind",
+     "title": "GPS 偵探找小狗",
+     "code": "79",
+     "url": "https://lab.kidsci.app/gpsfind/"
+    },
+    {
+     "slug": "coinhunt",
+     "title": "牛頓抓偽幣",
+     "code": "c27",
+     "url": "https://lab.kidsci.app/coinhunt/"
+    },
+    {
+     "slug": "svante",
+     "title": "阿瑞尼斯的鹽水燈泡",
+     "code": "c23",
+     "url": "https://lab.kidsci.app/svante/"
+    },
+    {
+     "slug": "heartpath",
+     "title": "心導管大冒險",
+     "code": "c29",
+     "url": "https://lab.kidsci.app/heartpath/"
+    },
     {
      "slug": "roadrunner",
      "title": "荒漠極速走鵑",
