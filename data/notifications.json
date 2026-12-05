@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "games:2026-12-05:6",
+   "type": "game",
+   "at": "2026-12-05T09:03:54Z",
+   "code": "c31",
+   "title": "荒漠極速走鵑",
+   "ep": "荒漠極速超跑鳥",
+   "url": "https://lab.kidsci.app/roadrunner/",
+   "img": "https://lab.kidsci.app/roadrunner/og.jpg",
+   "more": [
+    {
+     "slug": "roadrunner",
+     "title": "荒漠極速走鵑",
+     "code": "c31",
+     "url": "https://lab.kidsci.app/roadrunner/"
+    },
+    {
+     "slug": "gararmor",
+     "title": "鱷雀鱔河底埋伏",
+     "code": "s62",
+     "url": "https://lab.kidsci.app/gararmor/"
+    },
+    {
+     "slug": "reptilesun",
+     "title": "曬太陽的蜥蜴",
+     "code": "188",
+     "url": "https://lab.kidsci.app/reptilesun/"
+    },
+    {
+     "slug": "mammalboom",
+     "title": "哺乳動物大爆發",
+     "code": "194",
+     "url": "https://lab.kidsci.app/mammalboom/"
+    },
+    {
+     "slug": "baobab",
+     "title": "撐過旱季的猴麵包樹",
+     "code": "243",
+     "url": "https://lab.kidsci.app/baobab/"
+    },
+    {
+     "slug": "caecilian",
+     "title": "蚓螈媽媽的地底育嬰房",
+     "code": "s45",
+     "url": "https://lab.kidsci.app/caecilian/"
+    }
+   ]
+  },
+  {
    "id": "games:2026-12-04:16",
    "type": "game",
    "at": "2026-12-04T12:58:24Z",
