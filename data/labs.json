@@ -2509,5 +2509,77 @@
    "c24"
   ],
   "game": true
+ },
+ {
+  "id": "B40",
+  "slug": "roadrunner",
+  "title": "荒漠極速走鵑",
+  "question": "有翅膀卻不愛飛、不喝水、還敢吃響尾蛇的走鵑，怎麼在滾燙的沙漠活下來？當一隻走鵑：按住跑、抓時機跳，早上曬背上的黑皮膚充電，靠食物得到水、用眼睛前面的鹽腺排鹽，跳開響尾蛇的攻擊再啄牠的頭！",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/roadrunner/",
+  "episodes": [
+   "c31"
+  ],
+  "game": true
+ },
+ {
+  "id": "B42",
+  "slug": "gararmor",
+  "title": "鱷雀鱔河底埋伏",
+  "question": "鱷雀鱔怎麼抓魚、在缺氧的死水裡怎麼呼吸、披著什麼樣的盔甲？當一條鱷雀鱔，像枯木一樣不動埋伏、抓時機側甩頭咬，氧氣快用完就游上水面用魚鰾吸空氣，用硬鱗擋住短吻鱷，再趁洪水到淹水的草地產卵！最後坐上 DNA 時光機，看看為什麼分家一億年的雀鱔還能生寶寶。",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/gararmor/",
+  "episodes": [
+   "s62"
+  ],
+  "game": true
+ },
+ {
+  "id": "B43",
+  "slug": "reptilesun",
+  "title": "曬太陽的蜥蜴",
+  "question": "爬行動物不是「冷血」，是「外溫動物」：體溫靠太陽和陰影調整。當一隻沙漠蜥蜴過一天，在太陽、石頭、樹叢和洞之間走來走去，讓體溫剛剛好，才抓得到蟲、躲得過老鷹！再到家族大點名，把蛇、蜥蜴、龜、鱷魚、楔齒蜥和鳥放到家族樹上。",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/reptilesun/",
+  "episodes": [
+   "188"
+  ],
+  "game": true
+ },
+ {
+  "id": "B44",
+  "slug": "mammalboom",
+  "title": "哺乳動物大爆發",
+  "question": "哺乳動物的祖先小小的，在恐龍腳下求生存：晚上才出來、找蟲吃、躲進洞。6,600 萬年前小行星撞擊、恐龍消失以後，牠們的後代怎麼變成飛上天的蝙蝠、回到海裡的鯨？為什麼有的哺乳動物會下蛋、有的有育兒袋？",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/mammalboom/",
+  "episodes": [
+   "194"
+  ],
+  "game": true
+ },
+ {
+  "id": "L19",
+  "slug": "baobab",
+  "title": "撐過旱季的猴麵包樹",
+  "question": "猴麵包樹（非洲麵包樹）可以活兩千多年，牠怎麼撐過好幾個月不下雨的旱季？雨季把水吸進海綿一樣的樹幹，看土壤夠濕才長葉子，旱季讓葉子掉光省水，補好大象啃掉的樹皮，晚上開花等果蝠來！再開一間猴麵包樹便利商店。",
+  "topic": "biology",
+  "url": "https://lab.kidsci.app/baobab/",
+  "episodes": [
+   "243"
+  ],
+  "game": true
+ },
+ {
+  "id": "B41",
+  "slug": "caecilian",
+  "title": "蚓螈媽媽的地底育嬰房",
+  "question": "蚓螈長得像大蚯蚓，其實是沒有腳的兩棲類。牠的寶寶用特別的牙齒刮媽媽皮膚最外面那層營養皮來吃，還會「喀喀」叫討奶！幫媽媽照顧一窩寶寶：輪流吃、別讓寶寶餓昏、趕走溜進來的蛇，再當地底偵探，分出蚓螈、蚯蚓和蛇。",
+  "topic": "animal",
+  "url": "https://lab.kidsci.app/caecilian/",
+  "episodes": [
+   "s45"
+  ],
+  "game": true
  }
 ]

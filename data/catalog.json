@@ -496,7 +496,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/75/0c/78/750c7866-fbe5-d02f-caff-70cd5714e843/2258c731-185f-4fd8-9fc4-70702e3602c3.jpg/600x600bb.jpg",
    "intro": "如果有一隻鳥長了豐滿的羽翼卻幾乎不飛，反而能在滾燙的沙漠上以時速 42 公里狂飆，甚至把劇毒的響尾蛇當成可口點心，你一定會覺得這太不可思議了！牠就是卡通裡「嗶嗶鳥」的真實原型——走鵑！這隻背部自帶太陽能充電板、終生不用喝水還能靠眼眶排鹽的神奇超跑鳥，究竟有什麼不可思議的沙漠生存黑科技？快跟著科學隊長和好奇博士，一起來到北美大荒漠，見證走鵑驚心動魄的極速傳奇吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B40",
+     "title": "荒漠極速走鵑",
+     "question": "有翅膀卻不愛飛、不喝水、還敢吃響尾蛇的走鵑，怎麼在滾燙的沙漠活下來？當一隻走鵑：按住跑、抓時機跳，早上曬背上的黑皮膚充電，靠食物得到水、用眼睛前面的鹽腺排鹽，跳開響尾蛇的攻擊再啄牠的頭！",
+     "url": "https://lab.kidsci.app/roadrunner/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/d8cd07d3ea1f5472a1ef.jpg"
   },
   {
@@ -1319,7 +1327,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/53/83/e2/5383e20b-72f3-6a9c-1866-0d54d3c79026/dce44e4e-d0dc-4c14-8fa9-7f8154c22832.jpg/600x600bb.jpg",
    "intro": "竟然有動物會讓孩子吃自己的肉？蚓螈媽媽不只割肉餵娃，還會分泌「乳汁」給寶寶喝！快來聽聽這場發生在神祕地底下的瘋狂母愛盛宴，保證讓大開眼界！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B41",
+     "title": "蚓螈媽媽的地底育嬰房",
+     "question": "蚓螈長得像大蚯蚓，其實是沒有腳的兩棲類。牠的寶寶用特別的牙齒刮媽媽皮膚最外面那層營養皮來吃，還會「喀喀」叫討奶！幫媽媽照顧一窩寶寶：輪流吃、別讓寶寶餓昏、趕走溜進來的蛇，再當地底偵探，分出蚓螈、蚯蚓和蛇。",
+     "url": "https://lab.kidsci.app/caecilian/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/204da0461add1674024f.jpg"
   },
   {
@@ -1556,7 +1572,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/b8/37/c1/b837c18f-294e-cd02-7f9f-2b59d263bb70/c7d25643-a935-4ba5-86b2-a7f0be035799.jpg/600x600bb.jpg",
    "intro": "如果有一種魚披著連菜刀都砍不進去的防彈鎖子甲、長著短吻鱷般的雙排暴牙，甚至在水裡缺氧時還能直接探出水面大口呼吸空氣，你相信牠真的存在嗎？牠就是見證恐龍滅絕的遠古活化石——鱷雀鱔！更神奇的是，科學家發現牠體內的分子時鐘慢得驚人，相隔一億年的親戚竟然還能生寶寶！快跟著科學隊長與好奇博士，一起潛入深水解開這隻史前裝甲巨獸的生存超能力吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B42",
+     "title": "鱷雀鱔河底埋伏",
+     "question": "鱷雀鱔怎麼抓魚、在缺氧的死水裡怎麼呼吸、披著什麼樣的盔甲？當一條鱷雀鱔，像枯木一樣不動埋伏、抓時機側甩頭咬，氧氣快用完就游上水面用魚鰾吸空氣，用硬鱗擋住短吻鱷，再趁洪水到淹水的草地產卵！最後坐上 DNA 時光機，看看為什麼分家一億年的雀鱔還能生寶寶。",
+     "url": "https://lab.kidsci.app/gararmor/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/b4c7d9e13a915d22fcec.jpg"
   },
   {
@@ -2579,7 +2603,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/82/29/21/82292165-0d79-ffb7-a270-57600308c086/mza_14878743633704321798.jpg/600x600bb.jpg",
    "intro": "如果你以為爬行動物只是冷冰冰的怪獸，那你就大錯錯啦！它們可是地球上最強的「生存大師」，不用吃太多、曬曬太陽就能充電，連皮膚都像穿了防水潛水衣！快來聽聽這群三億年前就存在的活化石，到底藏了多少超能力吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B43",
+     "title": "曬太陽的蜥蜴",
+     "question": "爬行動物不是「冷血」，是「外溫動物」：體溫靠太陽和陰影調整。當一隻沙漠蜥蜴過一天，在太陽、石頭、樹叢和洞之間走來走去，讓體溫剛剛好，才抓得到蟲、躲得過老鷹！再到家族大點名，把蛇、蜥蜴、龜、鱷魚、楔齒蜥和鳥放到家族樹上。",
+     "url": "https://lab.kidsci.app/reptilesun/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/efd4c79c09d30f3d4dae.jpg"
   },
   {
@@ -2734,7 +2766,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f9/57/22/f95722aa-ffe8-17ae-72d7-94315ee8b160/mza_12180125724828706679.jpg/600x600bb.jpg",
    "intro": "你知道我們哺乳動物的祖先曾經在恐龍腳下「求生存」嗎？甚至還有會產卵的哺乳動物！今天科學隊長和好奇博士要帶你穿越時空，看看海陸空的哺乳動物大師們有哪些超酷的求生技能！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "B44",
+     "title": "哺乳動物大爆發",
+     "question": "哺乳動物的祖先小小的，在恐龍腳下求生存：晚上才出來、找蟲吃、躲進洞。6,600 萬年前小行星撞擊、恐龍消失以後，牠們的後代怎麼變成飛上天的蝙蝠、回到海裡的鯨？為什麼有的哺乳動物會下蛋、有的有育兒袋？",
+     "url": "https://lab.kidsci.app/mammalboom/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/7f3fe16a4a20459f1f62.jpg"
   },
   {
@@ -4019,7 +4059,15 @@
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/1b/d2/83/1bd283ca-7567-43d5-8610-c696aa639fcf/ba978cf7-3e70-489c-a41d-46f977042ad1.jpg/600x600bb.jpg",
    "intro": "你有看過長得像「倒栽蔥」的魔法大樹嗎？牠不僅能在身體裡藏了一座游泳池的水，樹幹中間還可以開餐廳、做防空洞！這就是活了兩千多年的超級戰士「非洲麵包樹」！快來聽聽這棵生命之樹的神奇生存秘技吧！",
-   "labs": [],
+   "labs": [
+    {
+     "id": "L19",
+     "title": "撐過旱季的猴麵包樹",
+     "question": "猴麵包樹（非洲麵包樹）可以活兩千多年，牠怎麼撐過好幾個月不下雨的旱季？雨季把水吸進海綿一樣的樹幹，看土壤夠濕才長葉子，旱季讓葉子掉光省水，補好大象啃掉的樹皮，晚上開花等果蝠來！再開一間猴麵包樹便利商店。",
+     "url": "https://lab.kidsci.app/baobab/",
+     "game": true
+    }
+   ],
    "artworkLocal": "assets/episode-covers/f3b5ea6383bc7bd4fa30.jpg"
   },
   {
