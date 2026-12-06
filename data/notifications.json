@@ -1311,17 +1311,6 @@
    "state": "subscriber",
    "show": null,
    "img": "assets/episode-covers/e7397e93cc32ec145bbf.jpg"
-  },
-  {
-   "id": "ep:114",
-   "type": "ep",
-   "at": "2026-10-06T22:02:09Z",
-   "code": "114",
-   "isle": "moon",
-   "title": "太空軌道生活指南：星圖座標、無重力挑戰與神奇人造衛星",
-   "state": "public",
-   "show": null,
-   "img": "assets/episode-covers/7b3620f93c02cee4acc1.jpg"
   }
  ]
 }
