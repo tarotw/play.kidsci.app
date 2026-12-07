@@ -74,6 +74,13 @@
 - JSON-LD：出版者是主站的 Organization（`https://xn--5usa33m461dd8g.app/#organization`）；單集頁用 `subjectOf` 連到實驗遊戲，實驗頁用 `isBasedOn` 指回 `ep/代碼/#episode`。
 - IndexNow：根目錄的 `<32 位十六進位>.txt` 是金鑰（不要刪）；使用者推送由 `indexnow.yml`、每日更新由 `status.yml` 最後一步把改到的頁面送給 Bing。
 
+## Google Analytics（GA4 資源 kidsci-play，G-TCSFN9XXEL；2026-12-07）
+- 全部在 `analytics.js`（`index.html`、`zoom/mindmap/knob.html` 和 `build_pages.py` 產生的 `ep/`、`isle/` 靜態頁都載入它）。不要再在頁面裡寫 `gtag(config)`。
+- 3D 裡換島、打開故事卡送**虛擬網頁** `/isle/島/`、`/ep/代碼/`（`content_group: app`），靜態頁是 `ep_page`／`isle_page`。第一次瀏覽保留 utm／fbclid。標題的通知數字「(N) 」會拿掉。
+- GA 後台已關掉加強型評估的「依據瀏覽器記錄事件變更網頁」：網址參數變化（`?isle=`、`?ch=`）不會再自動算一次瀏覽。
+- 事件：`episode_open`、`listen_click`（platform: apple/spotify/youtube）、`podcast_embed_open`、`podcast_embed_play`（點進內嵌播放器）、`lab_open`、`lab_engaged`、`lab_interact`、`video_play`、`captain_talk`、`share`、`favorite_add/remove`、`notification_panel_open/click`、`open_app`（靜態頁回 3D）、`app_ready`（load_ms）、`webgl_unsupported`、`app_error`。參數：`episode_code`、`isle_id`、`placement`、`platform`、`access`（free/vip）、`show`、`lab_slug`。
+- **新按鈕沿用現有的 data- 屬性**（`data-lab`、`data-video`、`data-share`、`data-fav`、`data-ear`、`data-podcast`、`data-talk`）就會自動被記錄；連到 Apple／Spotify／YouTube／lab 的一般連結也會。新種類的動作在 `analytics.js` 的點擊監聽加一行，並在 `tests/analytics.browser.cjs` 加檢查。
+
 ## 其他常用
 - 本機看網站：`python3 -m http.server 8000`（從專案根目錄）。測試 3D 要用 SwiftShader 的 headless chromium（`--use-angle=swiftshader --enable-unsafe-swiftshader`）。
 - 每日自動流程與資料檔說明在 `README.md` 的「資料檔」表。

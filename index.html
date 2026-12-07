@@ -9,15 +9,9 @@
     if (/^(ch|isle)=[\w-]+$/.test(h)) history.replaceState(null, '', location.pathname + '?' + h);
   })();
 </script>
-<!-- Google tag (gtag.js) -->
+<!-- Google tag (gtag.js)：設定和事件在 analytics.js -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-TCSFN9XXEL"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-TCSFN9XXEL');
-</script>
+<script src="/analytics.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <!--seo-head:start-->

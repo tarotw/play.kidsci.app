@@ -119,6 +119,9 @@ def page(*, title: str, desc: str, url: str, image: str, image_alt: str, ld: lis
 <html lang="zh-Hant-TW">
 <head>
 <meta charset="utf-8">
+<!-- Google tag (gtag.js)：設定和事件在 analytics.js -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TCSFN9XXEL"></script>
+<script src="/analytics.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">

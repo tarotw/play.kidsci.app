@@ -385,6 +385,7 @@ async function init() {
     goIsle: (id) => { if (world?.current()?.id === id) introduceIsland(isleById.get(id).def); else if (world) go(id); },
   });
   if (!webglOk()) {
+    window.kidsciTrack?.event('webgl_unsupported', {});
     $('#loading-text').innerHTML = '這台裝置沒辦法顯示 3D 的宇宙島。<br><a class="btn" href="knob.html?gl=0">改用平面的萬物地圖</a>';
     return;
   }
@@ -400,7 +401,7 @@ async function init() {
   let lastIsland = want;
   world = createIsles({
     canvas: $('#world'), islands: isles, startId: want, getStamps: () => stamps,
-    onReady: () => document.body.classList.add('ready'),
+    onReady: () => { document.body.classList.add('ready'); window.kidsciTrack?.ready({ isle_id: want }); },
     onResident: openSoon,
     onHover: showTip,
     onLaunch: (def) => {
@@ -409,6 +410,7 @@ async function init() {
       toast(`🚀 出發！<br><small>飛往${esc(def.name)}</small>`);
     },
     onArrive: (def) => {
+      window.kidsciTrack?.isle(def);
       renderHud();
       if (!def) { clearTimeout(openTimer); guide.dismiss(); return; }
       lastIsland = def.id;
@@ -423,6 +425,7 @@ async function init() {
   saveStamps();
   renderHud();
   markVisit(want);
+  window.kidsciTrack?.isle(isleById.get(want).def);
   if (ch && byCode.has(ch)) setTimeout(() => meet(ch), 800);
   else introduceIsland(isleById.get(want).def);
   resetIdle();
@@ -431,5 +434,6 @@ async function init() {
 
 init().catch((err) => {
   console.error(err);
+  window.kidsciTrack?.event('app_error', { error: String(err?.message || err).slice(0, 100) });
   $('#loading-text').innerHTML = '載入失敗了，可能是網路不穩。<br><button class="btn" type="button" onclick="location.reload()">重新整理</button>';
 });

@@ -43,6 +43,7 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
   async function openChannel(code) {
     const e = byCode.get(code);
     if (!e) return;
+    window.kidsciTrack?.episode(e);
     const mine = ++openSeq;
     stopTalk();
     $('#channel .embed iframe')?.remove();
@@ -346,6 +347,7 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
     stopTalk();
     $('#channel .embed')?.remove(); // 關掉卡片：播放器一起拿掉，聲音才會停
     $('#channel .anim-box')?.remove();
+    window.kidsciTrack?.closeEpisode();
     const params = new URLSearchParams(location.search);
     params.delete('ch');
     history.replaceState(null, '', params.toString() ? `?${params}` : location.pathname);

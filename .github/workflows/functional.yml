@@ -39,6 +39,7 @@ jobs:
           QA_REPORT: ${{ runner.temp }}/full-site.json
         run: |
           node tests/island-navigation.browser.cjs
+          node tests/analytics.browser.cjs
           node tests/resilience.browser.cjs
           node tests/gestures.browser.cjs
           node tests/other-views.browser.cjs
