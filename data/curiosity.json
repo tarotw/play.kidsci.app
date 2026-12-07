@@ -1,14 +1,23 @@
 {
- "generated": "2026-12-06T04:17:59Z",
+ "generated": "2026-12-07T01:21:56Z",
  "show": {
   "name": "科學好好聽：好奇號・宇宙大冒險",
   "apple": "https://podcasts.apple.com/tw/podcast/%E7%A7%91%E5%AD%B8%E5%A5%BD%E5%A5%BD%E8%81%BD-%E5%A5%BD%E5%A5%87%E8%99%9F-%E5%AE%87%E5%AE%99%E5%A4%A7%E5%86%92%E9%9A%AA/id6829081115",
   "feed": "https://feed.firstory.me/rss/user/cmvvmudw302dy01z7eo8vai9j",
   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/05/f5/7f/05f57fd1-5cb3-338a-88ab-f4b2af9904bb/mza_11012699215981608276.jpg/600x600bb.jpg",
-  "total": 21,
+  "total": 22,
   "spotify": "https://open.spotify.com/show/2DX3Emz7cUofgW5kjZN5mc"
  },
  "apple": [
+  {
+   "title": "〈第十集｜恐龍探險系列｜恐龍育嬰中心：土堆底下有蛋！慈母龍的築巢地和坐在蛋上的恐龍〉",
+   "url": "https://podcasts.apple.com/tw/podcast/%E7%AC%AC%E5%8D%81%E9%9B%86-%E6%81%90%E9%BE%8D%E6%8E%A2%E9%9A%AA%E7%B3%BB%E5%88%97-%E6%81%90%E9%BE%8D%E8%82%B2%E5%AC%B0%E4%B8%AD%E5%BF%83-%E5%9C%9F%E5%A0%86%E5%BA%95%E4%B8%8B%E6%9C%89%E8%9B%8B-%E6%85%88%E6%AF%8D%E9%BE%8D%E7%9A%84%E7%AF%89%E5%B7%A2%E5%9C%B0%E5%92%8C%E5%9D%90%E5%9C%A8%E8%9B%8B%E4%B8%8A%E7%9A%84%E6%81%90%E9%BE%8D/id6829081115?i=1000806062891",
+   "guid": "cmxbbixgk05a901xq2tbb5klv",
+   "date": "2026-12-06T22:02:10Z",
+   "ms": 812000,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ae/1d/73/ae1d7311-8b49-062e-8962-d931ca1d56f8/mza_16833885713826927837.jpg/600x600bb.jpg",
+   "description": "好奇號・恐龍時光大冒險第十集！好奇號來到將近七千八百萬年前的美國蒙大拿，在「蛋山」附近找到一大片慈母龍的築巢地。慈母龍的名字意思是「好母親蜥蜴」，科學家認為牠會照顧剛孵出來的小恐龍。可是小博才走出艙門，就發現土堆底下埋著蛋！恐龍蛋要孵多久？科學家竟然是數小恐龍牙齒上一天一條的線算出來的。小恐龍在蛋裡會不會叫？接著還有可能是藍綠色的恐龍蛋、在蒙古坐在一窩蛋上的葬火龍，以及 2025 年發表、後腳有蹄的鴨嘴龍「木乃伊」。最後時間儀表跳出警告：下一站，本站有暴龍…… ==> https://play.kidsci.app"
+  },
   {
    "title": "〈第九集｜恐龍探險系列｜盔甲恐龍大遊行：沙暴來襲！伶盜龍的羽毛和打鬥中的恐龍〉",
    "url": "https://podcasts.apple.com/tw/podcast/%E7%AC%AC%E4%B9%9D%E9%9B%86-%E6%81%90%E9%BE%8D%E6%8E%A2%E9%9A%AA%E7%B3%BB%E5%88%97-%E7%9B%94%E7%94%B2%E6%81%90%E9%BE%8D%E5%A4%A7%E9%81%8A%E8%A1%8C-%E6%B2%99%E6%9A%B4%E4%BE%86%E8%A5%B2-%E4%BC%B6%E7%9B%9C%E9%BE%8D%E7%9A%84%E7%BE%BD%E6%AF%9B%E5%92%8C%E6%89%93%E9%AC%A5%E4%B8%AD%E7%9A%84%E6%81%90%E9%BE%8D/id6829081115?i=1000805387231",
@@ -191,6 +200,18 @@
   }
  ],
  "rss": [
+  {
+   "guid": "cmxbbixgk05a901xq2tbb5klv",
+   "title": "〈第十集｜恐龍探險系列｜恐龍育嬰中心：土堆底下有蛋！慈母龍的築巢地和坐在蛋上的恐龍〉",
+   "link": "https://open.firstory.fm/story/cmxbbixgk05a901xq2tbb5klv",
+   "pubDate": "Sun, 06 Dec 2026 22:02:10 GMT",
+   "audio": "https://m.cdn.firstory.me/track/cmvvmudw302dy01z7eo8vai9j/cmxbbixgk05a901xq2tbb5klv/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmvvmudw302dy01z7eo8vai9j%2Fcmxbbixgk05aa01xqhowng2qr.mp3?v=1796529938418",
+   "duration": 812,
+   "episodeType": "full",
+   "artwork": "https://image.firstory-cdn.me/Image/cmvvmudw302dy01z7eo8vai9j/yELyIpAeTIFThNwiImeTS.jpg",
+   "artworkIsEpisode": true,
+   "intro": "好奇號・恐龍時光大冒險第十集！好奇號來到將近七千八百萬年前的美國蒙大拿，在「蛋山」附近找到一大片慈母龍的築巢地。慈母龍的名字意思是「好母親蜥蜴」，科學家認為牠會照顧剛孵出來的小恐龍。可是小博才走出艙門，就發現土堆底下埋著蛋！恐龍蛋要孵多久？科學家竟然是數小恐龍牙齒上一天一條的線算出來的。小恐龍在蛋裡會不會叫？接著還有可能是藍綠色的恐龍蛋、在蒙古坐在一窩蛋上的葬火龍，以及 2025 年發表、後腳有蹄的鴨嘴龍「木乃伊」。最後時間儀表跳出警告：下一站，本站有暴龍……"
+  },
   {
    "guid": "cmx6yq1jz04o001veeeel7ceb",
    "title": "〈第九集｜恐龍探險系列｜盔甲恐龍大遊行：沙暴來襲！伶盜龍的羽毛和打鬥中的恐龍〉",
@@ -446,6 +467,14 @@
  ],
  "spotify": [
   {
+   "title": "〈第十集｜恐龍探險系列｜恐龍育嬰中心：土堆底下有蛋！慈母龍的築巢地和坐在蛋上的恐龍〉",
+   "url": "https://open.spotify.com/episode/4Cz7eOMHfEcLPJiDd40jYO",
+   "date": "2026-12-06",
+   "ms": 812643,
+   "description": "好奇號・恐龍時光大冒險第十集！好奇號來到將近七千八百萬年前的美國蒙大拿，在「蛋山」附近找到一大片慈母龍的築巢地。慈母龍的名字意思是「好母親蜥蜴」，科學家認為牠會照顧剛孵出來的小恐龍。可是小博才走出艙門，就發現土堆底下埋著蛋！恐龍蛋要孵多久？科學家竟然是數小恐龍牙齒上一天一條的線算出來的。小恐龍在蛋裡會不會叫？接著還有可能是藍綠色的恐龍蛋、在蒙古坐在一窩蛋上的葬火龍，以及 2025 年發表、後腳有蹄的鴨嘴龍「木乃伊」。最後時間儀表跳出警告：下一站，本站有暴龍…… ==> https://play.kidsci.app",
+   "artwork": "https://i.scdn.co/image/ab6765630000ba8a660f8b5d325fd52b45261d08"
+  },
+  {
    "title": "〈第九集｜恐龍探險系列｜盔甲恐龍大遊行：沙暴來襲！伶盜龍的羽毛和打鬥中的恐龍〉",
    "url": "https://open.spotify.com/episode/0BCGgrjhY380dzB1kYQTwT",
    "date": "2026-12-03",
@@ -615,10 +644,10 @@
   }
  ],
  "log": [
-  "好奇號 Apple Lookup：科學好好聽：好奇號・宇宙大冒險，共 21 集，拿到 20 集；RSS https://feed.firstory.me/rss/user/cmvvmudw302dy01z7eo8vai9j",
+  "好奇號 Apple Lookup：科學好好聽：好奇號・宇宙大冒險，共 22 集，拿到 21 集；RSS https://feed.firstory.me/rss/user/cmvvmudw302dy01z7eo8vai9j",
   "好奇號 Apple 另一個編號 6829127315：None，共 None 集，拿到 0 集；RSS None",
   "好奇號 Apple 網頁 API 失敗：HTTP Error 404: Not Found",
-  "好奇號 RSS：21 集",
-  "好奇號 Spotify：節目 2DX3Emz7cUofgW5kjZN5mc，21 集"
+  "好奇號 RSS：22 集",
+  "好奇號 Spotify：節目 2DX3Emz7cUofgW5kjZN5mc，22 集"
  ]
 }

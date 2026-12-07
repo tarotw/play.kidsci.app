@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:17:53Z",
+ "generated": "2026-12-07T01:21:47Z",
  "shows": {
   "curiosity": {
    "name": "科學好好聽：好奇號・宇宙大冒險",
@@ -4481,6 +4481,38 @@
    "artworkLocal": "assets/episode-covers/30a00c96d58d315ee6d0.jpg"
   },
   {
+   "code": "260",
+   "title": "繁星鯊奇遇記：海洋溫柔巨人的超能力與星空密碼",
+   "home": "l03",
+   "zone": "海洋與深海",
+   "also": [],
+   "state": "subscriber",
+   "listen": {
+    "apple": "https://podcasts.apple.com/tw/podcast/%E7%B9%81%E6%98%9F%E9%AF%8A%E5%A5%87%E9%81%87%E8%A8%98-%E6%B5%B7%E6%B4%8B%E6%BA%AB%E6%9F%94%E5%B7%A8%E4%BA%BA%E7%9A%84%E8%B6%85%E8%83%BD%E5%8A%9B%E8%88%87%E6%98%9F%E7%A9%BA%E5%AF%86%E7%A2%BC-ep-260/id1812447277?i=1000805945134",
+    "spotify": "https://open.spotify.com/episode/6xQckmEKXSEt3Y1tuKgbsc",
+    "pubDate": "2026-12-06T22:00:00Z"
+   },
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/15/84/fa/1584fa93-a8ca-69fc-db63-41f231935ea1/dbe0a1bb-845b-4909-924c-250be751e216.jpg/600x600bb.jpg",
+   "intro": "鯨鯊就像一輛能在海裡游泳的雙層巴士，雖然叫「鯊」，卻性格溫柔只吃小蟲小蝦！牠們不只身上長滿像星空一樣神秘又獨一無二的密碼斑紋，竟然還有金剛狼般斬不斷的超強療癒再生能力！快來和我們一起潛入深海，揭開這位溫柔巨人的神秘面紗！",
+   "labs": [
+    {
+     "id": "B12",
+     "title": "鯨鯊的大嘴和星空密碼",
+     "question": "世界上最大的魚怎麼吃東西？科學家又怎麼認出每一隻？張開大嘴濾海水，再用斑點破解牠的星空密碼！",
+     "url": "https://lab.kidsci.app/filter/",
+     "game": true
+    },
+    {
+     "id": "H08",
+     "title": "鯨鯊偵探：牠是誰？游去哪？",
+     "question": "潛下水，在鯨鯊游走前拍下牠左邊鰓後面的「身分證」斑點，轉一轉對上資料庫，認出牠是誰；再把牠出現過的地方連起來，看牠游了多遠！",
+     "url": "https://lab.kidsci.app/spotid/",
+     "game": true
+    }
+   ],
+   "artworkLocal": "assets/episode-covers/b766b67808aae60c81ff.jpg"
+  },
+  {
    "code": "50",
    "title": "【科技神話】飛行黃金：B-2 幽靈轟炸機的神祕傳說",
    "home": "l04",
@@ -5806,6 +5838,26 @@
    "show": "curiosity",
    "series": "恐龍探險系列",
    "artworkLocal": "assets/episode-covers/7fdc21a82781f8d71f73.jpg"
+  },
+  {
+   "code": "hd10",
+   "title": "恐龍育嬰中心：土堆底下有蛋！慈母龍的築巢地和坐在蛋上的恐龍",
+   "home": "era:life",
+   "zone": null,
+   "also": [],
+   "state": "public",
+   "listen": {
+    "apple": "https://podcasts.apple.com/tw/podcast/%E7%AC%AC%E5%8D%81%E9%9B%86-%E6%81%90%E9%BE%8D%E6%8E%A2%E9%9A%AA%E7%B3%BB%E5%88%97-%E6%81%90%E9%BE%8D%E8%82%B2%E5%AC%B0%E4%B8%AD%E5%BF%83-%E5%9C%9F%E5%A0%86%E5%BA%95%E4%B8%8B%E6%9C%89%E8%9B%8B-%E6%85%88%E6%AF%8D%E9%BE%8D%E7%9A%84%E7%AF%89%E5%B7%A2%E5%9C%B0%E5%92%8C%E5%9D%90%E5%9C%A8%E8%9B%8B%E4%B8%8A%E7%9A%84%E6%81%90%E9%BE%8D/id6829081115?i=1000806062891",
+    "spotify": "https://open.spotify.com/episode/4Cz7eOMHfEcLPJiDd40jYO",
+    "duration": 812,
+    "pubDate": "Sun, 06 Dec 2026 22:02:10 GMT"
+   },
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ae/1d/73/ae1d7311-8b49-062e-8962-d931ca1d56f8/mza_16833885713826927837.jpg/600x600bb.jpg",
+   "intro": "好奇號・恐龍時光大冒險第十集！好奇號來到將近七千八百萬年前的美國蒙大拿，在「蛋山」附近找到一大片慈母龍的築巢地。慈母龍的名字意思是「好母親蜥蜴」，科學家認為牠會照顧剛孵出來的小恐龍。可是小博才走出艙門，就發現土堆底下埋著蛋！恐龍蛋要孵多久？科學家竟然是數小恐龍牙齒上一天一條的線算出來的。小恐龍在蛋裡會不會叫？接著還有可能是藍綠色的恐龍蛋、在蒙古坐在一窩蛋上的葬火龍，以及 2025 年發表、後腳有蹄的鴨嘴龍「木乃伊」。最後時間儀表跳出警告：下一站，本站有暴龍……",
+   "labs": [],
+   "show": "curiosity",
+   "series": "恐龍探險系列",
+   "artworkLocal": "assets/episode-covers/df1328ed0acbcd8f374f.jpg"
   },
   {
    "code": "hs1",

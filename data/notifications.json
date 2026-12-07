@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "ep:hd10",
+   "type": "ep",
+   "at": "2026-12-06T22:02:10Z",
+   "code": "hd10",
+   "isle": "dino",
+   "title": "恐龍育嬰中心：土堆底下有蛋！慈母龍的築巢地和坐在蛋上的恐龍",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/df1328ed0acbcd8f374f.jpg"
+  },
+  {
+   "id": "ep:260",
+   "type": "ep",
+   "at": "2026-12-06T22:00:00Z",
+   "code": "260",
+   "isle": "ocean",
+   "title": "繁星鯊奇遇記：海洋溫柔巨人的超能力與星空密碼",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/b766b67808aae60c81ff.jpg"
+  },
+  {
    "id": "games:2026-12-05:14",
    "type": "game",
    "at": "2026-12-05T13:00:38Z",
@@ -575,13 +597,13 @@
     {
      "slug": "filter",
      "title": "鯨鯊的大嘴和星空密碼",
-     "code": null,
+     "code": "260",
      "url": "https://lab.kidsci.app/filter/"
     },
     {
      "slug": "spotid",
      "title": "鯨鯊偵探：牠是誰？游去哪？",
-     "code": null,
+     "code": "260",
      "url": "https://lab.kidsci.app/spotid/"
     },
     {
@@ -1300,17 +1322,6 @@
    "state": "public",
    "show": null,
    "img": "assets/episode-covers/d7362c2e61573fcac319.jpg"
-  },
-  {
-   "id": "ep:251",
-   "type": "ep",
-   "at": "2026-10-07T22:00:00Z",
-   "code": "251",
-   "isle": "savanna",
-   "title": "陸地重裝坦克：犀牛的史前傳說與科技救援行動",
-   "state": "subscriber",
-   "show": null,
-   "img": "assets/episode-covers/e7397e93cc32ec145bbf.jpg"
   }
  ]
 }
