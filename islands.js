@@ -384,11 +384,6 @@ async function init() {
     openEpisode: (code) => { guide.dismiss(); channels.openChannel(code); },
     goIsle: (id) => { if (world?.current()?.id === id) introduceIsland(isleById.get(id).def); else if (world) go(id); },
   });
-  if (!webglOk()) {
-    window.kidsciTrack?.event('webgl_unsupported', {});
-    $('#loading-text').innerHTML = '這台裝置沒辦法顯示 3D 的宇宙島。<br><a class="btn" href="knob.html?gl=0">改用平面的萬物地圖</a>';
-    return;
-  }
   // 分享連結：?ch=代碼 從那一集住的島出發；?isle=島 從那座島出發
   const params = new URLSearchParams(location.search);
   const ch = params.get('ch');
@@ -397,6 +392,18 @@ async function init() {
   const lv = params.get('lv');
   const lvIsle = lv && isles.map((x) => ({ x, n: x.eps.filter((e) => e.home === lv || e.home.startsWith(`${lv}:`)).length })).sort((a, b) => b.n - a.n).find((y) => y.n)?.x;
   const want = chIsle?.def.id || (isleById.has(params.get('isle')) ? params.get('isle') : lvIsle?.def.id || startId);
+  // ?ch= 的連結（廣告、分享）：資料一到就先打開故事卡，3D 宇宙島在後面慢慢載入。
+  // 3D 在手機上要 10 秒以上，FB 廣告進來的人大多等不到；故事卡不用 3D，馬上就能按播放。
+  const early = Boolean(ch && byCode.has(ch));
+  if (early) {
+    window.kidsciTrack?.isle(isleById.get(want).def);
+    channels.openChannel(ch);
+  }
+  if (!webglOk()) {
+    window.kidsciTrack?.event('webgl_unsupported', {});
+    $('#loading-text').innerHTML = '這台裝置沒辦法顯示 3D 的宇宙島。<br><a class="btn" href="knob.html?gl=0">改用平面的萬物地圖</a>';
+    return;
+  }
   const { createIsles } = await import('./isles3d.js');
   let lastIsland = want;
   world = createIsles({
@@ -425,8 +432,9 @@ async function init() {
   saveStamps();
   renderHud();
   markVisit(want);
-  window.kidsciTrack?.isle(isleById.get(want).def);
-  if (ch && byCode.has(ch)) setTimeout(() => meet(ch), 800);
+  if (!early) window.kidsciTrack?.isle(isleById.get(want).def);
+  // 故事卡已經先開了：3D 好了只讓居民跳一下；孩子先關掉卡片的話，就照平常介紹這座島
+  if (early && $('#channel').open) setTimeout(() => world.greet(ch), 800);
   else introduceIsland(isleById.get(want).def);
   resetIdle();
   if (/[?&]debug\b/.test(location.search) || navigator.webdriver) window.__isles = { world, isles, stamps: () => stamps };

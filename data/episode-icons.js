@@ -882,6 +882,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "icon": "🦫",
     "subject": "河狸（會蓋水壩的齧齒動物）"
   },
+  "260": {
+    "title": "繁星鯊奇遇記：海洋溫柔巨人的超能力與星空密碼",
+    "contentKey": "110:e17d2d0a",
+    "icon": "🦈",
+    "subject": "鯨鯊（世界上最大的魚）"
+  },
   "c10": {
     "title": "懸掛在 508 公尺高的極限科學：艾力克斯攀登台北 101 的技術真相",
     "contentKey": "84:bd2a64cf",
@@ -1337,6 +1343,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "contentKey": "239:5f46e046",
     "icon": "🦖",
     "subject": "三角龍、結節龍與伶盜龍等白堊紀晚期恐龍（「打鬥中的恐龍」化石）"
+  },
+  "hd10": {
+    "title": "恐龍育嬰中心：土堆底下有蛋！慈母龍的築巢地和坐在蛋上的恐龍",
+    "contentKey": "232:c4fbd957",
+    "icon": "🦕",
+    "subject": "慈母龍的築巢地與恐龍蛋（白堊紀晚期）"
   },
   "hs1": {
     "title": "好奇號發射！從太空看我們的藍色彈珠——地球",

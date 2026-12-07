@@ -40,6 +40,7 @@ jobs:
         run: |
           node tests/island-navigation.browser.cjs
           node tests/analytics.browser.cjs
+          node tests/deep-link.browser.cjs
           node tests/resilience.browser.cjs
           node tests/gestures.browser.cjs
           node tests/other-views.browser.cjs
