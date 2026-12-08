@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "games:2026-12-08:4",
+   "type": "game",
+   "at": "2026-12-08T07:54:33Z",
+   "code": "250",
+   "title": "魟魚貼著海床飛",
+   "ep": "揭開海洋幽靈的面紗",
+   "url": "https://lab.kidsci.app/rayfin/",
+   "img": "https://lab.kidsci.app/rayfin/og.jpg",
+   "more": [
+    {
+     "slug": "rayfin",
+     "title": "魟魚貼著海床飛",
+     "code": "250",
+     "url": "https://lab.kidsci.app/rayfin/"
+    },
+    {
+     "slug": "seapadd",
+     "title": "海蛇獵殺聯盟",
+     "code": "257",
+     "url": "https://lab.kidsci.app/seapadd/"
+    },
+    {
+     "slug": "diveoxy",
+     "title": "獨角鯨的長牙與深潛",
+     "code": "199",
+     "url": "https://lab.kidsci.app/diveoxy/"
+    },
+    {
+     "slug": "sunwarm",
+     "title": "翻車魚的深潛與曬太陽",
+     "code": "c20",
+     "url": "https://lab.kidsci.app/sunwarm/"
+    }
+   ]
+  },
+  {
    "id": "ep:hd10",
    "type": "ep",
    "at": "2026-12-06T22:02:10Z",
