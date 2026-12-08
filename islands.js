@@ -45,6 +45,7 @@ function toast(html) {
 
 // ---------- 每一集住哪一座島 ----------
 const LATEST_PICKS = 20; // 好好聽島上的「最新推薦」幾集
+const FB_DEFAULT_CH = 'hd1'; // 從 FB 來、沒指定集數時先打開哪一集（坐火箭廣告的到達頁）
 function assign(defs, episodes) {
   // "l03:雨林" 是 l03 的雨林區；"l01"、"era:life"、"lane:force"、"studio" 是整個 home
   const match = (src, e) => {
@@ -386,7 +387,11 @@ async function init() {
   });
   // 分享連結：?ch=代碼 從那一集住的島出發；?isle=島 從那座島出發
   const params = new URLSearchParams(location.search);
-  const ch = params.get('ch');
+  // FB 貼文內文裡的連結帶不了參數（投放中的廣告貼文 Meta 不讓改），點進來只多一個 fbclid。
+  // 從 FB 來、又沒指定集數／島的人，先打開恐龍第 1 集（免費、有實驗遊戲），跟廣告按鈕的 ?ch=hd1 一樣。
+  // 想帶到別集，FB 貼文的連結自己加 ?ch=代碼。
+  const fbBare = params.has('fbclid') && !params.get('ch') && !params.get('isle') && !params.get('lv');
+  const ch = params.get('ch') || (fbBare ? FB_DEFAULT_CH : null);
   const chIsle = ch && isles.find((x) => x.eps.some((e) => e.code === ch && !e.pick)); // 從牠住的島出發，不是母島的推薦
   // 舊版的 ?lv=大主題（例如 l07 太陽系）：去住最多那個主題的島
   const lv = params.get('lv');

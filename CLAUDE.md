@@ -80,6 +80,7 @@
 - GA 後台已關掉加強型評估的「依據瀏覽器記錄事件變更網頁」：網址參數變化（`?isle=`、`?ch=`）不會再自動算一次瀏覽。
 - 事件：`episode_open`、`listen_click`（platform: apple/spotify/youtube）、`podcast_embed_open`、`podcast_embed_play`（點進內嵌播放器）、`lab_open`、`lab_engaged`、`lab_interact`、`video_play`、`captain_talk`、`share`、`favorite_add/remove`、`notification_panel_open/click`、`open_app`（靜態頁回 3D）、`app_ready`（load_ms）、`webgl_unsupported`、`app_error`。參數：`episode_code`、`isle_id`、`placement`、`platform`、`access`（free/vip）、`show`、`lab_slug`。
 - **`?ch=` 的連結先開故事卡**（2026-12-07）：`islands.js` 在資料載入後、3D（`isles3d.js`）載入前就打開故事卡。手機上 3D 要 10 秒以上，FB 廣告的訪客 75% 不到 10 秒就離開。3D 好了只讓居民跳一下；孩子先關掉卡片就照平常介紹島。不要改回等 3D 好才開，`tests/deep-link.browser.cjs` 會擋。廣告的到達網址用 `?ch=代碼` 或 `/ep/代碼/`。
+- **從 FB 來、沒指定集數的連結也開 hd1**（2026-12-08）：網址只有 `fbclid`、沒有 `ch`／`isle`／`lv` 時，`islands.js` 當成 `?ch=hd1`（`FB_DEFAULT_CH`）。原因：坐火箭廣告貼文內文的連結是純 `https://play.kidsci.app`，投放中的廣告貼文 Meta 不讓改。代價：粉專其他貼文放首頁連結，也會先開恐龍第 1 集；要帶到別集就在連結加 `?ch=代碼`。
 - **新按鈕沿用現有的 data- 屬性**（`data-lab`、`data-video`、`data-share`、`data-fav`、`data-ear`、`data-podcast`、`data-talk`）就會自動被記錄；連到 Apple／Spotify／YouTube／lab 的一般連結也會。新種類的動作在 `analytics.js` 的點擊監聽加一行，並在 `tests/analytics.browser.cjs` 加檢查。
 
 ## 其他常用

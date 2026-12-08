@@ -35,5 +35,20 @@ const SLOW=6000;
  await p.waitForTimeout(1500);
  assert.equal(await p.evaluate(()=>document.querySelector('#channel').open),false,'closed card is not reopened');
  console.log('PASS: closing the early card before 3D is ready keeps it closed.');
+
+ // FB 貼文內文的連結只帶 fbclid：先開恐龍第 1 集；有指定集數或島就照指定的；一般首頁不開卡片
+ await p.goto(base+'/?fbclid=IwTEST123');
+ await p.waitForSelector('#channel[open]',{timeout:SLOW-1000});
+ assert.match(await p.locator('#ch-title').innerText(),/化石偵探營/);
+ await p.goto(base+'/?fbclid=IwTEST123&ch=hd4');
+ await p.waitForSelector('#channel[open]',{timeout:SLOW-1000});
+ assert.match(await p.locator('#ch-title').innerText(),/劍龍/);
+ for(const q of ['/?fbclid=IwTEST123&isle=ocean','/']){
+  await p.goto(base+q);
+  await p.waitForFunction(()=>document.body.classList.contains('ready'));
+  await p.waitForTimeout(800);
+  assert.equal(await p.evaluate(()=>document.querySelector('#channel').open),false,`${q} should not open a story card`);
+ }
+ console.log('PASS: bare FB links (fbclid only) open hd1; ?ch= and ?isle= still win; the plain homepage opens no card.');
  assert.deepEqual(errors,[]);
 }finally{await b.close();}})().catch((e)=>{console.error(e);process.exit(1);});
