@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "ep:128",
+   "type": "ep",
+   "at": "2026-12-08T22:02:12Z",
+   "code": "128",
+   "isle": "volcano",
+   "title": "地球大拼圖：板塊互進、告別與擦肩而過",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/b03c1ad62ad34a3e70db.jpg"
+  },
+  {
    "id": "games:2026-12-08:4",
    "type": "game",
    "at": "2026-12-08T07:54:33Z",
@@ -651,7 +662,7 @@
     {
      "slug": "plates",
      "title": "推一推板塊，山就長出來",
-     "code": "hs1",
+     "code": "128",
      "url": "https://lab.kidsci.app/plates/"
     },
     {

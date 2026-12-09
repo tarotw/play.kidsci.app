@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T08:35:38Z",
+ "generated": "2026-12-09T02:47:51Z",
  "shows": {
   "curiosity": {
    "name": "科學好好聽：好奇號・宇宙大冒險",
@@ -2311,6 +2311,32 @@
     }
    ],
    "artworkLocal": "assets/episode-covers/203d9abc429559c0fba8.jpg"
+  },
+  {
+   "code": "128",
+   "title": "地球大拼圖：板塊互進、告別與擦肩而過",
+   "home": "l05",
+   "zone": "地心與板塊",
+   "also": [],
+   "state": "public",
+   "listen": {
+    "apple": "https://podcasts.apple.com/tw/podcast/%E5%9C%B0%E7%90%83%E6%9D%BF%E5%A1%8A%E7%B3%BB%E5%88%97-%E4%B8%8A-%E5%9C%B0%E7%90%83%E5%A4%A7%E6%8B%BC%E5%9C%96-%E6%9D%BF%E5%A1%8A%E7%9A%84%E4%B8%89%E7%A8%AE%E7%A2%B0%E6%92%9E%E9%81%8A%E6%88%B2-ep-128/id1812447277?i=1000806454612",
+    "spotify": "https://open.spotify.com/episode/3A1RvLHf7rHNsnkv3QNpGZ",
+    "duration": 913,
+    "pubDate": "2026-12-08T22:02:12Z"
+   },
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0b/af/b4/0bafb421-23cb-ebcd-d0c6-4058f2a0d346/mza_10014438548318069436.jpg/600x600bb.jpg",
+   "intro": "你腳下的土地竟然在偷偷移動？而且速度跟你的指甲長大一樣慢？原來地球表面是由好多片巨大的「板塊」組成的。當這些拼圖互相推擠、分開或是擦肩而過時，就會發生神奇的大事！快跟著我們一起來看看地球是怎麼玩這場「板塊大冒險」的！",
+   "labs": [
+    {
+     "id": "J02",
+     "title": "推一推板塊，山就長出來",
+     "question": "地球表面是一塊塊會動的大拼圖。把兩塊板塊推擠、拉開、擦肩而過，看看會長出高山、火山、海溝還是大裂谷！",
+     "url": "https://lab.kidsci.app/plates/",
+     "game": true
+    }
+   ],
+   "artworkLocal": "assets/episode-covers/b03c1ad62ad34a3e70db.jpg"
   },
   {
    "code": "150",
