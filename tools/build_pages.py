@@ -148,7 +148,7 @@ def page(*, title: str, desc: str, url: str, image: str, image_alt: str, ld: lis
 <header><a href="/" aria-label="科學好好聽-宇宙島首頁"><img src="/assets/logo-banner.png" alt="科學好好聽" width="210" height="84"></a>
 <span class="hbtns">{fav_btn}<button class="btn alt" type="button" data-share="{url}">🔗 分享</button> <a class="btn alt" href="/">🚀 打開宇宙島</a></span></header>
 {body}
-<footer>《科學好好聽》是給 4 到 12 歲孩子聽的科普 Podcast。在 <a href="https://podcasts.apple.com/tw/podcast/id1812447277">Apple Podcasts</a>、<a href="https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv">Spotify</a> 都能收聽。<br><a href="/">科學好好聽-宇宙島</a>：每一集故事都是住在浮空島上的小居民。聽完到 <a href="https://lab.kidsci.app/">科學好好聽 實驗遊戲</a> 動手玩科學。</footer>
+<footer>《科學好好聽》是給 4 到 12 歲孩子聽的科普 Podcast。前往 <a href="https://xn--5usa33m461dd8g.app/">科學好好聽官網（科普伴讀）</a>，或在 <a href="https://podcasts.apple.com/tw/podcast/id1812447277">Apple Podcasts</a>、<a href="https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv">Spotify</a> 收聽。<br><a href="/">科學好好聽-宇宙島</a>：每一集故事都是住在浮空島上的小居民。聽完到 <a href="https://lab.kidsci.app/">科學好好聽 實驗遊戲</a> 動手玩科學。</footer>
 </div>
 <script>
 // 分享：手機打開系統分享選單（LINE、Facebook……），電腦複製網址；分享的是這一頁的正式網址
@@ -209,7 +209,7 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
 
     def video_grid(eps: list[dict]) -> str:
         return '<ul class="videos">' + "".join(
-            f'<li><a href="/ep/{e["code"]}/"><img src="/{esc(v["thumb"])}" alt="" width="320" height="180" loading="lazy"><span>{esc(v["title"])}</span></a></li>'
+            f'<li><a href="/ep/{e["code"]}/"><img src="/{esc(v["thumb"])}" alt="{esc(v["title"])}" width="320" height="180" loading="lazy"><span>{esc(v["title"])}</span></a></li>'
             for e in eps for v in e["videos"] if v.get("thumb")) + "</ul>"
 
     def video_ld(v: dict, title: str) -> dict:
@@ -269,7 +269,20 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
 <div class="buttons"><a class="btn go" href="/#ch={code}">到宇宙島看這一集</a></div></section>
 {more}
 </main>"""
-            desc = f"{intro[:110]}{'…' if len(intro) > 110 else ''}" if intro else f"《{name}》兒童科普 Podcast：{title}"
+            if intro:
+                if len(intro) <= 145:
+                    desc = intro
+                else:
+                    cut = intro[:145]
+                    for sep in ("。", "！", "？"):
+                        pos = cut.rfind(sep)
+                        if pos >= 70:
+                            desc = cut[:pos + 1]
+                            break
+                    else:
+                        desc = cut.rstrip("，、；： ") + "…"
+            else:
+                desc = f"《{name}》兒童科普 Podcast：{title}"
             ep_ld = {"@context": "https://schema.org", "@type": "PodcastEpisode", "@id": url + "#episode", "url": url, "name": title,
                      "description": intro, "inLanguage": "zh-TW", "image": site + cover.lstrip("/"), "partOfSeries": curiosity_series if from_curiosity else series,
                      "isAccessibleForFree": not vip, "sameAs": [listen[k] for k in ("apple", "spotify") if listen.get(k)]}
