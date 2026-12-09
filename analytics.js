@@ -8,10 +8,52 @@
 // - 事件與參數的說明在 README.md 的「Google Analytics」。只記操作，不記任何個人資料。
 (function () {
   var ID = 'G-TCSFN9XXEL';
+  var PIXEL_ID = '1913391600020209';
   var LAB = 'https://lab.kidsci.app';
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
   window.gtag = window.gtag || gtag;
+
+  // Meta Pixel（科學好好聽 網站 Pixel，不收個資，只送匿名收聽／實驗轉換事件）
+  (function (f, b, e, v, n, t, s) {
+    if (f.fbq) return;
+    n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+    if (!f._fbq) f._fbq = n;
+    n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+    t = b.createElement(e); t.async = true; t.src = v;
+    s = b.getElementsByTagName(e)[0];
+    if (s && s.parentNode) s.parentNode.insertBefore(t, s); else b.head.appendChild(t);
+  })(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+  try {
+    window.fbq('init', PIXEL_ID);
+    window.fbq('track', 'PageView');
+  } catch (e) {}
+
+  function fbSend(name, p) {
+    if (typeof window.fbq !== 'function') return;
+    try {
+      if (name === 'listen_click' || name === 'podcast_embed_play') {
+        window.fbq('trackCustom', 'ListenPlay', {
+          source_event: name,
+          platform: p.platform || 'apple_embed',
+          episode_code: p.episode_code || '',
+          placement: p.placement || '',
+        });
+      } else if (name === 'lab_open') {
+        window.fbq('trackCustom', 'LabOpen', {
+          lab_slug: p.lab_slug || '',
+          episode_code: p.episode_code || '',
+          placement: p.placement || '',
+        });
+      } else if (name === 'episode_open') {
+        window.fbq('track', 'ViewContent', {
+          content_type: 'podcast_episode',
+          content_ids: p.episode_code ? [p.episode_code] : [],
+          content_category: p.isle_id || '',
+        });
+      }
+    } catch (e) {}
+  }
 
   var path = location.pathname;
   var group = /^\/ep\//.test(path) ? 'ep_page' : /^\/isle\//.test(path) ? 'isle_page'
@@ -27,6 +69,7 @@
     if (state.isle) p.isle_id = state.isle;
     for (var k in params) if (params[k] !== undefined && params[k] !== '') p[k] = params[k];
     gtag('event', name, p);
+    fbSend(name, p);
   }
 
   gtag('js', new Date());

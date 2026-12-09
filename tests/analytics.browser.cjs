@@ -5,7 +5,7 @@ const events=(p)=>p.evaluate(()=>window.dataLayer.filter((a)=>a[0]==='event').ma
 const find=async(p,name,pred=()=>true)=>{await p.waitForFunction(([n])=>window.dataLayer.some((a)=>a[0]==='event'&&a[1]===n),[name]);return (await events(p)).filter((e)=>e.name===name&&pred(e));};
 (async()=>{const b=await chromium.launch({...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{}),args:['--no-sandbox','--enable-unsafe-swiftshader']});try{
  const ctx=await b.newContext({...devices['Pixel 7'],deviceScaleFactor:1,reducedMotion:'reduce'});
- await ctx.route(/googletagmanager\.com|google-analytics\.com/,(r)=>r.fulfill({status:204,body:''}));
+ await ctx.route(/googletagmanager\.com|google-analytics\.com|connect\.facebook\.net|facebook\.com\/tr/,(r)=>r.fulfill({status:204,body:''}));
  await ctx.addInitScript(()=>{speechSynthesis.getVoices=()=>[];});
  const p=await ctx.newPage();p.setDefaultTimeout(60000);const errors=[];p.on('pageerror',(e)=>errors.push(String(e)));
 
