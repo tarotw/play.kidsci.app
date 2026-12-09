@@ -25,7 +25,7 @@ function addStamp(kind, code) {
   stamps[kind].push(code);
   saveStamps();
   world?.refreshMarks();
-  renderHud();
+  renderHud({ syncUrl: false });
   if (kind === 'seen') return;
   toast(`${kind === 'ear' ? '👂 耳朵章' : '✋ 小手章'} +1<br><small>${esc(byCode.get(code)?.title || '')}</small>`);
   world?.sound.chime();
@@ -91,7 +91,7 @@ function renderResidentEntrance(island) {
   $('#residents-btn').setAttribute('aria-label', `看看${island.def.name}的 ${island.eps.length} 位居民`);
 }
 
-function renderHud() {
+function renderHud({ syncUrl = true } = {}) {
   const def = world?.current();
   $('#people-btn').disabled = false;
   if (!def) {
@@ -120,8 +120,10 @@ function renderHud() {
   if (!x.eps.length) $('#isle-meta').textContent = '宇宙島的母島 · 點科學隊長圖像聽玩法說明';
   $('#map-ico').textContent = '🗺️'; $('#map-txt').textContent = '全部的島';
   $('#map-btn').setAttribute('aria-label', '看全部的島');
-  const p = new URLSearchParams(location.search);
-  if (p.get('isle') !== def.id) { p.set('isle', def.id); history.replaceState(null, '', `?${p}`); }
+  if (syncUrl) {
+    const p = new URLSearchParams(location.search);
+    if (p.get('isle') !== def.id) { p.set('isle', def.id); history.replaceState(null, '', `?${p}`); }
+  }
 }
 
 // ---------- 火箭站：選一座島 ----------
@@ -435,7 +437,7 @@ async function init() {
   placeLabels();
   bind();
   saveStamps();
-  renderHud();
+  renderHud({ syncUrl: params.has('isle') || want !== startId });
   markVisit(want);
   if (!early) window.kidsciTrack?.isle(isleById.get(want).def);
   // 故事卡已經先開了：3D 好了只讓居民跳一下；孩子先關掉卡片的話，就照平常介紹這座島

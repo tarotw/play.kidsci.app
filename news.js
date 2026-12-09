@@ -108,13 +108,14 @@ export function createNews({ news, feed, episodes, isles, dialog, button, openEp
   const isRead = (i) => read.has(i.id) || (i.type === 'ep' && getStamps().seen.includes(i.code));
   const badgeItems = () => visible().filter((i) => !seen.has(i.id) && !isRead(i));
   const baseTitle = document.title.replace(/^\(\d+\+?\) /, '');
+  const isCrawler = /bot|crawl|spider|slurp/i.test(navigator.userAgent || '');
   function paintBadge() {
     const n = badgeItems().length;
     const dot = button.querySelector('.news-dot');
     dot.hidden = !n;
     dot.textContent = n > 9 ? '9+' : n;
     button.setAttribute('aria-label', n ? `通知（${n} 則新的）` : '通知');
-    document.title = n ? `(${n > 9 ? '9+' : n}) ${baseTitle}` : baseTitle; // 像 Facebook：分頁標題也看得到
+    if (!isCrawler) document.title = n ? `(${n > 9 ? '9+' : n}) ${baseTitle}` : baseTitle; // 像 Facebook：分頁標題也看得到
   }
 
   // ---------- 一則通知長什麼樣子 ----------
