@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T07:27:32Z",
+ "generated": "2026-12-10T10:18:45Z",
  "spotifyChecked": true,
  "episodes": {
   "128": [
@@ -66,7 +66,7 @@
     "spotify": true
    }
   ],
-  "s65": [
+  "c65": [
    {
     "guid": "cmx0ekgam06hf01xk0epzhy7f",
     "title": "〈預告影片｜倒立吃飯的海邊小火山：藤壺的驚奇一生｜SP.65〉",
@@ -78,7 +78,7 @@
     "artwork": "https://image.firstory-cdn.me/Image/cmdpx4cs200ax01xldg5ta89p/Nx3VDN9cI4YX-JeVKHM1_.jpg",
     "artworkIsEpisode": true,
     "intro": "海邊石頭上成群像迷你火山的藤壺，牠一輩子把頭黏在石頭上倒立...",
-    "matchedBy": "code",
+    "matchedBy": "override",
     "labeledPublic": false,
     "trailerOnly": true,
     "apple": {
