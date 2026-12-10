@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "id": "games:2026-12-10:5",
+   "type": "game",
+   "at": "2026-12-10T07:27:45Z",
+   "code": "195",
+   "title": "撐過北極的冬天",
+   "ep": "哺乳動物（下）",
+   "url": "https://lab.kidsci.app/foxfur/",
+   "img": "https://lab.kidsci.app/foxfur/og.jpg",
+   "more": [
+    {
+     "slug": "foxfur",
+     "title": "撐過北極的冬天",
+     "code": "195",
+     "url": "https://lab.kidsci.app/foxfur/"
+    },
+    {
+     "slug": "scales",
+     "title": "穿山甲的長舌頭與鱗片盔甲",
+     "code": "197",
+     "url": "https://lab.kidsci.app/scales/"
+    },
+    {
+     "slug": "platbill",
+     "title": "鴨嘴獸：閉眼抓蝦",
+     "code": "196",
+     "url": "https://lab.kidsci.app/platbill/"
+    },
+    {
+     "slug": "forktong",
+     "title": "蛇舌雷達",
+     "code": "189",
+     "url": "https://lab.kidsci.app/forktong/"
+    },
+    {
+     "slug": "birdnav",
+     "title": "候鳥大遷徙",
+     "code": "219",
+     "url": "https://lab.kidsci.app/birdnav/"
+    }
+   ]
+  },
+  {
    "id": "ep:128",
    "type": "ep",
    "at": "2026-12-08T22:02:12Z",
@@ -604,13 +646,24 @@
    ]
   },
   {
+   "id": "ep:s65",
+   "type": "ep",
+   "at": "2026-11-29T22:02:01Z",
+   "code": "s65",
+   "isle": "volcano",
+   "title": "預告影片｜倒立吃飯的海邊小火山：藤壺的驚奇一生",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/6d7dc5e1670501532a69.jpg"
+  },
+  {
    "id": "ep:c65",
    "type": "ep",
    "at": "2026-11-29T22:00:00Z",
    "code": "c65",
    "isle": "ocean",
    "title": "倒立吃飯的海邊小火山：藤壺的驚奇一生",
-   "state": "subscriber",
+   "state": "public",
    "show": null,
    "img": "assets/episode-covers/6d7dc5e1670501532a69.jpg"
   },
