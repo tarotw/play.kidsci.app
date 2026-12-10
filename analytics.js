@@ -14,20 +14,23 @@
   function gtag() { window.dataLayer.push(arguments); }
   window.gtag = window.gtag || gtag;
 
-  // Meta Pixel（科學好好聽 網站 Pixel，不收個資，只送匿名收聽／實驗轉換事件）
-  (function (f, b, e, v, n, t, s) {
-    if (f.fbq) return;
-    n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
-    if (!f._fbq) f._fbq = n;
-    n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
-    t = b.createElement(e); t.async = true; t.src = v;
-    s = b.getElementsByTagName(e)[0];
-    if (s && s.parentNode) s.parentNode.insertBefore(t, s); else b.head.appendChild(t);
-  })(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
-  try {
-    window.fbq('init', PIXEL_ID);
-    window.fbq('track', 'PageView');
-  } catch (e) {}
+  // Meta Pixel（科學好好聽 網站 Pixel，不收個資，只送匿名收聽／實驗轉換事件；排除本機與 CI 測試）
+  var isLocalHost = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  if (!isLocalHost) {
+    (function (f, b, e, v, n, t, s) {
+      if (f.fbq) return;
+      n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+      if (!f._fbq) f._fbq = n;
+      n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+      t = b.createElement(e); t.async = true; t.src = v;
+      s = b.getElementsByTagName(e)[0];
+      if (s && s.parentNode) s.parentNode.insertBefore(t, s); else b.head.appendChild(t);
+    })(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+    try {
+      window.fbq('init', PIXEL_ID);
+      window.fbq('track', 'PageView');
+    } catch (e) {}
+  }
 
   function fbSend(name, p) {
     if (typeof window.fbq !== 'function') return;
