@@ -775,7 +775,7 @@
    "state": "public",
    "listen": {
     "apple": "https://podcasts.apple.com/tw/podcast/%E5%80%92%E7%AB%8B%E5%90%83%E9%A3%AF%E7%9A%84%E6%B5%B7%E9%82%8A%E5%B0%8F%E7%81%AB%E5%B1%B1-%E8%97%A4%E5%A3%BA%E7%9A%84%E9%A9%9A%E5%A5%87%E4%B8%80%E7%94%9F-vip-65/id1812447277?i=1000804677428",
-    "spotify": null,
+    "spotify": "https://open.spotify.com/episode/6GaxGfqFIhJOjrMXYZ4weR",
     "pubDate": "2026-11-29T22:00:00Z"
    },
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/f2/13/98/f213982b-e2a5-7388-07c5-fd64bc15a470/50afac20-9953-4cb5-8315-85413025eed7.jpg/600x600bb.jpg",
@@ -1072,11 +1072,11 @@
    "intro": "你相信現在高大威猛的馬，在 5500 萬年前竟然只有貓咪那麼大，而且腳上還有軟軟的肉墊嗎？為了在布滿「玻璃砂紙」的草原活下去，牠們不但把牙齒變成了自動鉛筆，還決定捨棄多餘的腳趾，練就了用「中指」奔跑的絕技！快來聽聽這場跨越千萬年的逆天改命大冒險吧！",
    "labs": [
     {
-     "id": "A05",
-     "title": "馬腳的配重實驗",
-     "question": "同樣重的配重，放在腳端會更難擺嗎？",
-     "url": "https://lab.kidsci.app/legmass/",
-     "game": false
+     "id": "A04",
+     "title": "中指狂奔：馬兒的彈簧腿",
+     "question": "5500 萬年前的始祖馬只有小狗那麼大，腳上還有肉墊；為什麼後來的馬只用一根中指跑步？把肌肉搬到腿上面、換成一根中指的蹄，抓準時機踩下去讓腳踝的彈簧把能量還給你，甩開掠食者！再坐上演化時光機：磨磨看高冠齒、比一比誰擺腿快，再幫複製小馬 Kurt 排出牠的故事。",
+     "url": "https://lab.kidsci.app/hoofspr/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/d10849f008df48c84596.jpg"
@@ -1099,10 +1099,10 @@
    "labs": [
     {
      "id": "A04",
-     "title": "馬腿的回收彈簧",
-     "question": "彈回來的能量，和一開始存的一樣多嗎？",
+     "title": "中指狂奔：馬兒的彈簧腿",
+     "question": "5500 萬年前的始祖馬只有小狗那麼大，腳上還有肉墊；為什麼後來的馬只用一根中指跑步？把肌肉搬到腿上面、換成一根中指的蹄，抓準時機踩下去讓腳踝的彈簧把能量還給你，甩開掠食者！再坐上演化時光機：磨磨看高冠齒、比一比誰擺腿快，再幫複製小馬 Kurt 排出牠的故事。",
      "url": "https://lab.kidsci.app/hoofspr/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/8141b507bf9c87679e5f.jpg"
@@ -1278,11 +1278,11 @@
    "intro": "蜘蛛竟然也會哺乳？世界上竟然有蛋白質含量是牛奶 4 倍的「超級蜘蛛奶」！微小的大蟻蛛不僅會假裝成螞蟻來保命，更會用不可思議的母愛照顧小寶寶。快來聽聽這場顛覆常識的蜘蛛奇遇記吧！",
    "labs": [
     {
-     "id": "G12",
-     "title": "蟻蛛餵奶？營養來源追蹤",
-     "question": "小蜘蛛的營養點，從哪裡來？",
-     "url": "https://lab.kidsci.app/milkpath/",
-     "game": false
+     "id": "G10",
+     "title": "蜘蛛媽媽",
+     "question": "狼蛛媽媽把卵囊黏在屁股後面帶著走，寶寶孵出來就爬到她背上；跑太快寶寶會掉下去！大蟻蛛媽媽更厲害，會做蛋白質是牛奶 4 倍的「蜘蛛奶」。當一次蜘蛛媽媽，把寶寶平安帶大吧！",
+     "url": "https://lab.kidsci.app/wolfcare/",
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/44c3cddda55bee62c902.jpg"
@@ -1379,10 +1379,10 @@
    "labs": [
     {
      "id": "G10",
-     "title": "狼蛛媽媽的背包：照顧也要付成本",
-     "question": "多背幾隻小蜘蛛，媽媽與孩子的帳會怎麼變？",
+     "title": "蜘蛛媽媽",
+     "question": "狼蛛媽媽把卵囊黏在屁股後面帶著走，寶寶孵出來就爬到她背上；跑太快寶寶會掉下去！大蟻蛛媽媽更厲害，會做蛋白質是牛奶 4 倍的「蜘蛛奶」。當一次蜘蛛媽媽，把寶寶平安帶大吧！",
      "url": "https://lab.kidsci.app/wolfcare/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/2ee67699ebc8017a6fb2.jpg"
@@ -1657,24 +1657,6 @@
     }
    ],
    "artworkLocal": "assets/episode-covers/ab532b2380831898698a.jpg"
-  },
-  {
-   "code": "s65",
-   "title": "預告影片｜倒立吃飯的海邊小火山：藤壺的驚奇一生",
-   "home": "l05",
-   "zone": "火山與地震",
-   "also": [],
-   "state": "subscriber",
-   "listen": {
-    "apple": "https://podcasts.apple.com/tw/podcast/%E5%80%92%E7%AB%8B%E5%90%83%E9%A3%AF%E7%9A%84%E6%B5%B7%E9%82%8A%E5%B0%8F%E7%81%AB%E5%B1%B1-%E8%97%A4%E5%A3%BA%E7%9A%84%E9%A9%9A%E5%A5%87%E4%B8%80%E7%94%9F-sp-65/id1812447277?i=1000804677428",
-    "spotify": "https://open.spotify.com/episode/6GaxGfqFIhJOjrMXYZ4weR",
-    "pubDate": "2026-11-29T22:02:01Z"
-   },
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/f2/13/98/f213982b-e2a5-7388-07c5-fd64bc15a470/50afac20-9953-4cb5-8315-85413025eed7.jpg/600x600bb.jpg",
-   "intro": "海邊石頭上成群像迷你火山的藤壺，竟然不是貝殼，而是蝦子和螃蟹的親戚！牠一輩子把頭黏在石頭上倒立，用腳把食物撈進嘴巴。牠的寶寶只有一次選家的機會；牠的超強水下膠水讓科學家做出止血膠；牠的親戚蟹奴能讓公螃蟹當保母；達爾文為了牠研究了整整八年；牠的殼甚至記下了失蹤飛機零件漂過的海水溫度！一起來認識這位倒立吃飯的海邊怪咖吧！",
-   "labs": [],
-   "autoPlaced": true,
-   "artworkLocal": "assets/episode-covers/6d7dc5e1670501532a69.jpg"
   },
   {
    "code": "103",
@@ -4156,17 +4138,10 @@
    "labs": [
     {
      "id": "F05",
-     "title": "糞金龜的星空指南針",
-     "question": "遮住天空，直走會變難嗎？",
+     "title": "糞金龜的星空導航",
+     "question": "糞金龜倒著推糞球、看不到前面，怎麼滾出一條直線？牠先爬上球跳舞，把天空「拍」下來，再看太陽、月光的偏振條紋，甚至銀河認方向！當一隻糞金龜甩掉搶球的小偷，重現 2013 年南非天文館的銀河實驗；再到研究站看寶石光、讓氮點搬家，還有學糞金龜的無人機。",
      "url": "https://lab.kidsci.app/dungnav/",
-     "game": false
-    },
-    {
-     "id": "F06",
-     "title": "糞金龜的養分搬運站",
-     "question": "糞不見了，裡面的氮去了哪裡？",
-     "url": "https://lab.kidsci.app/dungflow/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/9a99b318907c7ae0f013.jpg"
@@ -4213,10 +4188,10 @@
    "labs": [
     {
      "id": "F11",
-     "title": "蝗蟲的接觸累積工作台",
-     "question": "擠在一起，會立刻全部變群居嗎？",
+     "title": "蝗蟲變身大作戰",
+     "question": "害羞的綠色蚱蜢，為什麼擠一擠、被碰到後腿，就變成黑黃色的蝗蟲大軍？開無人機噴真菌，在蝗群長翅膀之前阻止牠們，守住農田！再到變身實驗室摸摸後腿、阻斷血清素、剪掉聞香水的基因。",
      "url": "https://lab.kidsci.app/locust/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/8f70c81fd6f41884af84.jpg"

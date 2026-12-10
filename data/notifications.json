@@ -1,15 +1,39 @@
 {
  "items": [
   {
-   "id": "games:2026-12-10:5",
+   "id": "games:2026-12-10:9",
    "type": "game",
-   "at": "2026-12-10T07:27:45Z",
-   "code": "195",
-   "title": "撐過北極的冬天",
-   "ep": "哺乳動物（下）",
-   "url": "https://lab.kidsci.app/foxfur/",
-   "img": "https://lab.kidsci.app/foxfur/og.jpg",
+   "at": "2026-12-10T10:18:21Z",
+   "code": "246",
+   "title": "糞金龜的星空導航",
+   "ep": "閃耀的黃金活寶石",
+   "url": "https://lab.kidsci.app/dungnav/",
+   "img": "https://lab.kidsci.app/dungnav/og.jpg",
    "more": [
+    {
+     "slug": "dungnav",
+     "title": "糞金龜的星空導航",
+     "code": "246",
+     "url": "https://lab.kidsci.app/dungnav/"
+    },
+    {
+     "slug": "hoofspr",
+     "title": "中指狂奔：馬兒的彈簧腿",
+     "code": "s33",
+     "url": "https://lab.kidsci.app/hoofspr/"
+    },
+    {
+     "slug": "locust",
+     "title": "蝗蟲變身大作戰",
+     "code": "248",
+     "url": "https://lab.kidsci.app/locust/"
+    },
+    {
+     "slug": "wolfcare",
+     "title": "蜘蛛媽媽",
+     "code": "s46",
+     "url": "https://lab.kidsci.app/wolfcare/"
+    },
     {
      "slug": "foxfur",
      "title": "撐過北極的冬天",
@@ -644,17 +668,6 @@
      "url": "https://lab.kidsci.app/zapstorm/"
     }
    ]
-  },
-  {
-   "id": "ep:s65",
-   "type": "ep",
-   "at": "2026-11-29T22:02:01Z",
-   "code": "s65",
-   "isle": "volcano",
-   "title": "預告影片｜倒立吃飯的海邊小火山：藤壺的驚奇一生",
-   "state": "subscriber",
-   "show": null,
-   "img": "assets/episode-covers/6d7dc5e1670501532a69.jpg"
   },
   {
    "id": "ep:c65",

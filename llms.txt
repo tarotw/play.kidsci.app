@@ -1,6 +1,6 @@
 # 科學好好聽-宇宙島
 
-> 《科學好好聽》是台灣的繁體中文兒童科普 Podcast，給 4 到 12 歲的孩子和家長。宇宙島（https://play.kidsci.app/）把 239 集科學故事變成住在 3D 浮空島上的小居民：一座島一個主題（恐龍、動物、深海、太空、人體、物理、科技…），每一集都有自己的介紹頁，可以連到 Apple Podcasts、Spotify 收聽（164 集免費）。
+> 《科學好好聽》是台灣的繁體中文兒童科普 Podcast，給 4 到 12 歲的孩子和家長。宇宙島（https://play.kidsci.app/）把 238 集科學故事變成住在 3D 浮空島上的小居民：一座島一個主題（恐龍、動物、深海、太空、人體、物理、科技…），每一集都有自己的介紹頁，可以連到 Apple Podcasts、Spotify 收聽（164 集免費）。
 
 - 收聽：[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1812447277)、[Spotify](https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv)
 - 每一集的介紹頁：https://play.kidsci.app/ep/<集數代碼>/（例如 https://play.kidsci.app/ep/117/）
@@ -25,7 +25,7 @@
 
 - [🦕 恐龍化石島](https://play.kidsci.app/isle/dino/)：哇，好大的恐龍！這座島上住著恐龍、化石和史前海怪的故事。（21 集）
 - [🔥 遠古人類島](https://play.kidsci.app/isle/human/)：人類祖先的家！洞穴壁畫、營火、石器和長毛象，還有人類第一次用青銅的故事。（5 集）
-- [🌋 火山島](https://play.kidsci.app/isle/volcano/)：火山在冒煙！這裡可以聽到地震、板塊和各種岩石的故事。（6 集）
+- [🌋 火山島](https://play.kidsci.app/isle/volcano/)：火山在冒煙！這裡可以聽到地震、板塊和各種岩石的故事。（5 集）
 
 ## 🔬 科學群島
 
