@@ -192,24 +192,26 @@
  {
   "id": "D06",
   "slug": "foxfur",
-  "title": "北極狐的空氣保溫層",
-  "question": "毛皮保暖，是自己發熱嗎？",
+  "title": "撐過北極的冬天",
+  "question": "北極狐為什麼不怕冷？冬眠的動物要怎麼省電，春天還有力氣醒來？把毛蓬起來、縮成一團、別把毛弄濕，再把體溫降到快結冰！然後戴上哺乳動物的感官裝備：用鬍鬚追魚的水流足跡、讓眼睛在夜裡發光、幫食物配對三種牙齒。",
   "topic": "animal",
   "url": "https://lab.kidsci.app/foxfur/",
   "episodes": [
    "195"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "E09",
   "slug": "scales",
-  "title": "穿山甲的重疊鱗片",
-  "question": "保護得密密的，還能彎嗎？",
+  "title": "穿山甲的長舌頭與鱗片盔甲",
+  "question": "沒有牙齒的穿山甲怎麼吃螞蟻？當一隻台灣穿山甲：挖開蟻窩、伸長舌頭、吞小石子磨碎螞蟻，狗狗撲過來時抓準時機捲成球！再到鱗片盔甲研究室，找出重疊多少才能保護得密、又彎得動。",
   "topic": "animal",
   "url": "https://lab.kidsci.app/scales/",
   "episodes": [
    "197"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "F05",
@@ -380,17 +382,6 @@
   "game": true
  },
  {
-  "id": "B06",
-  "slug": "whisker",
-  "title": "海豹鬍鬚的水流足跡",
-  "question": "魚已離開，還能從水流找到舊路線嗎？",
-  "topic": "animal",
-  "url": "https://lab.kidsci.app/whisker/",
-  "episodes": [
-   "195"
-  ]
- },
- {
   "id": "B08",
   "slug": "diveoxy",
   "title": "獨角鯨的長牙與深潛",
@@ -452,13 +443,14 @@
  {
   "id": "C04",
   "slug": "platbill",
-  "title": "鴨嘴獸：閉眼找食物",
-  "question": "看不見，嘴巴還能收到什麼線索？",
+  "title": "鴨嘴獸：閉眼抓蝦",
+  "question": "鴨嘴獸潛水時把眼睛、耳朵、鼻孔都閉起來，要怎麼抓到蝦子？跟著嘴巴收到的⚡電訊號游過去、靠近蝦子要慢慢游、石頭底下要翻開、只有水波沒有電的是樹枝；空氣快沒了、頰囊滿了就浮上去吃。再把鴨子嘴、海狸尾巴、水獺腳拼起來，檢查生蛋、流汗式餵奶、毒刺、十條性染色體和紫外線螢光七個奇蹟！",
   "topic": "animal",
   "url": "https://lab.kidsci.app/platbill/",
   "episodes": [
    "196"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "C05",
@@ -476,13 +468,14 @@
  {
   "id": "C06",
   "slug": "forktong",
-  "title": "蛇的分叉舌：左右聞聞看",
-  "question": "左邊氣味多一點，示例蛇會怎麼走？",
+  "title": "蛇舌雷達",
+  "question": "蛇為什麼一直吐舌頭？分叉的舌頭一次在左右兩個地方沾氣味：哪邊多就往哪邊轉，追著看不見的氣味路找到獵物！再幫變色龍擠緊、拉開皮膚裡的奈米晶體，變綠躲老鷹、變橘嚇對手。",
   "topic": "animal",
   "url": "https://lab.kidsci.app/forktong/",
   "episodes": [
    "189"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "C07",
@@ -531,13 +524,14 @@
  {
   "id": "C12",
   "slug": "birdnav",
-  "title": "候鳥羅盤：線索一起看",
-  "question": "關掉磁場，另外的線索還能指路嗎？",
+  "title": "候鳥大遷徙",
+  "question": "沒有地圖、也沒有 GPS，候鳥怎麼飛幾千公里找到過冬的家？變成一隻小候鳥：白天看太陽、晚上找北極星、陰天靠地磁，避開側風和磁暴，最後沿著河流找到濕地！再到蜂巢讀懂蜜蜂的搖擺舞。",
   "topic": "animal",
   "url": "https://lab.kidsci.app/birdnav/",
   "episodes": [
    "219"
-  ]
+  ],
+  "game": true
  },
  {
   "id": "D02",
@@ -570,17 +564,6 @@
   "url": "https://lab.kidsci.app/huddle/",
   "episodes": [
    "228"
-  ]
- },
- {
-  "id": "D07",
-  "slug": "hibern",
-  "title": "冬眠的電量條：還要留力氣醒來",
-  "question": "慢慢用能量，醒來那天還夠嗎？",
-  "topic": "animal",
-  "url": "https://lab.kidsci.app/hibern/",
-  "episodes": [
-   "195"
   ]
  },
  {
@@ -683,17 +666,6 @@
   ]
  },
  {
-  "id": "E10",
-  "slug": "chamcol",
-  "title": "變色龍的結構色調音盤",
-  "question": "晶體間距一樣，換照明還會看到一樣的顏色嗎？",
-  "topic": "animal",
-  "url": "https://lab.kidsci.app/chamcol/",
-  "episodes": [
-   "189"
-  ]
- },
- {
   "id": "E11",
   "slug": "wingcol",
   "title": "蝴蝶翅膀的角度變色",
@@ -790,17 +762,6 @@
   "url": "https://lab.kidsci.app/locust/",
   "episodes": [
    "248"
-  ]
- },
- {
-  "id": "F12",
-  "slug": "waggle",
-  "title": "蜜蜂的搖擺舞解碼器",
-  "question": "舞角和搖多久，能告訴同伴花在哪裡？",
-  "topic": "animal",
-  "url": "https://lab.kidsci.app/waggle/",
-  "episodes": [
-   "219"
   ]
  },
  {

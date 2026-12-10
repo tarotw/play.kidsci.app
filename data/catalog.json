@@ -2668,17 +2668,10 @@
    "labs": [
     {
      "id": "C06",
-     "title": "蛇的分叉舌：左右聞聞看",
-     "question": "左邊氣味多一點，示例蛇會怎麼走？",
+     "title": "蛇舌雷達",
+     "question": "蛇為什麼一直吐舌頭？分叉的舌頭一次在左右兩個地方沾氣味：哪邊多就往哪邊轉，追著看不見的氣味路找到獵物！再幫變色龍擠緊、拉開皮膚裡的奈米晶體，變綠躲老鷹、變橘嚇對手。",
      "url": "https://lab.kidsci.app/forktong/",
-     "game": false
-    },
-    {
-     "id": "E10",
-     "title": "變色龍的結構色調音盤",
-     "question": "晶體間距一樣，換照明還會看到一樣的顏色嗎？",
-     "url": "https://lab.kidsci.app/chamcol/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/e1aac455bb3a78798ec9.jpg"
@@ -2831,24 +2824,10 @@
    "labs": [
     {
      "id": "D06",
-     "title": "北極狐的空氣保溫層",
-     "question": "毛皮保暖，是自己發熱嗎？",
+     "title": "撐過北極的冬天",
+     "question": "北極狐為什麼不怕冷？冬眠的動物要怎麼省電，春天還有力氣醒來？把毛蓬起來、縮成一團、別把毛弄濕，再把體溫降到快結冰！然後戴上哺乳動物的感官裝備：用鬍鬚追魚的水流足跡、讓眼睛在夜裡發光、幫食物配對三種牙齒。",
      "url": "https://lab.kidsci.app/foxfur/",
-     "game": false
-    },
-    {
-     "id": "B06",
-     "title": "海豹鬍鬚的水流足跡",
-     "question": "魚已離開，還能從水流找到舊路線嗎？",
-     "url": "https://lab.kidsci.app/whisker/",
-     "game": false
-    },
-    {
-     "id": "D07",
-     "title": "冬眠的電量條：還要留力氣醒來",
-     "question": "慢慢用能量，醒來那天還夠嗎？",
-     "url": "https://lab.kidsci.app/hibern/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/62b3f1ea6064eef220ca.jpg"
@@ -2871,10 +2850,10 @@
    "labs": [
     {
      "id": "C04",
-     "title": "鴨嘴獸：閉眼找食物",
-     "question": "看不見，嘴巴還能收到什麼線索？",
+     "title": "鴨嘴獸：閉眼抓蝦",
+     "question": "鴨嘴獸潛水時把眼睛、耳朵、鼻孔都閉起來，要怎麼抓到蝦子？跟著嘴巴收到的⚡電訊號游過去、靠近蝦子要慢慢游、石頭底下要翻開、只有水波沒有電的是樹枝；空氣快沒了、頰囊滿了就浮上去吃。再把鴨子嘴、海狸尾巴、水獺腳拼起來，檢查生蛋、流汗式餵奶、毒刺、十條性染色體和紫外線螢光七個奇蹟！",
      "url": "https://lab.kidsci.app/platbill/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/6a8ef59585826e6d4b68.jpg"
@@ -2897,10 +2876,10 @@
    "labs": [
     {
      "id": "E09",
-     "title": "穿山甲的重疊鱗片",
-     "question": "保護得密密的，還能彎嗎？",
+     "title": "穿山甲的長舌頭與鱗片盔甲",
+     "question": "沒有牙齒的穿山甲怎麼吃螞蟻？當一隻台灣穿山甲：挖開蟻窩、伸長舌頭、吞小石子磨碎螞蟻，狗狗撲過來時抓準時機捲成球！再到鱗片盔甲研究室，找出重疊多少才能保護得密、又彎得動。",
      "url": "https://lab.kidsci.app/scales/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/92458be867e3d3a57431.jpg"
@@ -3490,17 +3469,10 @@
    "labs": [
     {
      "id": "C12",
-     "title": "候鳥羅盤：線索一起看",
-     "question": "關掉磁場，另外的線索還能指路嗎？",
+     "title": "候鳥大遷徙",
+     "question": "沒有地圖、也沒有 GPS，候鳥怎麼飛幾千公里找到過冬的家？變成一隻小候鳥：白天看太陽、晚上找北極星、陰天靠地磁，避開側風和磁暴，最後沿著河流找到濕地！再到蜂巢讀懂蜜蜂的搖擺舞。",
      "url": "https://lab.kidsci.app/birdnav/",
-     "game": false
-    },
-    {
-     "id": "F12",
-     "title": "蜜蜂的搖擺舞解碼器",
-     "question": "舞角和搖多久，能告訴同伴花在哪裡？",
-     "url": "https://lab.kidsci.app/waggle/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/c57deb5919168f0092d9.jpg"
