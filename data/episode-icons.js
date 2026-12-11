@@ -1296,6 +1296,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "icon": "🛰️",
     "subject": "航海家 1 號的旅程與一光日"
   },
+  "s66": {
+    "title": "黑暗深海裡提著燈籠的釣魚高手：關於「鮟鱇魚」你不知道的驚奇大冒險！",
+    "contentKey": "166:a57f6a4d",
+    "icon": "🐟",
+    "subject": "鮟鱇魚的發光誘餌、大胃口和寄生的公魚"
+  },
   "hd1": {
     "title": "化石偵探營：時光機啟動！恐龍高速公路和琥珀裡的羽毛",
     "contentKey": "170:999bbb95",
