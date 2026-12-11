@@ -214,7 +214,9 @@ def main() -> None:
         records = status.get(code, [])
         best = pick_record(records)
         on_apple = apple_eps.get(code, [])
-        title = titles.get(code) or (clean_title(best["title"]) if best else clean_title(on_apple[0]["title"]) if on_apple else code)
+        # 標題：Firstory 上只有預告片時（例如 VIP 集數只公開預告），改用 Apple 上的完整版標題（Apple 的預告片已經濾掉）
+        full = best if best and not best["trailerOnly"] else None
+        title = titles.get(code) or (clean_title(full["title"]) if full else clean_title(on_apple[0]["title"]) if on_apple else clean_title(best["title"]) if best else code)
         if placement is None:
             home, also, auto = home_by_rules(title, rules), [], True
         else:

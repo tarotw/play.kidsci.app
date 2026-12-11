@@ -675,7 +675,7 @@
    "at": "2026-11-29T22:00:00Z",
    "code": "c65",
    "isle": "ocean",
-   "title": "預告影片｜倒立吃飯的海邊小火山：藤壺的驚奇一生",
+   "title": "倒立吃飯的海邊小火山：藤壺的驚奇一生",
    "state": "public",
    "show": null,
    "img": "assets/episode-covers/6d7dc5e1670501532a69.jpg"
@@ -1424,17 +1424,6 @@
    "state": "subscriber",
    "show": null,
    "img": "assets/episode-covers/5c5023e7cc72e832027f.jpg"
-  },
-  {
-   "id": "ep:115",
-   "type": "ep",
-   "at": "2026-10-11T22:02:20Z",
-   "code": "115",
-   "isle": "stars",
-   "title": "星空藏寶圖：從巨石陣到哈伯望遠鏡的天文奇幻旅程",
-   "state": "public",
-   "show": null,
-   "img": "assets/episode-covers/d7362c2e61573fcac319.jpg"
   }
  ]
 }
