@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T11:33:50Z",
+ "generated": "2026-12-11T06:01:02Z",
  "shows": {
   "curiosity": {
    "name": "科學好好聽：好奇號・宇宙大冒險",
@@ -1657,6 +1657,32 @@
     }
    ],
    "artworkLocal": "assets/episode-covers/ab532b2380831898698a.jpg"
+  },
+  {
+   "code": "s66",
+   "title": "黑暗深海裡提著燈籠的釣魚高手：關於「鮟鱇魚」你不知道的驚奇大冒險！",
+   "home": "l03",
+   "zone": "海洋與深海",
+   "also": [],
+   "state": "subscriber",
+   "listen": {
+    "apple": "https://podcasts.apple.com/tw/podcast/%E9%BB%91%E6%9A%97%E6%B7%B1%E6%B5%B7%E8%A3%A1%E6%8F%90%E8%91%97%E7%87%88%E7%B1%A0%E7%9A%84%E9%87%A3%E9%AD%9A%E9%AB%98%E6%89%8B-%E9%97%9C%E6%96%BC-%E9%AE%9F%E9%B1%87%E9%AD%9A-%E4%BD%A0%E4%B8%8D%E7%9F%A5%E9%81%93%E7%9A%84%E9%A9%9A%E5%A5%87%E5%A4%A7%E5%86%92%E9%9A%AA-sp-66/id1812447277?i=1000805948653",
+    "spotify": "https://open.spotify.com/episode/0iO9rIa4DYmR7KEkr3zO1z",
+    "pubDate": "2026-12-10T22:00:00Z"
+   },
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/e8/f1/26/e8f12655-5429-2353-6e6b-d94dc8529092/7fa9bad6-012a-41a7-9b80-c307c316e6b2.jpg/600x600bb.jpg",
+   "intro": "在伸手不見五指的深海裡，有一種魚頭上長著釣竿、釣竿上還掛著一盞會發光的小燈籠，專門把好奇的小魚騙進牠滿是尖牙的大嘴裡——牠就是鮟鱇魚！牠的燈是細菌幫忙點亮的，牠的肚子能吞下比自己還大的獵物，更扯的是，有些鮟鱇魚爸爸小到像一支原子筆，找到媽媽後會直接「長在」媽媽身上，媽媽還為此丟掉了一部分免疫系統！快來聽聽深海最狂釣魚高手的祕密吧！",
+   "labs": [
+    {
+     "id": "B15",
+     "title": "深海釣魚高手鮟鱇魚",
+     "question": "在一片漆黑的深海裡，牠頭上提著細菌點亮的小燈籠釣魚。燈要多亮才剛剛好？小不點爸爸又要怎麼在黑暗中找到巨人媽媽？",
+     "url": "https://lab.kidsci.app/angler/",
+     "game": true
+    }
+   ],
+   "autoPlaced": true,
+   "artworkLocal": "assets/episode-covers/4c1b44e86fb5943b5c9a.jpg"
   },
   {
    "code": "103",
