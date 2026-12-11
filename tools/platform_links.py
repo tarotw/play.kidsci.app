@@ -93,6 +93,12 @@ def artwork_url(value) -> str | None:
     return value.replace("{w}", "600").replace("{h}", "600").replace("{f}", "jpg")
 
 
+def apple_episode_id(url: str | None) -> str | None:
+    """Apple 單集網址裡的單集編號（?i=…）；改標題時網址的 slug 會變，這個不會。"""
+    m = re.search(r"[?&]i=(\d+)", url or "")
+    return m.group(1) if m else None
+
+
 def merge_apple_episode(previous: dict, latest: dict) -> dict:
     # Lookup/search 不一定包含訂閱狀態與封面；缺欄位時保留已取得的資料。
     return {**previous, **{k: v for k, v in latest.items() if v is not None and v != ""}}
@@ -163,9 +169,11 @@ def apple(prev: dict) -> dict:
         found[e["url"]] = merge_apple_episode(found.get(e["url"], {}), e)
     say(f"Apple：節目共 {show.get('trackCount')} 集；Lookup 拿到 {len(apple_rows(results))} 集")
     # 全部（含訂閱者專屬）：以網頁 API 為準，記下哪些是訂閱者專屬
+    full_ids: dict[str, str] = {}
     try:
         full = apple_full()
         if full:
+            full_ids = {apple_episode_id(e["url"]): e["url"] for e in full if apple_episode_id(e["url"])}
             for e in found.values():
                 e["sub"] = False
             for e in full:
@@ -192,6 +200,12 @@ def apple(prev: dict) -> dict:
             if "429" in str(err):
                 break
         time.sleep(3.2)  # iTunes 搜尋一分鐘大約 20 次
+    # 同一集在 Apple 改了標題，網址（slug）也會變，但單集編號 i= 不變：舊網址那筆的訂閱狀態不會再更新
+    # （每次都被當成免費），要拿掉，不然 VIP 集數會被算成免費（藤壺 c65 從「VIP.65」改名「SP.65」時發生過）
+    if full_ids:
+        for url in [u for u in found if apple_episode_id(u) in full_ids and full_ids[apple_episode_id(u)] != u]:
+            say(f"Apple：同一集改了網址，拿掉舊的 {found[url].get('title')}")
+            del found[url]
     say(f"Apple：一集一集搜尋 {len(todo)} 集；全部共 {len(found)} 集（之前 {before} 集）")
     return {"show": clean_url(show.get("collectionViewUrl")), "total": show.get("trackCount"), "episodes": list(found.values()), "searched": searched}
 

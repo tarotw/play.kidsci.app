@@ -683,11 +683,11 @@
   {
    "id": "ep:c65",
    "type": "ep",
-   "at": "2026-11-29T22:00:00Z",
+   "at": "2026-11-29T22:02:01Z",
    "code": "c65",
    "isle": "ocean",
    "title": "倒立吃飯的海邊小火山：藤壺的驚奇一生",
-   "state": "public",
+   "state": "subscriber",
    "show": null,
    "img": "assets/episode-covers/6d7dc5e1670501532a69.jpg"
   },
@@ -1424,17 +1424,6 @@
    "state": "public",
    "show": null,
    "img": "assets/episode-covers/a4737460ab3062aea3ac.jpg"
-  },
-  {
-   "id": "ep:c32",
-   "type": "ep",
-   "at": "2026-10-12T22:00:00Z",
-   "code": "c32",
-   "isle": "force",
-   "title": "魔術般的熱量大搬家：冷氣如何把房間變冰箱？暖氣如何從冰雪中榨出熱能？解開冷暖空調的運作奧秘",
-   "state": "subscriber",
-   "show": null,
-   "img": "assets/episode-covers/5c5023e7cc72e832027f.jpg"
   }
  ]
 }
