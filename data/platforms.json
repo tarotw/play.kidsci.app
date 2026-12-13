@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T07:04:47Z",
+ "generated": "2026-12-13T10:17:29Z",
  "firstory": {
   "https://open.firstory.fm/story/cmdpx4cur00cq01xld19aha50": {
    "spotify": "https://open.spotify.com/episode/3LeJFdsCDBCpJGKXBftJ8v",
@@ -745,6 +745,11 @@
    "spotify": "https://open.spotify.com/episode/3A1RvLHf7rHNsnkv3QNpGZ",
    "apple": "https://podcasts.apple.com/tw/podcast/id1812447277?i=1000806454612",
    "checked": "2026-12-09"
+  },
+  "https://open.firstory.fm/story/cmxba9uxc07x701z39hhd7ono": {
+   "spotify": "https://open.spotify.com/episode/2JqDn84GKZkj7FvriOnFwu",
+   "apple": "https://podcasts.apple.com/tw/podcast/id1812447277?i=1000807182312",
+   "checked": "2026-12-13"
   }
  },
  "apple": {
@@ -4345,10 +4350,10 @@
   ]
  },
  "log": [
-  "Firstory 單集頁：這次看了 0 頁；149 集裡有 Spotify 連結 149 集、Apple 連結 92 集",
+  "Firstory 單集頁：這次看了 1 頁；150 集裡有 Spotify 連結 150 集、Apple 連結 93 集",
   "Apple：節目共 235 集；Lookup 拿到 153 集",
   "Apple 網頁：全部 232 集，其中訂閱者專屬 76 集",
-  "Apple：一集一集搜尋 0 集；全部共 233 集（之前 232 集）",
+  "Apple：一集一集搜尋 0 集；全部共 233 集（之前 233 集）",
   "Spotify 節目 ID：1eyISRdcgDTwZqIqrP1qKv",
   "Spotify API：240 集"
  ]
