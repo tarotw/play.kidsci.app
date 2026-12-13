@@ -1362,6 +1362,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "icon": "🦕",
     "subject": "慈母龍的築巢地與恐龍蛋（白堊紀晚期）"
   },
+  "hd11": {
+    "title": "暴龍就在窗外，順風耳機和忍住的噴嚏",
+    "contentKey": "215:d1e4fc12",
+    "icon": "🦖",
+    "subject": "暴龍的聽覺、叫聲和母暴龍骨頭裡的髓質骨"
+  },
   "hs1": {
     "title": "好奇號發射！從太空看我們的藍色彈珠——地球",
     "contentKey": "104:634509d8",
