@@ -53,6 +53,12 @@ h2{font-size:20px;margin:0 0 10px}
 .captain p{margin:0}
 .label{color:var(--orange);font-weight:700;font-size:15px;margin:0 0 4px}
 iframe{width:100%;max-width:660px;height:175px;border:0;border-radius:12px;margin-top:6px;background:#fff}
+.embed-facade{margin-top:10px}
+.embed-facade button{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border:0;border-radius:12px;background:linear-gradient(90deg,#f6c27a,#f2b38a);color:#1b1d33;font:inherit;font-weight:700;cursor:pointer}
+.embed-facade button:hover{filter:brightness(1.05)}
+.video-facade{position:relative;display:block;width:100%;max-width:660px;padding:0;border:0;border-radius:12px;overflow:hidden;cursor:pointer;background:#000;margin-top:8px}
+.video-facade img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;opacity:.92}
+.video-facade span{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(0deg,#0009,transparent 55%);color:#fff;font:700 18px/1 system-ui,sans-serif;text-shadow:0 2px 10px #000}
 .buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .btn{display:inline-block;padding:10px 18px;border-radius:12px;text-decoration:none;font-weight:700;color:#1b1d33;background:var(--teal)}
 .btn.go{background:linear-gradient(90deg,#f6c27a,#f2b38a);font-size:18px}
@@ -83,7 +89,7 @@ footer{color:var(--muted);font-size:14px;margin:24px 0 8px}
 <p class="meta">住在 <a href="/isle/force/">🏋️ 力與能量島</a></p></div></div>
 </article>
 <section class="card"><div class="captain"><img src="/assets/avatar-captain.png" alt="科學隊長" width="56" height="56"><div><p class="label">科學隊長的小介紹</p><p>如果你推牆壁，牆壁也會偷偷推你嗎？為什麼穿上大雪鞋就不會掉進雪堆裡？這一集我們要去活捉生活中的隱形魔法師——「力」！從讓東西動起來的推力，到把我們吸在地球上的引力，還有能幫小兵立大功的槓桿與壓力！快跟著科學隊長，一起解開牛頓爺爺的三大秘密，看火箭是怎麼靠「反擊」飛上太空的吧！</p></div></div></section>
-<section class="card"><h2>🎧 收聽這一集</h2><p class="meta">▶ 免費聽！直接在這裡播放，或到 App 按「追蹤」，新的一集就會自己出現。另外還有 77 集訂閱收聽的故事，訂閱第一個月免費。</p><iframe title="用 Apple Podcasts 收聽：隱形魔法師大顯身手：尋找生活中看不見的角色——「力」" src="https://embed.podcasts.apple.com/tw/podcast/%E5%85%AC%E9%96%8B-%E5%8A%9B%E5%AD%B8%E7%89%B9%E8%BC%AF-1-%E9%9A%B1%E5%BD%A2%E9%AD%94%E6%B3%95%E5%B8%AB%E5%A4%A7%E9%A1%AF%E8%BA%AB%E6%89%8B-%E5%B0%8B%E6%89%BE%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9C%8B%E4%B8%8D%E8%A6%8B%E7%9A%84%E8%A7%92%E8%89%B2-%E5%8A%9B/id1812447277?i=1000767276900&amp;theme=light" loading="lazy" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"></iframe><div class="buttons"><a class="btn" href="https://podcasts.apple.com/tw/podcast/%E5%85%AC%E9%96%8B-%E5%8A%9B%E5%AD%B8%E7%89%B9%E8%BC%AF-1-%E9%9A%B1%E5%BD%A2%E9%AD%94%E6%B3%95%E5%B8%AB%E5%A4%A7%E9%A1%AF%E8%BA%AB%E6%89%8B-%E5%B0%8B%E6%89%BE%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9C%8B%E4%B8%8D%E8%A6%8B%E7%9A%84%E8%A7%92%E8%89%B2-%E5%8A%9B/id1812447277?i=1000767276900" rel="noopener">🍎 Apple Podcasts</a><a class="btn" href="https://open.spotify.com/episode/3pGEX1VdM1rup3MASrbF82" rel="noopener">🟢 Spotify</a></div></section>
+<section class="card"><h2>🎧 收聽這一集</h2><p class="meta">▶ 免費聽！直接在這裡播放，或到 App 按「追蹤」，新的一集就會自己出現。另外還有 77 集訂閱收聽的故事，訂閱第一個月免費。</p><div class="embed-facade"><button type="button" data-podcast data-embed-src="https://embed.podcasts.apple.com/tw/podcast/%E5%85%AC%E9%96%8B-%E5%8A%9B%E5%AD%B8%E7%89%B9%E8%BC%AF-1-%E9%9A%B1%E5%BD%A2%E9%AD%94%E6%B3%95%E5%B8%AB%E5%A4%A7%E9%A1%AF%E8%BA%AB%E6%89%8B-%E5%B0%8B%E6%89%BE%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9C%8B%E4%B8%8D%E8%A6%8B%E7%9A%84%E8%A7%92%E8%89%B2-%E5%8A%9B/id1812447277?i=1000767276900&amp;theme=light" data-embed-title="用 Apple Podcasts 收聽：隱形魔法師大顯身手：尋找生活中看不見的角色——「力」">▶ 在網頁直接播放這一集（Apple Podcasts）</button></div><div class="buttons"><a class="btn" href="https://podcasts.apple.com/tw/podcast/%E5%85%AC%E9%96%8B-%E5%8A%9B%E5%AD%B8%E7%89%B9%E8%BC%AF-1-%E9%9A%B1%E5%BD%A2%E9%AD%94%E6%B3%95%E5%B8%AB%E5%A4%A7%E9%A1%AF%E8%BA%AB%E6%89%8B-%E5%B0%8B%E6%89%BE%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9C%8B%E4%B8%8D%E8%A6%8B%E7%9A%84%E8%A7%92%E8%89%B2-%E5%8A%9B/id1812447277?i=1000767276900" rel="noopener">🍎 Apple Podcasts</a><a class="btn" href="https://open.spotify.com/episode/3pGEX1VdM1rup3MASrbF82" rel="noopener">🟢 Spotify</a></div></section>
 <section class="card"><h2>🎮 聽完來玩實驗遊戲</h2><p class="meta">闖關、收集、破案！動手玩，就知道故事裡的科學是怎麼回事。</p><div class="buttons"><a class="btn go" href="https://lab.kidsci.app/machinist/">🎮 簡單機械大力士</a></div></section>
 <section class="card"><h2>🚀 到宇宙島找這位小居民</h2><p class="meta">每一集故事都住在浮空島上。坐火箭到力與能量島，拖曳轉動畫面，還能拜訪其他故事。</p>
 <div class="buttons"><a class="btn go" href="/#ch=63">到宇宙島看這一集</a></div></section>
@@ -92,6 +98,24 @@ footer{color:var(--muted);font-size:14px;margin:24px 0 8px}
 <footer>《科學好好聽》是給 4 到 12 歲孩子聽的科普 Podcast。前往 <a href="https://xn--5usa33m461dd8g.app/">科學好好聽官網（科普伴讀）</a>，或在 <a href="https://podcasts.apple.com/tw/podcast/id1812447277">Apple Podcasts</a>、<a href="https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv">Spotify</a> 收聽。<br><a href="/">科學好好聽-宇宙島</a>：每一集故事都是住在浮空島上的小居民。聽完到 <a href="https://lab.kidsci.app/">科學好好聽 實驗遊戲</a> 動手玩科學。</footer>
 </div>
 <script>
+// 點擊才載入第三方播放器（Apple Podcasts / YouTube），讓靜態頁秒開、不卡 Googlebot 檢索
+document.addEventListener('click', (ev) => {
+  const b = ev.target.closest('[data-embed-src]'); if (!b) return;
+  const f = document.createElement('iframe');
+  f.title = b.dataset.embedTitle || '播放器';
+  f.src = b.dataset.embedSrc;
+  if (b.dataset.embedVideo) {
+    f.className = 'video';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    b.replaceWith(f);
+  } else {
+    f.allow = 'autoplay *; encrypted-media *; clipboard-write';
+    f.setAttribute('sandbox', 'allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation');
+    b.parentNode.replaceWith(f);
+  }
+});
 // 分享：手機打開系統分享選單（LINE、Facebook……），電腦複製網址；分享的是這一頁的正式網址
 document.addEventListener('click', (ev) => {
   const b = ev.target.closest('[data-share]'); if (!b) return;

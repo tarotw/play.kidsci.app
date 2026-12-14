@@ -53,6 +53,12 @@ h2{font-size:20px;margin:0 0 10px}
 .captain p{margin:0}
 .label{color:var(--orange);font-weight:700;font-size:15px;margin:0 0 4px}
 iframe{width:100%;max-width:660px;height:175px;border:0;border-radius:12px;margin-top:6px;background:#fff}
+.embed-facade{margin-top:10px}
+.embed-facade button{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border:0;border-radius:12px;background:linear-gradient(90deg,#f6c27a,#f2b38a);color:#1b1d33;font:inherit;font-weight:700;cursor:pointer}
+.embed-facade button:hover{filter:brightness(1.05)}
+.video-facade{position:relative;display:block;width:100%;max-width:660px;padding:0;border:0;border-radius:12px;overflow:hidden;cursor:pointer;background:#000;margin-top:8px}
+.video-facade img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;opacity:.92}
+.video-facade span{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(0deg,#0009,transparent 55%);color:#fff;font:700 18px/1 system-ui,sans-serif;text-shadow:0 2px 10px #000}
 .buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .btn{display:inline-block;padding:10px 18px;border-radius:12px;text-decoration:none;font-weight:700;color:#1b1d33;background:var(--teal)}
 .btn.go{background:linear-gradient(90deg,#f6c27a,#f2b38a);font-size:18px}
@@ -83,7 +89,7 @@ footer{color:var(--muted);font-size:14px;margin:24px 0 8px}
 <p class="meta">住在 <a href="/isle/sky/">🕊️ 天空冰原島</a></p></div></div>
 </article>
 <section class="card"><div class="captain"><img src="/assets/avatar-captain.png" alt="科學隊長" width="56" height="56"><div><p class="label">科學隊長的小介紹</p><p>蝙蝠不只是吸血鬼的代言人，牠們其實是掌握高科技聲納的空中戰機，更是天生的重金屬搖滾巨星！你知道每一杯龍舌蘭酒背後都要感謝蝙蝠嗎？還有，為什麼蝙蝠身上有那麼多病毒，自己卻不會生病？甚至最新的科學發現，牠們的腳趾竟然會發光！快跟著科學隊長與浩奇博士，一起揭開這位夜空霸主的神秘面紗吧！</p></div></div></section>
-<section class="card"><h2>🎧 收聽這一集</h2><p class="meta">▶ 免費聽！直接在這裡播放，或到 App 按「追蹤」，新的一集就會自己出現。另外還有 77 集訂閱收聽的故事，訂閱第一個月免費。</p><iframe title="用 Apple Podcasts 收聽：夜空中的「重金屬」搖滾巨星：你以為你懂蝙蝠嗎？" src="https://embed.podcasts.apple.com/tw/podcast/ep-205-%E5%A4%9C%E7%A9%BA%E4%B8%AD%E7%9A%84-%E9%87%8D%E9%87%91%E5%B1%AC-%E6%90%96%E6%BB%BE%E5%B7%A8%E6%98%9F-%E4%BD%A0%E4%BB%A5%E7%82%BA%E4%BD%A0%E6%87%82%E8%9D%99%E8%9D%A0%E5%97%8E/id1812447277?i=1000712756094&amp;theme=light" loading="lazy" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"></iframe><div class="buttons"><a class="btn" href="https://podcasts.apple.com/tw/podcast/ep-205-%E5%A4%9C%E7%A9%BA%E4%B8%AD%E7%9A%84-%E9%87%8D%E9%87%91%E5%B1%AC-%E6%90%96%E6%BB%BE%E5%B7%A8%E6%98%9F-%E4%BD%A0%E4%BB%A5%E7%82%BA%E4%BD%A0%E6%87%82%E8%9D%99%E8%9D%A0%E5%97%8E/id1812447277?i=1000712756094" rel="noopener">🍎 Apple Podcasts</a><a class="btn" href="https://open.spotify.com/episode/3cSAaS4A10S9pQ355ZY3oJ" rel="noopener">🟢 Spotify</a></div></section>
+<section class="card"><h2>🎧 收聽這一集</h2><p class="meta">▶ 免費聽！直接在這裡播放，或到 App 按「追蹤」，新的一集就會自己出現。另外還有 77 集訂閱收聽的故事，訂閱第一個月免費。</p><div class="embed-facade"><button type="button" data-podcast data-embed-src="https://embed.podcasts.apple.com/tw/podcast/ep-205-%E5%A4%9C%E7%A9%BA%E4%B8%AD%E7%9A%84-%E9%87%8D%E9%87%91%E5%B1%AC-%E6%90%96%E6%BB%BE%E5%B7%A8%E6%98%9F-%E4%BD%A0%E4%BB%A5%E7%82%BA%E4%BD%A0%E6%87%82%E8%9D%99%E8%9D%A0%E5%97%8E/id1812447277?i=1000712756094&amp;theme=light" data-embed-title="用 Apple Podcasts 收聽：夜空中的「重金屬」搖滾巨星：你以為你懂蝙蝠嗎？">▶ 在網頁直接播放這一集（Apple Podcasts）</button></div><div class="buttons"><a class="btn" href="https://podcasts.apple.com/tw/podcast/ep-205-%E5%A4%9C%E7%A9%BA%E4%B8%AD%E7%9A%84-%E9%87%8D%E9%87%91%E5%B1%AC-%E6%90%96%E6%BB%BE%E5%B7%A8%E6%98%9F-%E4%BD%A0%E4%BB%A5%E7%82%BA%E4%BD%A0%E6%87%82%E8%9D%99%E8%9D%A0%E5%97%8E/id1812447277?i=1000712756094" rel="noopener">🍎 Apple Podcasts</a><a class="btn" href="https://open.spotify.com/episode/3cSAaS4A10S9pQ355ZY3oJ" rel="noopener">🟢 Spotify</a></div></section>
 <section class="card"><h2>🚀 到宇宙島找這位小居民</h2><p class="meta">每一集故事都住在浮空島上。坐火箭到天空冰原島，拖曳轉動畫面，還能拜訪其他故事。</p>
 <div class="buttons"><a class="btn go" href="/#ch=205">到宇宙島看這一集</a></div></section>
 <section class="card"><h2>🕊️ 天空冰原島的其他故事</h2><ul class="eps"><li><a href="/ep/124/">☁️ 地球穿了五件衣服？「空氣衣」與流星終結者！</a> <span class="tag">▶ 免費聽</span></li><li><a href="/ep/c17/">🌦️ 地球的氣候大怒神！聖嬰與反聖嬰現象的科學奧秘</a> <span class="tag vip">👑 訂閱收聽</span></li><li><a href="/ep/233/">雪山之鬼：雪豹的極限生存黑科技與驚人基因秘密</a> <span class="tag vip">👑 訂閱收聽</span></li><li><a href="/ep/228/">🐧 穿著燕尾服的戰術大師：企鵝的生存黑科技與暗黑兵法</a> <span class="tag vip">👑 訂閱收聽</span></li><li><a href="/ep/227/">夜空中的滑翔翼！飛鼠的粉紅螢光與空氣動力學秘密</a> <span class="tag vip">👑 訂閱收聽</span></li><li><a href="/ep/226/">最不像鳥的鳥！奇異鳥的生存黑科技與巨蛋之謎</a> <span class="tag vip">👑 訂閱收聽</span></li><li><a href="/ep/222/">蜂鳥特種部隊：挑戰物理極限的生物戰鬥機</a> <span class="tag vip">👑 訂閱收聽</span></li><li><a href="/ep/215/">天空的紅心與海上的強盜：解密軍艦鳥的極限生存術</a> <span class="tag">▶ 免費聽</span></li><li><a href="/ep/193/">🪽 解鎖天空之王的祕密：鳥類飛行的科學大冒險</a> <span class="tag">▶ 免費聽</span></li><li><a href="/ep/192/">🥚 鳥類的生活史：從巨蛋奇觀到萬里長征</a> <span class="tag">▶ 免費聽</span></li><li><a href="/ep/191/">🐦 飛翔的奇蹟：鳥類世界的奧秘大解密</a> <span class="tag">▶ 免費聽</span></li><li><a href="/ep/c5/">🏁 極速奧運會：獵豹、遊隼與旗魚的物理戰</a> <span class="tag">▶ 免費聽</span></li></ul><p><a href="/isle/sky/">看天空冰原島全部 13 集 →</a></p></section>
@@ -91,6 +97,24 @@ footer{color:var(--muted);font-size:14px;margin:24px 0 8px}
 <footer>《科學好好聽》是給 4 到 12 歲孩子聽的科普 Podcast。前往 <a href="https://xn--5usa33m461dd8g.app/">科學好好聽官網（科普伴讀）</a>，或在 <a href="https://podcasts.apple.com/tw/podcast/id1812447277">Apple Podcasts</a>、<a href="https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv">Spotify</a> 收聽。<br><a href="/">科學好好聽-宇宙島</a>：每一集故事都是住在浮空島上的小居民。聽完到 <a href="https://lab.kidsci.app/">科學好好聽 實驗遊戲</a> 動手玩科學。</footer>
 </div>
 <script>
+// 點擊才載入第三方播放器（Apple Podcasts / YouTube），讓靜態頁秒開、不卡 Googlebot 檢索
+document.addEventListener('click', (ev) => {
+  const b = ev.target.closest('[data-embed-src]'); if (!b) return;
+  const f = document.createElement('iframe');
+  f.title = b.dataset.embedTitle || '播放器';
+  f.src = b.dataset.embedSrc;
+  if (b.dataset.embedVideo) {
+    f.className = 'video';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    b.replaceWith(f);
+  } else {
+    f.allow = 'autoplay *; encrypted-media *; clipboard-write';
+    f.setAttribute('sandbox', 'allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation');
+    b.parentNode.replaceWith(f);
+  }
+});
 // 分享：手機打開系統分享選單（LINE、Facebook……），電腦複製網址；分享的是這一頁的正式網址
 document.addEventListener('click', (ev) => {
   const b = ev.target.closest('[data-share]'); if (!b) return;

@@ -53,6 +53,12 @@ h2{font-size:20px;margin:0 0 10px}
 .captain p{margin:0}
 .label{color:var(--orange);font-weight:700;font-size:15px;margin:0 0 4px}
 iframe{width:100%;max-width:660px;height:175px;border:0;border-radius:12px;margin-top:6px;background:#fff}
+.embed-facade{margin-top:10px}
+.embed-facade button{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border:0;border-radius:12px;background:linear-gradient(90deg,#f6c27a,#f2b38a);color:#1b1d33;font:inherit;font-weight:700;cursor:pointer}
+.embed-facade button:hover{filter:brightness(1.05)}
+.video-facade{position:relative;display:block;width:100%;max-width:660px;padding:0;border:0;border-radius:12px;overflow:hidden;cursor:pointer;background:#000;margin-top:8px}
+.video-facade img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;opacity:.92}
+.video-facade span{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(0deg,#0009,transparent 55%);color:#fff;font:700 18px/1 system-ui,sans-serif;text-shadow:0 2px 10px #000}
 .buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .btn{display:inline-block;padding:10px 18px;border-radius:12px;text-decoration:none;font-weight:700;color:#1b1d33;background:var(--teal)}
 .btn.go{background:linear-gradient(90deg,#f6c27a,#f2b38a);font-size:18px}
@@ -83,7 +89,7 @@ footer{color:var(--muted);font-size:14px;margin:24px 0 8px}
 <p class="meta">住在 <a href="/isle/moon/">🌙 月亮島</a></p></div></div>
 </article>
 <section class="card"><div class="captain"><img src="/assets/avatar-captain.png" alt="科學隊長" width="56" height="56"><div><p class="label">科學隊長的小介紹</p><p>有沒有覺得很神氣，每次出門玩，爸爸媽媽車上的導航總能精準找到路？這可不是仙子的魔法，而是天上有24位住在兩萬公里高空的「宇宙偵探」在幫忙喔！他們會跟我們的手機玩一種跟光一樣快的「計時遊戲」。趕快穿上太空衣，跟著隊長和博士一起揭開GPS的秘密吧！</p></div></div></section>
-<section class="card"><h2>🎧 收聽這一集</h2><p class="meta">▶ 免費聽！直接在這裡播放，或到 App 按「追蹤」，新的一集就會自己出現。另外還有 77 集訂閱收聽的故事，訂閱第一個月免費。</p><iframe title="用 Apple Podcasts 收聽：宇宙偵探找找看：GPS如何從兩萬公里的太空找到你？" src="https://embed.podcasts.apple.com/tw/podcast/%E5%85%AC%E9%96%8B-%E5%AE%87%E5%AE%99%E5%81%B5%E6%8E%A2%E6%89%BE%E6%89%BE%E7%9C%8B-gps%E5%A6%82%E4%BD%95%E5%BE%9E%E5%85%A9%E8%90%AC%E5%85%AC%E9%87%8C%E7%9A%84%E5%A4%AA%E7%A9%BA%E6%89%BE%E5%88%B0%E4%BD%A0-ep-80/id1812447277?i=1000774614359&amp;theme=light" loading="lazy" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"></iframe><div class="buttons"><a class="btn" href="https://podcasts.apple.com/tw/podcast/%E5%85%AC%E9%96%8B-%E5%AE%87%E5%AE%99%E5%81%B5%E6%8E%A2%E6%89%BE%E6%89%BE%E7%9C%8B-gps%E5%A6%82%E4%BD%95%E5%BE%9E%E5%85%A9%E8%90%AC%E5%85%AC%E9%87%8C%E7%9A%84%E5%A4%AA%E7%A9%BA%E6%89%BE%E5%88%B0%E4%BD%A0-ep-80/id1812447277?i=1000774614359" rel="noopener">🍎 Apple Podcasts</a><a class="btn" href="https://open.spotify.com/episode/2LqGBlqIf2OklCmBbf0Lgz" rel="noopener">🟢 Spotify</a></div></section>
+<section class="card"><h2>🎧 收聽這一集</h2><p class="meta">▶ 免費聽！直接在這裡播放，或到 App 按「追蹤」，新的一集就會自己出現。另外還有 77 集訂閱收聽的故事，訂閱第一個月免費。</p><div class="embed-facade"><button type="button" data-podcast data-embed-src="https://embed.podcasts.apple.com/tw/podcast/%E5%85%AC%E9%96%8B-%E5%AE%87%E5%AE%99%E5%81%B5%E6%8E%A2%E6%89%BE%E6%89%BE%E7%9C%8B-gps%E5%A6%82%E4%BD%95%E5%BE%9E%E5%85%A9%E8%90%AC%E5%85%AC%E9%87%8C%E7%9A%84%E5%A4%AA%E7%A9%BA%E6%89%BE%E5%88%B0%E4%BD%A0-ep-80/id1812447277?i=1000774614359&amp;theme=light" data-embed-title="用 Apple Podcasts 收聽：宇宙偵探找找看：GPS如何從兩萬公里的太空找到你？">▶ 在網頁直接播放這一集（Apple Podcasts）</button></div><div class="buttons"><a class="btn" href="https://podcasts.apple.com/tw/podcast/%E5%85%AC%E9%96%8B-%E5%AE%87%E5%AE%99%E5%81%B5%E6%8E%A2%E6%89%BE%E6%89%BE%E7%9C%8B-gps%E5%A6%82%E4%BD%95%E5%BE%9E%E5%85%A9%E8%90%AC%E5%85%AC%E9%87%8C%E7%9A%84%E5%A4%AA%E7%A9%BA%E6%89%BE%E5%88%B0%E4%BD%A0-ep-80/id1812447277?i=1000774614359" rel="noopener">🍎 Apple Podcasts</a><a class="btn" href="https://open.spotify.com/episode/2LqGBlqIf2OklCmBbf0Lgz" rel="noopener">🟢 Spotify</a></div></section>
 <section class="card"><h2>🎮 聽完來玩實驗遊戲</h2><p class="meta">闖關、收集、破案！動手玩，就知道故事裡的科學是怎麼回事。</p><div class="buttons"><a class="btn go" href="https://lab.kidsci.app/gpsfind/">🎮 GPS 偵探找小狗</a></div></section>
 <section class="card"><h2>🚀 到宇宙島找這位小居民</h2><p class="meta">每一集故事都住在浮空島上。坐火箭到月亮島，拖曳轉動畫面，還能拜訪其他故事。</p>
 <div class="buttons"><a class="btn go" href="/#ch=80">到宇宙島看這一集</a></div></section>
@@ -92,6 +98,24 @@ footer{color:var(--muted);font-size:14px;margin:24px 0 8px}
 <footer>《科學好好聽》是給 4 到 12 歲孩子聽的科普 Podcast。前往 <a href="https://xn--5usa33m461dd8g.app/">科學好好聽官網（科普伴讀）</a>，或在 <a href="https://podcasts.apple.com/tw/podcast/id1812447277">Apple Podcasts</a>、<a href="https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv">Spotify</a> 收聽。<br><a href="/">科學好好聽-宇宙島</a>：每一集故事都是住在浮空島上的小居民。聽完到 <a href="https://lab.kidsci.app/">科學好好聽 實驗遊戲</a> 動手玩科學。</footer>
 </div>
 <script>
+// 點擊才載入第三方播放器（Apple Podcasts / YouTube），讓靜態頁秒開、不卡 Googlebot 檢索
+document.addEventListener('click', (ev) => {
+  const b = ev.target.closest('[data-embed-src]'); if (!b) return;
+  const f = document.createElement('iframe');
+  f.title = b.dataset.embedTitle || '播放器';
+  f.src = b.dataset.embedSrc;
+  if (b.dataset.embedVideo) {
+    f.className = 'video';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    b.replaceWith(f);
+  } else {
+    f.allow = 'autoplay *; encrypted-media *; clipboard-write';
+    f.setAttribute('sandbox', 'allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation');
+    b.parentNode.replaceWith(f);
+  }
+});
 // 分享：手機打開系統分享選單（LINE、Facebook……），電腦複製網址；分享的是這一頁的正式網址
 document.addEventListener('click', (ev) => {
   const b = ev.target.closest('[data-share]'); if (!b) return;

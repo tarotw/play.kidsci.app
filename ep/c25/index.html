@@ -53,6 +53,12 @@ h2{font-size:20px;margin:0 0 10px}
 .captain p{margin:0}
 .label{color:var(--orange);font-weight:700;font-size:15px;margin:0 0 4px}
 iframe{width:100%;max-width:660px;height:175px;border:0;border-radius:12px;margin-top:6px;background:#fff}
+.embed-facade{margin-top:10px}
+.embed-facade button{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border:0;border-radius:12px;background:linear-gradient(90deg,#f6c27a,#f2b38a);color:#1b1d33;font:inherit;font-weight:700;cursor:pointer}
+.embed-facade button:hover{filter:brightness(1.05)}
+.video-facade{position:relative;display:block;width:100%;max-width:660px;padding:0;border:0;border-radius:12px;overflow:hidden;cursor:pointer;background:#000;margin-top:8px}
+.video-facade img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;opacity:.92}
+.video-facade span{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(0deg,#0009,transparent 55%);color:#fff;font:700 18px/1 system-ui,sans-serif;text-shadow:0 2px 10px #000}
 .buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .btn{display:inline-block;padding:10px 18px;border-radius:12px;text-decoration:none;font-weight:700;color:#1b1d33;background:var(--teal)}
 .btn.go{background:linear-gradient(90deg,#f6c27a,#f2b38a);font-size:18px}
@@ -83,7 +89,7 @@ footer{color:var(--muted);font-size:14px;margin:24px 0 8px}
 <p class="meta">住在 <a href="/isle/scientists/">🍎 科學家小鎮</a></p></div></div>
 </article>
 <section class="card"><div class="captain"><img src="/assets/avatar-captain.png" alt="科學隊長" width="56" height="56"><div><p class="label">科學隊長的小介紹</p><p>你知道嗎？牛頓在 23 歲那年遇上了可怕的大瘟疫，被迫回鄉「在家休息」，沒想到這段宅在農莊的日子，竟然成了改變整個人類歷史的「科學奇蹟年」！他不只從一顆蘋果悟出了連月亮都管得著的萬有引力，還用超酷的「大砲思想實驗」解釋了為什麼人造衛星永遠掉不下來！快來聽聽這位科學巨人的超狂傳奇</p></div></div></section>
-<section class="card"><h2>🎧 收聽這一集</h2><p class="meta">▶ 免費聽！直接在這裡播放，或到 App 按「追蹤」，新的一集就會自己出現。另外還有 77 集訂閱收聽的故事，訂閱第一個月免費。</p><iframe title="用 Apple Podcasts 收聽：蘋果砸出的宇宙秘密！牛頓奇蹟年與萬有引力的誕生" src="https://embed.podcasts.apple.com/tw/podcast/%E7%89%9B%E9%A0%93%E5%B0%88%E8%BC%AF-%E4%B8%8A-%E8%98%8B%E6%9E%9C%E7%A0%B8%E5%87%BA%E7%9A%84%E5%AE%87%E5%AE%99%E7%A7%98%E5%AF%86-%E7%89%9B%E9%A0%93%E5%A5%87%E8%B9%9F%E5%B9%B4%E8%88%87%E8%90%AC%E6%9C%89%E5%BC%95%E5%8A%9B%E7%9A%84%E8%AA%95%E7%94%9F-vip-25/id1812447277?i=1000783702335&amp;theme=light" loading="lazy" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"></iframe><div class="buttons"><a class="btn" href="https://podcasts.apple.com/tw/podcast/%E7%89%9B%E9%A0%93%E5%B0%88%E8%BC%AF-%E4%B8%8A-%E8%98%8B%E6%9E%9C%E7%A0%B8%E5%87%BA%E7%9A%84%E5%AE%87%E5%AE%99%E7%A7%98%E5%AF%86-%E7%89%9B%E9%A0%93%E5%A5%87%E8%B9%9F%E5%B9%B4%E8%88%87%E8%90%AC%E6%9C%89%E5%BC%95%E5%8A%9B%E7%9A%84%E8%AA%95%E7%94%9F-vip-25/id1812447277?i=1000783702335" rel="noopener">🍎 Apple Podcasts</a><a class="btn" href="https://open.spotify.com/episode/7kgOAPIwzpAhsPod2sf8WU" rel="noopener">🟢 Spotify</a></div></section>
+<section class="card"><h2>🎧 收聽這一集</h2><p class="meta">▶ 免費聽！直接在這裡播放，或到 App 按「追蹤」，新的一集就會自己出現。另外還有 77 集訂閱收聽的故事，訂閱第一個月免費。</p><div class="embed-facade"><button type="button" data-podcast data-embed-src="https://embed.podcasts.apple.com/tw/podcast/%E7%89%9B%E9%A0%93%E5%B0%88%E8%BC%AF-%E4%B8%8A-%E8%98%8B%E6%9E%9C%E7%A0%B8%E5%87%BA%E7%9A%84%E5%AE%87%E5%AE%99%E7%A7%98%E5%AF%86-%E7%89%9B%E9%A0%93%E5%A5%87%E8%B9%9F%E5%B9%B4%E8%88%87%E8%90%AC%E6%9C%89%E5%BC%95%E5%8A%9B%E7%9A%84%E8%AA%95%E7%94%9F-vip-25/id1812447277?i=1000783702335&amp;theme=light" data-embed-title="用 Apple Podcasts 收聽：蘋果砸出的宇宙秘密！牛頓奇蹟年與萬有引力的誕生">▶ 在網頁直接播放這一集（Apple Podcasts）</button></div><div class="buttons"><a class="btn" href="https://podcasts.apple.com/tw/podcast/%E7%89%9B%E9%A0%93%E5%B0%88%E8%BC%AF-%E4%B8%8A-%E8%98%8B%E6%9E%9C%E7%A0%B8%E5%87%BA%E7%9A%84%E5%AE%87%E5%AE%99%E7%A7%98%E5%AF%86-%E7%89%9B%E9%A0%93%E5%A5%87%E8%B9%9F%E5%B9%B4%E8%88%87%E8%90%AC%E6%9C%89%E5%BC%95%E5%8A%9B%E7%9A%84%E8%AA%95%E7%94%9F-vip-25/id1812447277?i=1000783702335" rel="noopener">🍎 Apple Podcasts</a><a class="btn" href="https://open.spotify.com/episode/7kgOAPIwzpAhsPod2sf8WU" rel="noopener">🟢 Spotify</a></div></section>
 <section class="card"><h2>🚀 到宇宙島找這位小居民</h2><p class="meta">每一集故事都住在浮空島上。坐火箭到科學家小鎮，拖曳轉動畫面，還能拜訪其他故事。</p>
 <div class="buttons"><a class="btn go" href="/#ch=c25">到宇宙島看這一集</a></div></section>
 <section class="card"><h2>🍎 科學家小鎮的其他故事</h2><ul class="eps"><li><a href="/ep/c29/">🫀 拿自己身體當實驗的瘋狂醫學天才：維爾納．福斯曼與心導管技術的生死冒險</a> <span class="tag vip">👑 訂閱收聽</span></li><li><a href="/ep/c27/">🔭 磨鏡片、發明微積分、抓偽幣！牛頓的跨界神操作大結局</a> <span class="tag">▶ 免費聽</span></li><li><a href="/ep/c26/">⚙️ 公車急煞、彩虹密碼與火箭升空！牛頓三大運動定律與光的魔法</a> <span class="tag vip">👑 訂閱收聽</span></li><li><a href="/ep/c23/">🧪 被老師打最低分的論文，最後得了諾貝爾獎！斯萬特．阿瑞尼斯的科學逆襲故事</a> <span class="tag vip">👑 訂閱收聽</span></li><li><a href="/ep/c21/">🛁 泡澡泡出靈感的瘋狂發明家（上）：阿基米德與「Eureka!」的皇冠密碼與浮力傳奇</a> <span class="tag">▶ 免費聽</span></li></ul><p><a href="/isle/scientists/">看科學家小鎮全部 6 集 →</a></p></section>
@@ -91,6 +97,24 @@ footer{color:var(--muted);font-size:14px;margin:24px 0 8px}
 <footer>《科學好好聽》是給 4 到 12 歲孩子聽的科普 Podcast。前往 <a href="https://xn--5usa33m461dd8g.app/">科學好好聽官網（科普伴讀）</a>，或在 <a href="https://podcasts.apple.com/tw/podcast/id1812447277">Apple Podcasts</a>、<a href="https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv">Spotify</a> 收聽。<br><a href="/">科學好好聽-宇宙島</a>：每一集故事都是住在浮空島上的小居民。聽完到 <a href="https://lab.kidsci.app/">科學好好聽 實驗遊戲</a> 動手玩科學。</footer>
 </div>
 <script>
+// 點擊才載入第三方播放器（Apple Podcasts / YouTube），讓靜態頁秒開、不卡 Googlebot 檢索
+document.addEventListener('click', (ev) => {
+  const b = ev.target.closest('[data-embed-src]'); if (!b) return;
+  const f = document.createElement('iframe');
+  f.title = b.dataset.embedTitle || '播放器';
+  f.src = b.dataset.embedSrc;
+  if (b.dataset.embedVideo) {
+    f.className = 'video';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    b.replaceWith(f);
+  } else {
+    f.allow = 'autoplay *; encrypted-media *; clipboard-write';
+    f.setAttribute('sandbox', 'allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation');
+    b.parentNode.replaceWith(f);
+  }
+});
 // 分享：手機打開系統分享選單（LINE、Facebook……），電腦複製網址；分享的是這一頁的正式網址
 document.addEventListener('click', (ev) => {
   const b = ev.target.closest('[data-share]'); if (!b) return;

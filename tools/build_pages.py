@@ -92,6 +92,12 @@ h2{font-size:20px;margin:0 0 10px}
 .captain p{margin:0}
 .label{color:var(--orange);font-weight:700;font-size:15px;margin:0 0 4px}
 iframe{width:100%;max-width:660px;height:175px;border:0;border-radius:12px;margin-top:6px;background:#fff}
+.embed-facade{margin-top:10px}
+.embed-facade button{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border:0;border-radius:12px;background:linear-gradient(90deg,#f6c27a,#f2b38a);color:#1b1d33;font:inherit;font-weight:700;cursor:pointer}
+.embed-facade button:hover{filter:brightness(1.05)}
+.video-facade{position:relative;display:block;width:100%;max-width:660px;padding:0;border:0;border-radius:12px;overflow:hidden;cursor:pointer;background:#000;margin-top:8px}
+.video-facade img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;opacity:.92}
+.video-facade span{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(0deg,#0009,transparent 55%);color:#fff;font:700 18px/1 system-ui,sans-serif;text-shadow:0 2px 10px #000}
 .buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .btn{display:inline-block;padding:10px 18px;border-radius:12px;text-decoration:none;font-weight:700;color:#1b1d33;background:var(--teal)}
 .btn.go{background:linear-gradient(90deg,#f6c27a,#f2b38a);font-size:18px}
@@ -151,6 +157,24 @@ def page(*, title: str, desc: str, url: str, image: str, image_alt: str, ld: lis
 <footer>《科學好好聽》是給 4 到 12 歲孩子聽的科普 Podcast。前往 <a href="https://xn--5usa33m461dd8g.app/">科學好好聽官網（科普伴讀）</a>，或在 <a href="https://podcasts.apple.com/tw/podcast/id1812447277">Apple Podcasts</a>、<a href="https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv">Spotify</a> 收聽。<br><a href="/">科學好好聽-宇宙島</a>：每一集故事都是住在浮空島上的小居民。聽完到 <a href="https://lab.kidsci.app/">科學好好聽 實驗遊戲</a> 動手玩科學。</footer>
 </div>
 <script>
+// 點擊才載入第三方播放器（Apple Podcasts / YouTube），讓靜態頁秒開、不卡 Googlebot 檢索
+document.addEventListener('click', (ev) => {{
+  const b = ev.target.closest('[data-embed-src]'); if (!b) return;
+  const f = document.createElement('iframe');
+  f.title = b.dataset.embedTitle || '播放器';
+  f.src = b.dataset.embedSrc;
+  if (b.dataset.embedVideo) {{
+    f.className = 'video';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    b.replaceWith(f);
+  }} else {{
+    f.allow = 'autoplay *; encrypted-media *; clipboard-write';
+    f.setAttribute('sandbox', 'allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation');
+    b.parentNode.replaceWith(f);
+  }}
+}});
 // 分享：手機打開系統分享選單（LINE、Facebook……），電腦複製網址；分享的是這一頁的正式網址
 document.addEventListener('click', (ev) => {{
   const b = ev.target.closest('[data-share]'); if (!b) return;
@@ -237,8 +261,7 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
             if from_curiosity:
                 tags = f'<span class="tag">🚀 好奇號・宇宙大冒險{esc("・" + e["series"]) if e.get("series") else ""}</span>' + tags
             embed = apple_embed(listen.get("apple")) if not vip else None
-            player = (f'<iframe title="用 Apple Podcasts 收聽：{esc(title)}" src="{esc(embed)}" loading="lazy" allow="autoplay *; encrypted-media *; clipboard-write" '
-                      'sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"></iframe>') if embed else ""
+            player = (f'<div class="embed-facade"><button type="button" data-podcast data-embed-src="{esc(embed)}" data-embed-title="用 Apple Podcasts 收聽：{esc(title)}">▶ 在網頁直接播放這一集（Apple Podcasts）</button></div>') if embed else ""
             buttons = "".join(f'<a class="btn" href="{esc(listen[k])}" rel="noopener">{label}{" 訂閱收聽" if vip else ""}</a>' for k, label in (("apple", "🍎 Apple Podcasts"), ("spotify", "🟢 Spotify")) if listen.get(k))
             how = (f"👑 這一集是訂閱收聽：在 Apple Podcasts 或 Spotify 訂閱「{name}」，就能聽完整集，還能解鎖全部 {n_sub} 集訂閱收聽的故事。<strong class=\"gift\">🎁 訂閱第一個月免費，先聽聽看再決定！</strong>" if vip
                    else f"▶ 免費聽！直接在這裡播放，或到 App 按「追蹤」，新的一集就會自己出現。另外還有 {n_sub} 集訂閱收聽的故事，訂閱第一個月免費。")
@@ -247,8 +270,7 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
                      + '</div></section>\n') if any(lab.get("game") for lab in e.get("labs") or []) else ""
             videos = e.get("videos") or []
             watch = (f'<section class="card"><h2>🎬 看這一集的動畫</h2>'
-                     + "".join(f'<iframe class="video" title="{esc(v["title"])}" src="https://www.youtube-nocookie.com/embed/{esc(v["id"])}?rel=0" loading="lazy" '
-                               'allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>'
+                     + "".join(f'<button type="button" class="video-facade" data-video="{esc(code)}" data-code="{esc(code)}" data-embed-video="1" data-embed-src="https://www.youtube-nocookie.com/embed/{esc(v["id"])}?autoplay=1&rel=0" data-embed-title="{esc(v["title"])}"><img src="{esc("/" + v["thumb"] if v.get("thumb") else "https://i.ytimg.com/vi/" + v["id"] + "/hqdefault.jpg")}" alt="{esc(v["title"])}" width="640" height="360" loading="lazy"><span>▶ 點擊播放動畫</span></button>'
                                f'<p class="meta"><a href="https://www.youtube.com/watch?v={esc(v["id"])}" rel="noopener">在 YouTube 看：{esc(v["title"])}</a></p>' for v in videos)
                      + (f'<p class="meta">更多動畫住在 <a href="/isle/{anim["id"]}/">{esc(anim["emoji"])} {esc(anim["name"])}</a></p>' if anim else "") + '</section>\n') if videos else ""
             others = sorted((x for x in eps if x["code"] != code), key=newest)[:12]
