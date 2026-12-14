@@ -1,6 +1,6 @@
 # 科學好好聽-宇宙島
 
-> 《科學好好聽》是台灣的繁體中文兒童科普 Podcast，給 4 到 12 歲的孩子和家長。宇宙島（https://play.kidsci.app/）把 240 集科學故事變成住在 3D 浮空島上的小居民：一座島一個主題（恐龍、動物、深海、太空、人體、物理、科技…），每一集都有自己的介紹頁，可以連到 Apple Podcasts、Spotify 收聽（164 集免費）。
+> 《科學好好聽》是台灣的繁體中文兒童科普 Podcast，給 4 到 12 歲的孩子和家長。宇宙島（https://play.kidsci.app/）把 241 集科學故事變成住在 3D 浮空島上的小居民：一座島一個主題（恐龍、動物、深海、太空、人體、物理、科技…），每一集都有自己的介紹頁，可以連到 Apple Podcasts、Spotify 收聽（164 集免費）。
 
 - 收聽：[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1812447277)、[Spotify](https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv)
 - 每一集的介紹頁：https://play.kidsci.app/ep/<集數代碼>/（例如 https://play.kidsci.app/ep/117/）
@@ -292,10 +292,16 @@
 - 介紹：你知道地表上最強的「機甲戰士」是誰嗎？答案就是鱷魚！它們穿著厚厚的骨甲，眼睛自帶護目鏡，甚至可以一年不吃東西！快跟著科學隊長一起來看看這群從恐龍時代活到現在的生存大師吧！
 - 實驗遊戲：[鱷魚的兩道進光控制](https://lab.kidsci.app/croceye/)
 
-## 🐾 動物大觀園島（18 集）
+## 🐾 動物大觀園島（19 集）
 
 歡迎光臨動物大觀園！這裡的居民最多，還有摩天輪可以坐。
 島的頁面：https://play.kidsci.app/isle/zoo/
+
+### 超級建築師：蜘蛛結網的秘密工程與科學奇蹟
+- 介紹頁：https://play.kidsci.app/ep/261/
+- 2026-12-13、VIP 訂閱集數
+- 介紹：你以為蜘蛛網只是用來抓蟲的嗎？那你就太小看這群大自然的頂級建築師了！從能擋住波音747的超強蜘蛛絲，到會「撒網捕魚」的鬼面蛛，還有科學家利用山羊奶擠出蜘蛛絲的奇特研究，這一集要帶你進入一個驚人的微型工程世界！快跟著科學隊長與好奇博士，一起揭開蜘蛛網背後的數學與高科技秘密吧！
+- 實驗遊戲：[蜘蛛絲材料實驗室](https://lab.kidsci.app/silklab/)、[蜘蛛網是振動訊息網](https://lab.kidsci.app/webpulse/)、[蜘蛛網的幾何工作台](https://lab.kidsci.app/webgeom/)
 
 ### 從「孤僻宅男」到「瘋狂暴徒」：蝗蟲變身真相與科技圍剿戰
 - 介紹頁：https://play.kidsci.app/ep/248/

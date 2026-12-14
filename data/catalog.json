@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T10:17:29Z",
+ "generated": "2026-12-14T06:04:09Z",
  "shows": {
   "curiosity": {
    "name": "科學好好聽：好奇號・宇宙大冒險",
@@ -4527,6 +4527,45 @@
     }
    ],
    "artworkLocal": "assets/episode-covers/b766b67808aae60c81ff.jpg"
+  },
+  {
+   "code": "261",
+   "title": "超級建築師：蜘蛛結網的秘密工程與科學奇蹟",
+   "home": "l03",
+   "zone": "動物大觀園",
+   "also": [],
+   "state": "subscriber",
+   "listen": {
+    "apple": "https://podcasts.apple.com/tw/podcast/%E8%B6%85%E7%B4%9A%E5%BB%BA%E7%AF%89%E5%B8%AB-%E8%9C%98%E8%9B%9B%E7%B5%90%E7%B6%B2%E7%9A%84%E7%A7%98%E5%AF%86%E5%B7%A5%E7%A8%8B%E8%88%87%E7%A7%91%E5%AD%B8%E5%A5%87%E8%B9%9F-ep-261/id1812447277?i=1000807137663",
+    "spotify": "https://open.spotify.com/episode/55CLazj7TJ6mLoxpzGiSVZ",
+    "pubDate": "2026-12-13T22:00:00Z"
+   },
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/0b/28/04/0b280479-102b-94de-0f16-a5f9d40b9eed/0ee76d7f-ca5d-46d3-a644-5b0bec014cfe.jpg/600x600bb.jpg",
+   "intro": "你以為蜘蛛網只是用來抓蟲的嗎？那你就太小看這群大自然的頂級建築師了！從能擋住波音747的超強蜘蛛絲，到會「撒網捕魚」的鬼面蛛，還有科學家利用山羊奶擠出蜘蛛絲的奇特研究，這一集要帶你進入一個驚人的微型工程世界！快跟著科學隊長與好奇博士，一起揭開蜘蛛網背後的數學與高科技秘密吧！",
+   "labs": [
+    {
+     "id": "E05",
+     "title": "蜘蛛絲材料實驗室",
+     "question": "很難拉斷，就一定最能接住小球嗎？",
+     "url": "https://lab.kidsci.app/silklab/",
+     "game": false
+    },
+    {
+     "id": "E06",
+     "title": "蜘蛛網是振動訊息網",
+     "question": "碰到哪裡？蜘蛛附近能收到什麼？",
+     "url": "https://lab.kidsci.app/webpulse/",
+     "game": false
+    },
+    {
+     "id": "F01",
+     "title": "蜘蛛網的幾何工作台",
+     "question": "同樣大的網，多繞幾圈會多用多少絲？",
+     "url": "https://lab.kidsci.app/webgeom/",
+     "game": false
+    }
+   ],
+   "artworkLocal": "assets/episode-covers/073cf19155a0f89dcdbf.jpg"
   },
   {
    "code": "50",

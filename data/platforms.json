@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T10:17:29Z",
+ "generated": "2026-12-14T06:04:09Z",
  "firstory": {
   "https://open.firstory.fm/story/cmdpx4cur00cq01xld19aha50": {
    "spotify": "https://open.spotify.com/episode/3LeJFdsCDBCpJGKXBftJ8v",
@@ -754,7 +754,7 @@
  },
  "apple": {
   "show": "https://podcasts.apple.com/tw/podcast/%E7%A7%91%E5%AD%B8%E5%A5%BD%E5%A5%BD%E8%81%BD/id1812447277",
-  "total": 235,
+  "total": 236,
   "episodes": [
    {
     "title": "〈登月大冒險：阿波羅 11 號、史上最強火箭與人類的一大步｜EP.117〉",
@@ -3071,6 +3071,15 @@
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7e/6e/cb/7e6ecb5f-1388-aef5-53b6-4048506644ea/mza_17629350546527147324.jpg/600x600bb.jpg",
     "sub": false,
     "intro": "你腳下的土地竟然在偷偷移動？而且速度跟你的指甲長大一樣慢？原來地球表面是由好多片巨大的「板塊」組成的。當這些拼圖互相推擠、分開或是擦肩而過時，就會發生神奇的大事！快跟著我們一起來看看地球是怎麼玩這場「板塊大冒險」的！"
+   },
+   {
+    "title": "〈超級建築師：蜘蛛結網的秘密工程與科學奇蹟｜EP.261〉",
+    "url": "https://podcasts.apple.com/tw/podcast/%E8%B6%85%E7%B4%9A%E5%BB%BA%E7%AF%89%E5%B8%AB-%E8%9C%98%E8%9B%9B%E7%B5%90%E7%B6%B2%E7%9A%84%E7%A7%98%E5%AF%86%E5%B7%A5%E7%A8%8B%E8%88%87%E7%A7%91%E5%AD%B8%E5%A5%87%E8%B9%9F-ep-261/id1812447277?i=1000807137663",
+    "guid": "cmxkfrz86000k01yn2w9s32k2",
+    "date": "2026-12-13T22:00:00Z",
+    "intro": "你以為蜘蛛網只是用來抓蟲的嗎？那你就太小看這群大自然的頂級建築師了！從能擋住波音747的超強蜘蛛絲，到會「撒網捕魚」的鬼面蛛，還有科學家利用山羊奶擠出蜘蛛絲的奇特研究，這一集要帶你進入一個驚人的微型工程世界！快跟著科學隊長與好奇博士，一起揭開蜘蛛網背後的數學與高科技秘密吧！",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/0b/28/04/0b280479-102b-94de-0f16-a5f9d40b9eed/0ee76d7f-ca5d-46d3-a644-5b0bec014cfe.jpg/600x600bb.jpg",
+    "sub": true
    }
   ],
   "searched": {
@@ -3147,6 +3156,11 @@
   "show": "https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv",
   "source": "api",
   "episodes": [
+   {
+    "title": "〈超級建築師：蜘蛛結網的秘密工程與科學奇蹟｜EP.261〉",
+    "url": "https://open.spotify.com/episode/55CLazj7TJ6mLoxpzGiSVZ",
+    "date": "2026-12-13"
+   },
    {
     "title": "〈地球板塊(下)｜地底的律動：地震怎麼來？海嘯有多可怕？｜EP.128〉",
     "url": "https://open.spotify.com/episode/2JqDn84GKZkj7FvriOnFwu",
@@ -4350,11 +4364,11 @@
   ]
  },
  "log": [
-  "Firstory 單集頁：這次看了 1 頁；150 集裡有 Spotify 連結 150 集、Apple 連結 93 集",
-  "Apple：節目共 235 集；Lookup 拿到 153 集",
-  "Apple 網頁：全部 232 集，其中訂閱者專屬 76 集",
-  "Apple：一集一集搜尋 0 集；全部共 233 集（之前 233 集）",
+  "Firstory 單集頁：這次看了 0 頁；150 集裡有 Spotify 連結 150 集、Apple 連結 93 集",
+  "Apple：節目共 236 集；Lookup 拿到 153 集",
+  "Apple 網頁：全部 233 集，其中訂閱者專屬 77 集",
+  "Apple：一集一集搜尋 0 集；全部共 234 集（之前 233 集）",
   "Spotify 節目 ID：1eyISRdcgDTwZqIqrP1qKv",
-  "Spotify API：240 集"
+  "Spotify API：241 集"
  ]
 }
