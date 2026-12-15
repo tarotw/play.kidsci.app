@@ -32,20 +32,24 @@
     } catch (e) {}
   }
 
+  var fbListenSent = {};
   function fbSend(name, p) {
     if (typeof window.fbq !== 'function') return;
     try {
-      if (name === 'listen_click' || name === 'podcast_embed_play') {
+      if (name === 'listen_click' || name === 'podcast_embed_play' || name === 'podcast_embed_open') {
+        var epKey = (p.episode_code || state.ep || location.pathname) + ':' + (name === 'listen_click' ? (p.platform || 'link') : 'embed');
+        if (fbListenSent[epKey]) return;
+        fbListenSent[epKey] = 1;
         window.fbq('trackCustom', 'ListenPlay', {
           source_event: name,
           platform: p.platform || 'apple_embed',
-          episode_code: p.episode_code || '',
+          episode_code: p.episode_code || state.ep || '',
           placement: p.placement || '',
         });
       } else if (name === 'lab_open') {
         window.fbq('trackCustom', 'LabOpen', {
           lab_slug: p.lab_slug || '',
-          episode_code: p.episode_code || '',
+          episode_code: p.episode_code || state.ep || '',
           placement: p.placement || '',
         });
       } else if (name === 'episode_open') {
@@ -79,6 +83,9 @@
   // 第一次瀏覽自己送：網址保留 utm／fbclid，來源才算得對
   gtag('config', ID, { send_page_view: false, page_title: title(), content_group: group });
   gtag('event', 'page_view', { page_title: title(), page_location: location.href, content_group: group });
+  if (group === 'ep_page' && staticCode) {
+    fbSend('episode_open', { episode_code: staticCode });
+  }
 
   /** 3D 裡的虛擬網頁；同一頁連續送只算一次 */
   function page(p, t, extra) {
