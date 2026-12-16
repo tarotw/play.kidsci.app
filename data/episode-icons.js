@@ -396,6 +396,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "icon": "🌏",
     "subject": "板塊構造（聚合、張裂、錯動三種板塊邊界）"
   },
+  "129": {
+    "title": "地底偵探隊：P波與S波的悄悄話",
+    "contentKey": "102:26912c90",
+    "icon": "〰️",
+    "subject": "地震波（P 波、S 波）、地球內部和規模與震度"
+  },
   "150": {
     "title": "生物演化歷程：從單細胞到恐龍霸主 (上集)",
     "contentKey": "233:77545205",
