@@ -1,6 +1,6 @@
 # 科學好好聽-宇宙島
 
-> 《科學好好聽》是台灣的繁體中文兒童科普 Podcast，給 4 到 12 歲的孩子和家長。宇宙島（https://play.kidsci.app/）把 241 集科學故事變成住在 3D 浮空島上的小居民：一座島一個主題（恐龍、動物、深海、太空、人體、物理、科技…），每一集都有自己的介紹頁，可以連到 Apple Podcasts、Spotify 收聽（164 集免費）。
+> 《科學好好聽》是台灣的繁體中文兒童科普 Podcast，給 4 到 12 歲的孩子和家長。宇宙島（https://play.kidsci.app/）把 242 集科學故事變成住在 3D 浮空島上的小居民：一座島一個主題（恐龍、動物、深海、太空、人體、物理、科技…），每一集都有自己的介紹頁，可以連到 Apple Podcasts、Spotify 收聽（165 集免費）。
 
 - 收聽：[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1812447277)、[Spotify](https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv)
 - 每一集的介紹頁：https://play.kidsci.app/ep/<集數代碼>/（例如 https://play.kidsci.app/ep/117/）
@@ -816,10 +816,16 @@
 - 介紹：早在三百多萬年前，就有一個「人類」媽媽牽著她的小孩，在火山灰上散步耶！這不是電影，是科學家發現的真實腳印喔！想知道為什麼「站起來」是我們老祖宗最重要的一場豪賭，還因此解鎖了超能力嗎？快來聽聽這集故事！
 - 實驗遊戲：[站起來走過火山灰](https://lab.kidsci.app/laetoli/)
 
-## 🌋 火山島（5 集）
+## 🌋 火山島（6 集）
 
 火山在冒煙！這裡可以聽到地震、板塊和各種岩石的故事。
 島的頁面：https://play.kidsci.app/isle/volcano/
+
+### 地底偵探隊：P波與S波的悄悄話
+- 介紹頁：https://play.kidsci.app/ep/129/
+- 2026-12-15、免費收聽、23 分鐘
+- 介紹：地震發生時，地底下會派出兩位神秘信差來通風報信？一位是愛衝刺的P波，一位是愛跳舞的S波。為什麼科學家說地球內部像一顆「糖心蛋」？規模和震度到底有什麼不一樣？快加入我們的地底偵探隊，一起解開地震的驚人秘密！
+- 實驗遊戲：[地震偵探：找出震央](https://lab.kidsci.app/seisloc/)、[地心探險記：切開洋蔥地球](https://lab.kidsci.app/earthcore/)
 
 ### 地球大拼圖：板塊互進、告別與擦肩而過
 - 介紹頁：https://play.kidsci.app/ep/128/

@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "ep:129",
+   "type": "ep",
+   "at": "2026-12-15T22:02:01Z",
+   "code": "129",
+   "isle": "volcano",
+   "title": "地底偵探隊：P波與S波的悄悄話",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/13b57cb8ec801d0e30e2.jpg"
+  },
+  {
    "id": "ep:261",
    "type": "ep",
    "at": "2026-12-13T22:00:00Z",
@@ -755,7 +766,7 @@
     {
      "slug": "seisloc",
      "title": "地震偵探：找出震央",
-     "code": null,
+     "code": "129",
      "url": "https://lab.kidsci.app/seisloc/"
     },
     {

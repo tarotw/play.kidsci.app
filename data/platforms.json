@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T17:02:21Z",
+ "generated": "2026-12-16T02:25:59Z",
  "firstory": {
   "https://open.firstory.fm/story/cmdpx4cur00cq01xld19aha50": {
    "spotify": "https://open.spotify.com/episode/3LeJFdsCDBCpJGKXBftJ8v",
@@ -3080,6 +3080,16 @@
     "intro": "你以為蜘蛛網只是用來抓蟲的嗎？那你就太小看這群大自然的頂級建築師了！從能擋住波音747的超強蜘蛛絲，到會「撒網捕魚」的鬼面蛛，還有科學家利用山羊奶擠出蜘蛛絲的奇特研究，這一集要帶你進入一個驚人的微型工程世界！快跟著科學隊長與好奇博士，一起揭開蜘蛛網背後的數學與高科技秘密吧！",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/0b/28/04/0b280479-102b-94de-0f16-a5f9d40b9eed/0ee76d7f-ca5d-46d3-a644-5b0bec014cfe.jpg/600x600bb.jpg",
     "sub": true
+   },
+   {
+    "title": "〈地底偵探隊：P波與S波的悄悄話｜EP.129〉",
+    "url": "https://podcasts.apple.com/tw/podcast/%E5%9C%B0%E5%BA%95%E5%81%B5%E6%8E%A2%E9%9A%8A-p%E6%B3%A2%E8%88%87s%E6%B3%A2%E7%9A%84%E6%82%84%E6%82%84%E8%A9%B1-ep-129/id1812447277?i=1000807724029",
+    "guid": "cmxkg3mp9057x01w1evcf85s3",
+    "date": "2026-12-15T22:02:01Z",
+    "ms": 1387000,
+    "intro": "地震發生時，地底下會派出兩位神秘信差來通風報信？一位是愛衝刺的P波，一位是愛跳舞的S波。為什麼科學家說地球內部像一顆「糖心蛋」？規模和震度到底有什麼不一樣？快加入我們的地底偵探隊，一起解開地震的驚人秘密！",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4a/cf/52/4acf52be-efd4-6bb9-883b-74355f3c65b3/mza_16262175728772201073.jpg/600x600bb.jpg",
+    "sub": false
    }
   ],
   "searched": {
@@ -3156,6 +3166,11 @@
   "show": "https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv",
   "source": "api",
   "episodes": [
+   {
+    "title": "〈地底偵探隊：P波與S波的悄悄話｜EP.129〉",
+    "url": "https://open.spotify.com/episode/2KyNUvXgvEB2kbFdaz5wee",
+    "date": "2026-12-15"
+   },
    {
     "title": "〈超級建築師：蜘蛛結網的秘密工程與科學奇蹟｜EP.261〉",
     "url": "https://open.spotify.com/episode/55CLazj7TJ6mLoxpzGiSVZ",
@@ -4366,9 +4381,9 @@
  "log": [
   "Firstory 單集頁：這次看了 0 頁；150 集裡有 Spotify 連結 150 集、Apple 連結 93 集",
   "Apple：節目共 236 集；Lookup 拿到 153 集",
-  "Apple 網頁：全部 233 集，其中訂閱者專屬 77 集",
-  "Apple：一集一集搜尋 0 集；全部共 234 集（之前 234 集）",
+  "Apple 網頁：全部 234 集，其中訂閱者專屬 77 集",
+  "Apple：一集一集搜尋 0 集；全部共 235 集（之前 234 集）",
   "Spotify 節目 ID：1eyISRdcgDTwZqIqrP1qKv",
-  "Spotify API：241 集"
+  "Spotify API：242 集"
  ]
 }
