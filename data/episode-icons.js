@@ -1314,6 +1314,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "icon": "🐟",
     "subject": "鮟鱇魚的發光誘餌、大胃口和寄生的公魚"
   },
+  "s67": {
+    "title": "跳進南極冰海！現場直擊流著透明血液的冰魚",
+    "contentKey": "141:3544462f",
+    "icon": "🐟",
+    "subject": "南極冰魚的透明血液、抗凍本領和海底大魚巢"
+  },
   "hd1": {
     "title": "化石偵探營：時光機啟動！恐龍高速公路和琥珀裡的羽毛",
     "contentKey": "170:999bbb95",
