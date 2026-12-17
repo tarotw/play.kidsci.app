@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T03:32:34Z",
+ "generated": "2026-12-17T23:37:32Z",
  "shows": {
   "curiosity": {
    "name": "科學好好聽：好奇號・宇宙大冒險",
@@ -1682,6 +1682,24 @@
     }
    ],
    "artworkLocal": "assets/episode-covers/4c1b44e86fb5943b5c9a.jpg"
+  },
+  {
+   "code": "s67",
+   "title": "跳進南極冰海！現場直擊流著透明血液的冰魚",
+   "home": "l03",
+   "zone": "極地與高山",
+   "also": [],
+   "state": "subscriber",
+   "listen": {
+    "apple": "https://podcasts.apple.com/tw/podcast/%E8%B7%B3%E9%80%B2%E5%8D%97%E6%A5%B5%E5%86%B0%E6%B5%B7-%E7%8F%BE%E5%A0%B4%E7%9B%B4%E6%93%8A%E6%B5%81%E8%91%97%E9%80%8F%E6%98%8E%E8%A1%80%E6%B6%B2%E7%9A%84%E5%86%B0%E9%AD%9A-sp-67/id1812447277?i=1000807138152",
+    "spotify": "https://open.spotify.com/episode/6zNaffXKEPxsrGk2yBfWyl",
+    "pubDate": "2026-12-17T22:00:00Z"
+   },
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/fa/bd/c0/fabdc070-9155-02f6-ca75-ccbdff2c48d4/35fa555b-be34-4a4f-8984-4df66d8d4670.jpg/600x600bb.jpg",
+   "intro": "跟著小可和小博跳進零下一點九度的南極冰海！這裡住著全世界唯一血液裡沒有血紅素的脊椎動物——冰魚，牠的血幾乎是透明的，鰓還是白色的！沒有紅血球怎麼送氧氣？為什麼在冰水裡不會凍成冰棒？還有海底一口氣冒出 6,000 萬個魚巢，超市裡的「圓鱈」竟然是牠的親戚！快來聽南極最酷的生存祕密吧！",
+   "labs": [],
+   "autoPlaced": true,
+   "artworkLocal": "assets/episode-covers/bb52c0c8d1ff5c7c41a5.jpg"
   },
   {
    "code": "103",

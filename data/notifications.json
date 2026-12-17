@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "ep:s67",
+   "type": "ep",
+   "at": "2026-12-17T22:00:00Z",
+   "code": "s67",
+   "isle": "sky",
+   "title": "跳進南極冰海！現場直擊流著透明血液的冰魚",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/bb52c0c8d1ff5c7c41a5.jpg"
+  },
+  {
    "id": "ep:129",
    "type": "ep",
    "at": "2026-12-15T22:02:01Z",
@@ -1413,28 +1424,6 @@
    "state": "subscriber",
    "show": null,
    "img": "assets/episode-covers/b4c7d9e13a915d22fcec.jpg"
-  },
-  {
-   "id": "ep:c34",
-   "type": "ep",
-   "at": "2026-10-18T23:00:00Z",
-   "code": "c34",
-   "isle": "city",
-   "title": "貼地飛行的太空火箭(下)：特斯拉第二代 Roadster 的推進器、馬赫環與牛頓第三定律",
-   "state": "subscriber",
-   "show": null,
-   "img": "assets/episode-covers/7b6289b5be601f4289fa.jpg"
-  },
-  {
-   "id": "ep:c33",
-   "type": "ep",
-   "at": "2026-10-18T22:02:13Z",
-   "code": "c33",
-   "isle": "city",
-   "title": "貼地飛行的太空火箭：特斯拉第二代 Roadster 的慣性與抓地力黑科技",
-   "state": "public",
-   "show": null,
-   "img": "assets/episode-covers/446ce093fefba53b8368.jpg"
   }
  ]
 }

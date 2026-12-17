@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T03:32:34Z",
+ "generated": "2026-12-17T23:37:33Z",
  "firstory": {
   "https://open.firstory.fm/story/cmdpx4cur00cq01xld19aha50": {
    "spotify": "https://open.spotify.com/episode/3LeJFdsCDBCpJGKXBftJ8v",
@@ -759,7 +759,7 @@
  },
  "apple": {
   "show": "https://podcasts.apple.com/tw/podcast/%E7%A7%91%E5%AD%B8%E5%A5%BD%E5%A5%BD%E8%81%BD/id1812447277",
-  "total": 237,
+  "total": 238,
   "episodes": [
    {
     "title": "〈登月大冒險：阿波羅 11 號、史上最強火箭與人類的一大步｜EP.117〉",
@@ -3095,6 +3095,15 @@
     "intro": "地震發生時，地底下會派出兩位神秘信差來通風報信？一位是愛衝刺的P波，一位是愛跳舞的S波。為什麼科學家說地球內部像一顆「糖心蛋」？規模和震度到底有什麼不一樣？快加入我們的地底偵探隊，一起解開地震的驚人秘密！",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4a/cf/52/4acf52be-efd4-6bb9-883b-74355f3c65b3/mza_16262175728772201073.jpg/600x600bb.jpg",
     "sub": false
+   },
+   {
+    "title": "〈跳進南極冰海！現場直擊流著透明血液的冰魚｜SP.67〉",
+    "url": "https://podcasts.apple.com/tw/podcast/%E8%B7%B3%E9%80%B2%E5%8D%97%E6%A5%B5%E5%86%B0%E6%B5%B7-%E7%8F%BE%E5%A0%B4%E7%9B%B4%E6%93%8A%E6%B5%81%E8%91%97%E9%80%8F%E6%98%8E%E8%A1%80%E6%B6%B2%E7%9A%84%E5%86%B0%E9%AD%9A-sp-67/id1812447277?i=1000807138152",
+    "guid": "cmxkg64ov04mh01zg3mo7aoi4",
+    "date": "2026-12-17T22:00:00Z",
+    "intro": "跟著小可和小博跳進零下一點九度的南極冰海！這裡住著全世界唯一血液裡沒有血紅素的脊椎動物——冰魚，牠的血幾乎是透明的，鰓還是白色的！沒有紅血球怎麼送氧氣？為什麼在冰水裡不會凍成冰棒？還有海底一口氣冒出 6,000 萬個魚巢，超市裡的「圓鱈」竟然是牠的親戚！快來聽南極最酷的生存祕密吧！",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/fa/bd/c0/fabdc070-9155-02f6-ca75-ccbdff2c48d4/35fa555b-be34-4a4f-8984-4df66d8d4670.jpg/600x600bb.jpg",
+    "sub": true
    }
   ],
   "searched": {
@@ -3171,6 +3180,11 @@
   "show": "https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv",
   "source": "api",
   "episodes": [
+   {
+    "title": "〈跳進南極冰海！現場直擊流著透明血液的冰魚｜SP.67〉",
+    "url": "https://open.spotify.com/episode/6zNaffXKEPxsrGk2yBfWyl",
+    "date": "2026-12-17"
+   },
    {
     "title": "〈地底偵探隊：P波與S波的悄悄話｜EP.129〉",
     "url": "https://open.spotify.com/episode/2KyNUvXgvEB2kbFdaz5wee",
@@ -4385,10 +4399,10 @@
  },
  "log": [
   "Firstory 單集頁：這次看了 0 頁；151 集裡有 Spotify 連結 151 集、Apple 連結 94 集",
-  "Apple：節目共 237 集；Lookup 拿到 154 集",
-  "Apple 網頁：全部 234 集，其中訂閱者專屬 77 集",
-  "Apple：一集一集搜尋 0 集；全部共 235 集（之前 235 集）",
+  "Apple：節目共 238 集；Lookup 拿到 154 集",
+  "Apple 網頁：全部 235 集，其中訂閱者專屬 78 集",
+  "Apple：一集一集搜尋 0 集；全部共 236 集（之前 235 集）",
   "Spotify 節目 ID：1eyISRdcgDTwZqIqrP1qKv",
-  "Spotify API：242 集"
+  "Spotify API：243 集"
  ]
 }
