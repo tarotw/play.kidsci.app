@@ -2335,6 +2335,26 @@ function details(k, def, biome, pad) {
 }
 
 /**
+ * 先用的替身島：只有草皮和岩錐（很便宜），介面和 buildIsland 一樣。
+ * 一打開只蓋現在這座島，其他島先放替身，畫面出來之後再一座一座換成真的（isles3d.js 的 upgrade）。
+ */
+export function stubIsland(def, R) {
+  const biome = BIOMES[def.biome] || BIOMES.studio;
+  const sea = def.biome === 'ocean';
+  const padA = (hash(def.id) * 7) % TAU, padD = R * (sea ? 0.9 : 0.72), padY = sea ? 0.85 : 0;
+  const pad = { x: Math.cos(padA) * padD, z: Math.sin(padA) * padD, y: padY, a: padA, lift: padY };
+  const group = new THREE.Group();
+  const top = new THREE.Mesh(new THREE.CylinderGeometry(R, R * 0.93, 1.5, 24), M(biome.ground));
+  top.position.y = -0.75;
+  const soil = biome.soil ? biome.soil[1] : biome.cliff;
+  const rock = new THREE.Mesh(new THREE.ConeGeometry(R * 0.93, R * 1.1, 18).rotateX(Math.PI), M(soil));
+  rock.position.y = -1.5 - R * 0.55;
+  group.add(top, rock);
+  return { stub: true, group, live: new THREE.Group(), ticks: [], walk: [[0, 0]], walkY: 0, swim: false, pad, depth: R * 1.2 + 1.5,
+    ground: () => 0, canWalk: () => true };
+}
+
+/**
  * 蓋一座島。回傳 { group, ticks, walk: 可以走的點, walkY, swim, pad: 火箭停的位置 }。
  * group 的原點是島心、地面高度 0。
  */

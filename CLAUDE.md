@@ -83,6 +83,12 @@
 - **從 FB 來、沒指定集數的連結也開 hd1**（2026-12-08）：網址只有 `fbclid`、沒有 `ch`／`isle`／`lv` 時，`islands.js` 當成 `?ch=hd1`（`FB_DEFAULT_CH`）。原因：坐火箭廣告貼文內文的連結是純 `https://play.kidsci.app`，投放中的廣告貼文 Meta 不讓改。代價：粉專其他貼文放首頁連結，也會先開恐龍第 1 集；要帶到別集就在連結加 `?ch=代碼`。
 - **新按鈕沿用現有的 data- 屬性**（`data-lab`、`data-video`、`data-share`、`data-fav`、`data-ear`、`data-podcast`、`data-talk`）就會自動被記錄；連到 Apple／Spotify／YouTube／lab 的一般連結也會。新種類的動作在 `analytics.js` 的點擊監聽加一行，並在 `tests/analytics.browser.cjs` 加檢查。
 
+## 載入速度（2026-12-17，使用者要求）
+- `index.html` 的 head 把開場用到的每個程式（`modulepreload`）和 5 個資料檔（`preload as=fetch`）一次列出來，瀏覽器才會同時下載。**新增或拿掉 `import` 的檔案要同步改這份清單**，`tests/preload.test.mjs` 會擋。`importmap` 一定要在這些連結**前面**（放後面的話重新整理會找不到 three，整頁載入失敗）。
+- 3D 只先蓋出發的那座島，其他島先放簡單的土墩（`isleprops.js` 的 `stubIsland`），畫面出來後 `isles3d.js` 的 `upgradeRest` 由近到遠一座一座換成真的；飛過去之前 `travel()` 會先 `upgrade`。
+- 開場圖片用小的 webp（`logo-square-144.webp`、`logo-banner.webp`、`avatar-captain.webp`、`favicon-96.png`）；原本的 png／jpg 留給靜態頁和分享圖。隊長語音清單第一次說話才下載。
+- 量速度：慢速 4G＋慢手機下首頁 9.3 秒 → 4.3 秒、`?ch=` 故事卡 3.6 → 2.3 秒。剩下的時間幾乎都是下載（three 168 KB、catalog 122 KB、首頁 55 KB）。
+
 ## 其他常用
 - 本機看網站：`python3 -m http.server 8000`（從專案根目錄）。測試 3D 要用 SwiftShader 的 headless chromium（`--use-angle=swiftshader --enable-unsafe-swiftshader`）。
 - 每日自動流程與資料檔說明在 `README.md` 的「資料檔」表。

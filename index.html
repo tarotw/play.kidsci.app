@@ -43,18 +43,47 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://xn--5usa33m461dd8g.app/#organization","name":"科學好好聽","url":"https://xn--5usa33m461dd8g.app/","logo":"https://play.kidsci.app/assets/logo-square.jpg","sameAs":["https://podcasts.apple.com/tw/podcast/id1812447277","https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv","https://play.kidsci.app/","https://lab.kidsci.app/"]}</script>
 <!--seo-head:end-->
 <meta name="theme-color" content="#9fd4ff">
-<link rel="icon" href="assets/logo-square.jpg">
+<link rel="icon" type="image/png" href="assets/favicon-96.png">
 <link rel="stylesheet" href="style.css">
+<!-- importmap 一定要在 modulepreload 前面，不然重新整理時會找不到 three -->
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.min.js","three/addons/":"./vendor/three/addons/"}}</script>
+<!-- 一打開就同時下載全部程式和資料（不然是一層讀完才知道要下一層）。新增 import 的檔案要補在這裡；tests/preload.test.mjs 會檢查 -->
+<link rel="preload" as="fetch" crossorigin href="data/catalog.json">
+<link rel="preload" as="fetch" crossorigin href="data/islands.json">
+<link rel="preload" as="fetch" crossorigin href="data/dialogue.json">
+<link rel="preload" as="fetch" crossorigin href="data/news.json">
+<link rel="preload" as="fetch" crossorigin href="data/notifications.json">
+<link rel="modulepreload" href="islands.js">
+<link rel="modulepreload" href="progress-store.js">
+<link rel="modulepreload" href="compat.js">
+<link rel="modulepreload" href="guide.js">
+<link rel="modulepreload" href="channel.js">
+<link rel="modulepreload" href="explorer.js">
+<link rel="modulepreload" href="topic-art.js">
+<link rel="modulepreload" href="news.js">
+<link rel="modulepreload" href="favorites.js">
+<link rel="modulepreload" href="speech.js">
+<link rel="modulepreload" href="speech-voices.js">
+<link rel="modulepreload" href="narration-audio.js">
+<link rel="modulepreload" href="episode-icons.js">
+<link rel="modulepreload" href="data/episode-icons.js">
+<link rel="modulepreload" href="episode-intro.js">
+<link rel="modulepreload" href="episode-profile.js">
+<link rel="modulepreload" href="isles3d.js">
+<link rel="modulepreload" href="kit3d.js">
+<link rel="modulepreload" href="isleprops.js">
+<link rel="modulepreload" href="residents3d.js">
+<link rel="modulepreload" href="vendor/three/three.module.min.js">
 <noscript><style>.loading{display:none}#world{display:none}body.isle-page{overflow:auto;background:#fff}.text-version{position:static;width:auto;height:auto;margin:0;padding:16px;overflow:visible;clip:auto;clip-path:none;white-space:normal;color:#2c2f4a;font-family:sans-serif;line-height:1.7}</style></noscript>
 </head>
 <body class="isle-page">
-<div class="loading" id="loading" role="status"><img src="assets/logo-square.jpg" alt="" width="72" height="72"><p id="loading-text">火箭加油中…</p></div>
+<div class="loading" id="loading" role="status"><img src="assets/logo-square-144.webp" alt="" width="72" height="72"><p id="loading-text">火箭加油中…</p></div>
 <canvas id="world" aria-label="科學好好聽-宇宙島：拖曳轉著看，兩指或滾輪拉近拉遠，點小居民聽故事，點別的島就坐火箭飛過去。也可以用島名下面的「居民」名單，和下面的「去別的島」。"></canvas>
 <div id="isle-labels" aria-hidden="true"></div>
 <div class="isle-tip" id="isle-tip" hidden></div>
 
 <header class="hud-top">
-  <a class="brand" href="./" aria-label="科學好好聽-宇宙島首頁"><img src="assets/logo-banner.png" alt="科學好好聽" width="210" height="84"></a>
+  <a class="brand" href="./" aria-label="科學好好聽-宇宙島首頁"><img src="assets/logo-banner.webp" alt="科學好好聽" width="210" height="84"></a>
   <div class="scene">
     <h1 id="isle-name">宇宙島</h1>
     <p id="isle-meta"></p>
@@ -62,7 +91,7 @@
     <button class="isle-people" id="people-btn" type="button" aria-haspopup="dialog" hidden><span class="who">👥 <span id="people-count"></span> <span class="more" aria-hidden="true">›</span></span><span class="legend-row" id="people-legend"></span></button>
   </div>
   <div class="hud-buttons">
-    <button class="round guide-btn" id="guide-btn" type="button" aria-label="找科學隊長"><img src="assets/avatar-captain.png" alt=""></button>
+    <button class="round guide-btn" id="guide-btn" type="button" aria-label="找科學隊長"><img src="assets/avatar-captain.webp" alt=""></button>
     <button class="round" id="sound-btn" type="button" aria-pressed="true" aria-label="遊戲音效">🔊</button>
     <button class="round fav-btn" id="fav-btn" type="button" aria-haspopup="dialog" aria-label="我的最愛">❤️<span class="fav-count" id="fav-count" hidden>0</span></button>
     <button class="logbook" id="logbook-btn" type="button" aria-haspopup="dialog" aria-label="航行日誌"><span class="label">航行日誌</span> <span id="stamp-count">0</span></button>
@@ -406,7 +435,6 @@
 </dl></section>
 <!--seo-body:end-->
 
-<script type="importmap">{"imports":{"three":"./vendor/three/three.module.min.js","three/addons/":"./vendor/three/addons/"}}</script>
 <script src="islands.js" type="module"></script>
 </body>
 </html>

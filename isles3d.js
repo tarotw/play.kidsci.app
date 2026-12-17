@@ -2,7 +2,7 @@
 import * as THREE from 'three';
 import { TAU, cached, glowSprite } from './kit3d.js';
 import { rng, hash, Sound } from './explorer.js';
-import { buildIsland } from './isleprops.js';
+import { buildIsland, stubIsland } from './isleprops.js';
 import { BODY, makeAtlas, makeResidents } from './residents3d.js';
 export { BODY } from './residents3d.js';
 
@@ -113,7 +113,7 @@ function makeRocket({ scale = 1, color = 0xff5c5c, riders = false } = {}) {
   glass.position.set(0, 2.3, 1.1); inner.add(glass);
   const rim = new THREE.Mesh(P.rim, new THREE.MeshStandardMaterial({ color: 0xffc25a, roughness: 0.4, metalness: 0.4 })); rim.position.set(0, 2.3, 1.18); inner.add(rim);
   if (riders) {
-    const tex = new THREE.TextureLoader().load('assets/avatar-captain.png'); tex.colorSpace = THREE.SRGBColorSpace;
+    const tex = new THREE.TextureLoader().load('assets/avatar-captain.webp'); tex.colorSpace = THREE.SRGBColorSpace;
     const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, toneMapped: false })); s.scale.set(0.8, 0.8, 1); s.position.set(0, 2.3, 1.3); inner.add(s);
   }
   const flameMat = new THREE.MeshBasicMaterial({ color: 0xffb04a, transparent: true, opacity: 0.85, depthWrite: false });
@@ -210,7 +210,8 @@ export function createIsles({ canvas, islands, startId, getStamps, onArrive = ()
   });
   isles.forEach((x) => {
     if (!x.pos) x.pos = new THREE.Vector3(0, TIER_Y.home, 0);
-    const built = buildIsland(x.def, x.R);
+    // 只先蓋起點的島；其他島先放便宜的替身，第一個畫面出來之後再慢慢換成真的（upgrade）
+    const built = x.def.id === startId ? buildIsland(x.def, x.R) : stubIsland(x.def, x.R);
     Object.assign(x, built);
     x.root = new THREE.Group();
     x.root.position.copy(x.pos);
@@ -236,29 +237,51 @@ export function createIsles({ canvas, islands, startId, getStamps, onArrive = ()
   const atlas = makeAtlas(icons, ['👑', 'zzz', 'check']);
   const crown = atlas.index.get('👑'), zzz = atlas.index.get('zzz');
   const res = makeResidents(scene, people, atlas, { reduceMotion });
-  const r0 = rng(0.61);
-  people.forEach((p, i) => {
+  // 把一位居民放到他的島上（替身島換成真的島之後要重放一次）
+  function seat(p, i, r) {
     const w = p.isle.walk;
     // 從一個空地出發（稍微撒開，但不要撒進房子或水裡）
-    const start = w[Math.floor(r0() * w.length)];
+    const start = w[Math.floor(r() * w.length)];
     p.x = start[0]; p.z = start[1];
-    for (let k = 0; k < 6; k++) { const x = start[0] + (r0() - 0.5), z = start[1] + (r0() - 0.5); if (p.isle.canWalk(x, z)) { p.x = x; p.z = z; break; } }
-    p.target = null; p.wait = r0() * 3; p.speed = 0.9 + r0() * 0.6; p.face = r0() > 0.5 ? 1 : -1;
+    for (let k = 0; k < 6; k++) { const x = start[0] + (r() - 0.5), z = start[1] + (r() - 0.5); if (p.isle.canWalk(x, z)) { p.x = x; p.z = z; break; } }
+    p.target = null; p.wait = r() * 3; p.speed = 0.9 + r() * 0.6; p.face = r() > 0.5 ? 1 : -1;
     p.sleep = p.e.state === 'unreleased';
     p.size = p.isle.swim ? 2.7 : 3.0;
     p.walking = 0;
     p.gy = p.isle.swim ? p.isle.walkY : p.isle.ground(p.x, p.z);
-    res.iA.setXYZW(i, atlas.index.get(p.e.icon), p.e.state === 'subscriber' ? crown : p.sleep ? zzz : -1, 0, r0() * TAU);
+    res.iA.setXYZW(i, atlas.index.get(p.e.icon), p.e.state === 'subscriber' ? crown : p.sleep ? zzz : -1, 0, r() * TAU);
     res.iB.setXYZW(i, p.face, 0, 0, p.size);
     res.iC.setXY(i, p.sleep ? 1 : 0, p.e.state === 'public' ? 0 : p.e.state === 'subscriber' ? 1 : 2);
     p.hi = 0;
-  });
+  }
+  const r0 = rng(0.61);
+  people.forEach((p, i) => seat(p, i, r0));
   function refreshMarks() {
     const st = getStamps();
     people.forEach((p, i) => res.iB.setY(i, st.seen.includes(p.e.code) ? 1 : 0));
     res.iB.needsUpdate = true;
   }
   refreshMarks();
+  // 把替身島換成真的島（一次一座），住在上面的居民重新站好
+  function upgrade(x) {
+    if (!x.stub) return;
+    const old = x.group;
+    Object.assign(x, buildIsland(x.def, x.R), { stub: false });
+    x.root.remove(old);
+    old.traverse((o) => o.geometry?.dispose()); // 材質是共用的，不丟
+    x.root.add(x.group);
+    const r = rng(hash(x.def.id) + 0.61);
+    people.forEach((p, i) => { if (p.isle === x) seat(p, i, r); });
+    res.iA.needsUpdate = true; res.iC.needsUpdate = true;
+    refreshMarks();
+  }
+  // 第一個畫面出來之後，由近到遠一座一座蓋（每次一座，中間讓畫面喘口氣）
+  function upgradeRest() {
+    const next = isles.filter((x) => x.stub).sort((a, b) => a.pos.distanceTo(here.pos) - b.pos.distanceTo(here.pos))[0];
+    if (!next) return;
+    upgrade(next);
+    setTimeout(upgradeRest, 60);
+  }
   // 同一集可能有兩位：住的島上一位、母島「最新推薦」一位（pick）。在哪座島就用那座島上的那一位
   const byCode = new Map(), copies = new Map();
   people.forEach((p, i) => {
@@ -471,6 +494,7 @@ export function createIsles({ canvas, islands, startId, getStamps, onArrive = ()
     vel.yaw = vel.pitch = 0;
     lastTouch = performance.now();
     if (to === here) { mode = 'island'; animateTo(islandView(here), 1); onArrive(here.def); return true; }
+    upgrade(to); // 要飛去的島還是替身的話，先蓋好
     const path = arc(here, to);
     const flat = path.p3.clone().sub(path.p0).setY(0);
     flight = { from: here, to, t: 0, pre: reduceMotion ? 0.2 : 0.9, dur: reduceMotion ? 1.2 : 3.2 + path.p0.distanceTo(path.p3) / 160, path, heading: flat.lengthSq() > 1e-6 ? flat.normalize() : new THREE.Vector3(0, 0, 1) };
@@ -694,7 +718,7 @@ export function createIsles({ canvas, islands, startId, getStamps, onArrive = ()
       trail.tick(time);
       res.uniforms.time.value = time;
       renderer.render(scene, camera);
-      if (firstFrame) { firstFrame = false; onReady(); }
+      if (firstFrame) { firstFrame = false; onReady(); setTimeout(upgradeRest, 300); }
     } catch (err) { if (String(err) !== lastErr) { lastErr = String(err); console.error('宇宙島出錯', err); } }
   }
 
