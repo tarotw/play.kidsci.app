@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "games:2026-12-19:4",
+   "type": "game",
+   "at": "2026-12-18T16:17:34Z",
+   "code": "225",
+   "title": "巨嘴鳥的大嘴冷氣機",
+   "ep": "為什麼巨嘴鳥的嘴巴那麼大？原來是自帶超級空調！",
+   "url": "https://lab.kidsci.app/toucan/",
+   "img": "https://lab.kidsci.app/toucan/og.jpg",
+   "more": [
+    {
+     "slug": "toucan",
+     "title": "巨嘴鳥的大嘴冷氣機",
+     "code": "225",
+     "url": "https://lab.kidsci.app/toucan/"
+    },
+    {
+     "slug": "tapwood",
+     "title": "指猴：敲敲木頭找蟲",
+     "code": "234",
+     "url": "https://lab.kidsci.app/tapwood/"
+    },
+    {
+     "slug": "tadpool",
+     "title": "箭毒蛙媽媽的愛心便當",
+     "code": "s41",
+     "url": "https://lab.kidsci.app/tadpool/"
+    },
+    {
+     "slug": "seedride",
+     "title": "大犀鳥爸爸的雨林快遞",
+     "code": "224",
+     "url": "https://lab.kidsci.app/seedride/"
+    }
+   ]
+  },
+  {
    "id": "ep:s67",
    "type": "ep",
    "at": "2026-12-17T22:00:00Z",

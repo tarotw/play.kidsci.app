@@ -1257,10 +1257,10 @@
    "labs": [
     {
      "id": "G09",
-     "title": "箭毒蛙送蝌蚪：小水池的選擇",
-     "question": "先選水池、送一隻，再走一天；水夠不夠，路遠不遠？",
+     "title": "箭毒蛙媽媽的愛心便當",
+     "question": "草莓箭毒蛙媽媽要把蝌蚪送到哪一個小水池？太小會乾、已經有蝌蚪會被攻擊、太高太遠會累！當蛙媽媽在雨林裡跳來跳去，按時回去送營養卵，再吃螞蟻、甲蟎把毒放進便當，讓蝌蚪變成蜘蛛不敢吃的有毒小戰士；最後到哥斯大黎加的 La Selva 研究站重現真實實驗。",
      "url": "https://lab.kidsci.app/tadpool/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/9a81ff1e3150d9108d33.jpg"
@@ -3668,10 +3668,10 @@
    "labs": [
     {
      "id": "H05",
-     "title": "犀鳥的種子運送地圖",
-     "question": "離開果樹的種子，落到了哪裡？",
+     "title": "大犀鳥爸爸的雨林快遞",
+     "question": "大犀鳥媽媽把自己封在樹洞裡好幾個月，全家都靠爸爸從一條細縫餵食！當犀鳥爸爸，在雨林裡飛來飛去找無花果、餵飽一家，再把吞下的大種子帶到遠方，種出新的樹。最後到印度的「犀鳥巢領養計畫」守護一整個繁殖季；再到研究站幫盔突化妝、聽蒸汽火車般的翅膀、糊一面留縫的牆。",
      "url": "https://lab.kidsci.app/seedride/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/d19f224045310062b2b0.jpg"
@@ -3693,17 +3693,10 @@
    "labs": [
     {
      "id": "D01",
-     "title": "巨嘴鳥的散熱器",
-     "question": "讓血流到大嘴巴，熱會去哪裡？",
+     "title": "巨嘴鳥的大嘴冷氣機",
+     "question": "巨嘴鳥的大嘴巴佔身體三分之一，不是為了好看，而是一台可以開關的「冷氣機」！鳥不會流汗，飛起來又很熱，牠打開嘴巴裡的血管，把熱從大嘴散出去；晚上關掉冷氣，把嘴塞進背上的羽毛保暖。當一隻巨嘴鳥，在飛行、大太陽、大雷雨和睡覺時把體溫留在安全區，重現 2009 年巴西的熱像儀實驗；再到研究站看熱浪、打造又輕又強的大嘴，認識艾倫法則。",
      "url": "https://lab.kidsci.app/toucan/",
-     "game": false
-    },
-    {
-     "id": "E08",
-     "title": "巨嘴鳥的輕量夾層喙",
-     "question": "外殼裡放一個多孔內芯，重量和彎曲會怎樣？",
-     "url": "https://lab.kidsci.app/beakcore/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/682921f1a1d03e5b72a3.jpg"
@@ -3907,10 +3900,10 @@
    "labs": [
     {
      "id": "C08",
-     "title": "指猴：敲敲木頭",
-     "question": "哪一段敲起來不一樣？",
+     "title": "指猴：敲敲木頭找蟲",
+     "question": "指猴看不到木頭裡面，怎麼知道哪裡藏著蟲？牠用細長的中指敲樹皮、用大耳朵聽回音，再用一直長的門牙咬開，把幼蟲勾出來！當一隻指猴在天亮前吃飽，躲開馬島獴，重現 1998 年的木塊實驗；再到研究站用熱感相機看魔指變暖、找出藏起來的第六根手指。",
      "url": "https://lab.kidsci.app/tapwood/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/2a63a74e69047fa58154.jpg"
