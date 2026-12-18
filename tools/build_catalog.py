@@ -204,7 +204,7 @@ def main() -> None:
     for lab in labs:
         for code in lab["episodes"]:
             labs_by_code.setdefault(code, []).append(
-                {"id": lab["id"], "title": lab["title"], "question": lab["question"], "url": lab["url"], "game": bool(lab.get("game"))})
+                {"id": lab["id"], "title": lab["title"], "question": lab["question"], "url": lab["url"], "game": bool(lab.get("game")), **({"vip": True} if lab.get("vip") else {})})
 
     apple_eps = platforms["apple_eps"]
     codes = set(titles) | {c for c in status if c != "studio"} | set(apple_eps)

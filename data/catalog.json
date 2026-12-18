@@ -157,7 +157,8 @@
      "title": "狐狸雪地跳",
      "question": "雪下的老鼠看不見，紅狐怎麼一跳就撲中？用耳朵聽聲音、轉向東北方，讓地球磁場幫忙量距離，跳高高、頭朝下撲進雪裡！再當 60 年的狐狸農場主人，每一代只挑最溫順的狐狸，看看耳朵和尾巴會變成什麼樣子。",
      "url": "https://lab.kidsci.app/foxjump/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/33f0cc5bfa8536912426.jpg"
@@ -474,7 +475,8 @@
      "title": "心導管大冒險",
      "question": "1929 年，年輕醫師福斯曼把一根細細的管子從手肘的靜脈一路推進心臟！管子要怎麼轉彎、不戳到血管壁、在分岔路口選對路，最後停在右心房？再帶小紅血球走一圈心臟的四個房間。",
      "url": "https://lab.kidsci.app/heartpath/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/d01af98b10b3a0c38062.jpg"
@@ -662,7 +664,8 @@
      "title": "用筷子夾火箭",
      "question": "火箭從天上掉回來，發射塔要用一雙巨大的「筷子」把它夾在半空中！點火減速、對準、夾！再算算看：火箭用一次就丟和回收再飛，哪一個省？",
      "url": "https://lab.kidsci.app/chopsticks/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/de2ab739073b43e70207.jpg"
@@ -1534,7 +1537,8 @@
      "title": "肌肉只會拉！",
      "question": "肌肉不會推，只會拉！用成對的二頭肌和三頭肌把果汁送到嘴邊、輕輕放下雞蛋，靠阿基里斯腱像彈弓一樣彈過跨欄；再拉臉上的肌肉，做出真心的笑和狗狗眼！",
      "url": "https://lab.kidsci.app/musclepull/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/b66fc47aae2d1a417201.jpg"
@@ -1559,7 +1563,8 @@
      "title": "肌肉只會拉！",
      "question": "肌肉不會推，只會拉！用成對的二頭肌和三頭肌把果汁送到嘴邊、輕輕放下雞蛋，靠阿基里斯腱像彈弓一樣彈過跨欄；再拉臉上的肌肉，做出真心的笑和狗狗眼！",
      "url": "https://lab.kidsci.app/musclepull/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/594fa371373101defe2d.jpg"
@@ -1602,7 +1607,8 @@
      "title": "鱷雀鱔河底埋伏",
      "question": "鱷雀鱔怎麼抓魚、在缺氧的死水裡怎麼呼吸、披著什麼樣的盔甲？當一條鱷雀鱔，像枯木一樣不動埋伏、抓時機側甩頭咬，氧氣快用完就游上水面用魚鰾吸空氣，用硬鱗擋住短吻鱷，再趁洪水到淹水的草地產卵！最後坐上 DNA 時光機，看看為什麼分家一億年的雀鱔還能生寶寶。",
      "url": "https://lab.kidsci.app/gararmor/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/b4c7d9e13a915d22fcec.jpg"
@@ -3614,7 +3620,8 @@
      "title": "當一天蜂鳥",
      "question": "蜂鳥能停在空中吸花蜜，可是能量燒得超快！記住哪朵花補好了、趕走來搶的蜂鳥，天黑前存夠能量再「蟄伏」過夜。再用蜂鳥的眼睛，找出人眼看不出來的顏色！",
      "url": "https://lab.kidsci.app/hoverbird/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/26cc42703e3509011ab6.jpg"
@@ -3820,7 +3827,8 @@
      "title": "虎鯨浪花戰術",
      "question": "南極的虎鯨會好幾隻並排衝向浮冰，一起拍尾巴掀起大浪，把海豹沖下冰！跟著節拍指揮虎鯨小隊：為什麼一定要「一起」拍，浪才會變大？再當鯊魚灣的海豚媽媽，用聲納看穿沙子、戴海綿找魚。",
      "url": "https://lab.kidsci.app/orcawave/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/137919efc09bf46e23cd.jpg"
@@ -4041,7 +4049,8 @@
      "title": "斑點鬣狗家族：長跑追獵和螞蟻保鑣樹",
      "question": "鬣狗不是只會撿剩菜的壞蛋！帶著斑點鬣狗家族穩穩長跑，追到角馬累了再咬；叫來夠多的同伴把獅子趕走，照女王家族的順序吃飯，連骨頭都咬碎。再當一棵哨刺金合歡，派螞蟻軍團趕走長頸鹿和大象，撐過乾季！",
      "url": "https://lab.kidsci.app/hyenaclan/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/dfb8665b5ba30d404fa8.jpg"
@@ -4066,7 +4075,8 @@
      "title": "斑點鬣狗家族：長跑追獵和螞蟻保鑣樹",
      "question": "鬣狗不是只會撿剩菜的壞蛋！帶著斑點鬣狗家族穩穩長跑，追到角馬累了再咬；叫來夠多的同伴把獅子趕走，照女王家族的順序吃飯，連骨頭都咬碎。再當一棵哨刺金合歡，派螞蟻軍團趕走長頸鹿和大象，撐過乾季！",
      "url": "https://lab.kidsci.app/hyenaclan/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/5d81908345c7a376a297.jpg"
@@ -4166,7 +4176,8 @@
      "title": "螳螂蝦的彈簧拳",
      "question": "雀尾螳螂蝦怎麼出拳快到讓海水冒泡？當一隻螳螂蝦：按住把手臂裡的彈簧壓緊、卡榫鎖住，放開就出拳敲開螺殼；出拳夠快，空化泡還會打第二下！再戴上螳螂蝦眼鏡，找出只有偏振光才看得到的祕密訊息。",
      "url": "https://lab.kidsci.app/shrimp/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/45ffd2f8bd509f85807d.jpg"
@@ -4191,7 +4202,8 @@
      "title": "斑點鬣狗家族：長跑追獵和螞蟻保鑣樹",
      "question": "鬣狗不是只會撿剩菜的壞蛋！帶著斑點鬣狗家族穩穩長跑，追到角馬累了再咬；叫來夠多的同伴把獅子趕走，照女王家族的順序吃飯，連骨頭都咬碎。再當一棵哨刺金合歡，派螞蟻軍團趕走長頸鹿和大象，撐過乾季！",
      "url": "https://lab.kidsci.app/hyenaclan/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/71087bd95f317bc52c6b.jpg"
@@ -4216,7 +4228,8 @@
      "title": "糞金龜的星空導航",
      "question": "糞金龜倒著推糞球、看不到前面，怎麼滾出一條直線？牠先爬上球跳舞，把天空「拍」下來，再看太陽、月光的偏振條紋，甚至銀河認方向！當一隻糞金龜甩掉搶球的小偷，重現 2013 年南非天文館的銀河實驗；再到研究站看寶石光、讓氮點搬家，還有學糞金龜的無人機。",
      "url": "https://lab.kidsci.app/dungnav/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/9a99b318907c7ae0f013.jpg"

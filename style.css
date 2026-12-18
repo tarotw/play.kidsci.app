@@ -768,6 +768,8 @@ body.isle-page .guide.paged { width: min(520px, calc(100vw - 32px)); }
 .actions.games .game-cap { flex-basis: 100%; font-size: 13px; color: var(--muted); }
 .btn.game { flex: 1 1 220px; min-height: 52px; justify-content: center; border: 0; color: #2a1406; font-weight: 800; background: linear-gradient(90deg, #ff8a3d, #ffc46b); box-shadow: 0 4px 12px #0005; }
 .btn.game:hover, .btn.game:focus-visible { filter: brightness(1.08); }
+/* 訂閱者專屬的實驗遊戲（lab.kidsci.app 的 vip.js 密碼門；密碼在那一集節目裡） */
+.btn .vip-lock { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; background: #2a1406; color: #ffd36b; font-size: 12px; font-weight: 800; white-space: nowrap; }
 .badge.lab.game { border-color: #ff8a3d; color: #ffb37a; font-weight: 800; }
 
 /* ---------- 我的最愛（favorites.js、channel.js） ---------- */

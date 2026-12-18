@@ -100,7 +100,7 @@ iframe{width:100%;max-width:660px;height:175px;border:0;border-radius:12px;margi
 .video-facade span{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(0deg,#0009,transparent 55%);color:#fff;font:700 18px/1 system-ui,sans-serif;text-shadow:0 2px 10px #000}
 .buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .btn{display:inline-block;padding:10px 18px;border-radius:12px;text-decoration:none;font-weight:700;color:#1b1d33;background:var(--teal)}
-.btn.go{background:linear-gradient(90deg,#f6c27a,#f2b38a);font-size:18px}
+.btn.go{background:linear-gradient(90deg,#f6c27a,#f2b38a);font-size:18px}.btn .vip-lock{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:#2a1406;color:#ffd36b;font-size:12px;font-weight:800;white-space:nowrap}
 .btn.alt{background:var(--panel-2);color:var(--text);border:1px solid var(--line)}
 .btn.fav.on{border-color:#ff7a9a;color:#ffb3c4}
 ul.eps{list-style:none;margin:0;padding:0}
@@ -266,7 +266,7 @@ def write_pages(root: Path, site: str, name: str, islands: list[dict], per: list
             how = (f"👑 這一集是訂閱收聽：在 Apple Podcasts 或 Spotify 訂閱「{name}」，就能聽完整集，還能解鎖全部 {n_sub} 集訂閱收聽的故事。<strong class=\"gift\">🎁 訂閱第一個月免費，先聽聽看再決定！</strong>" if vip
                    else f"▶ 免費聽！直接在這裡播放，或到 App 按「追蹤」，新的一集就會自己出現。另外還有 {n_sub} 集訂閱收聽的故事，訂閱第一個月免費。")
             games = (f'<section class="card"><h2>🎮 聽完來玩實驗遊戲</h2><p class="meta">闖關、收集、破案！動手玩，就知道故事裡的科學是怎麼回事。</p><div class="buttons">'
-                     + "".join(f'<a class="btn go" href="{esc(lab["url"])}">🎮 {esc(lab["title"])}</a>' for lab in e.get("labs") or [] if lab.get("game"))
+                     + "".join(f'<a class="btn go" href="{esc(lab["url"])}">🎮 {esc(lab["title"])}{" <span class=\"vip-lock\">🔒 訂閱者專屬</span>" if lab.get("vip") else ""}</a>' for lab in e.get("labs") or [] if lab.get("game"))
                      + '</div></section>\n') if any(lab.get("game") for lab in e.get("labs") or []) else ""
             videos = e.get("videos") or []
             watch = (f'<section class="card"><h2>🎬 看這一集的動畫</h2>'

@@ -77,7 +77,7 @@ export function createChannels({ byCode, lines, getStamps, addStamp, onOpen = ()
       : `<span class="pf-more">👑 還有 ${subCount} 集訂閱收聽的故事：在 App 訂閱「科學好好聽」，${FREE_MONTH.replace('🎁 訂閱', '')}</span>`;
     const platforms = pf ? `<div class="platforms" aria-label="收聽這一集"><span class="pf-cap${e.state === 'subscriber' ? ' sub' : ''}">${cap}</span>${e.state === 'subscriber' ? gift : ''}${pf}${e.state === 'subscriber' ? '' : gift}</div>` : '';
     // 新版的實驗遊戲用橘色大按鈕；還沒重做的舊實驗維持原本的樣子
-    const labs = e.labs.map((lab) => `<button class="btn ${lab.game ? 'game' : 'alt'}" type="button" data-lab="${esc(lab.url)}" data-lab-title="${esc(lab.title)}" data-code="${esc(code)}">${lab.game ? '🎮' : '🧪'} ${esc(lab.title)}</button>`).join('');
+    const labs = e.labs.map((lab) => `<button class="btn ${lab.game ? 'game' : 'alt'}" type="button" data-lab="${esc(lab.url)}" data-lab-title="${esc(lab.title)}" data-code="${esc(code)}">${lab.game ? '🎮' : '🧪'} ${esc(lab.title)}${lab.vip ? ' <span class="vip-lock">🔒 訂閱者專屬</span>' : ''}</button>`).join('');
     const hasGame = e.labs.some((lab) => lab.game);
     const takeaways = content?.takeaways?.length
       ? `<h3>重點句</h3><ol class="takeaways" id="takeaways">${content.takeaways.map((t) =>
