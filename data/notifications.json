@@ -1,15 +1,39 @@
 {
  "items": [
   {
-   "id": "games:2026-12-19:4",
+   "id": "games:2026-12-19:8",
    "type": "game",
-   "at": "2026-12-18T16:17:34Z",
-   "code": "225",
-   "title": "巨嘴鳥的大嘴冷氣機",
-   "ep": "為什麼巨嘴鳥的嘴巴那麼大？原來是自帶超級空調！",
-   "url": "https://lab.kidsci.app/toucan/",
-   "img": "https://lab.kidsci.app/toucan/og.jpg",
+   "at": "2026-12-18T23:36:35Z",
+   "code": "198",
+   "title": "樹懶的慢慢生存術",
+   "ep": "從巨獸到隱士",
+   "url": "https://lab.kidsci.app/slothday/",
+   "img": "https://lab.kidsci.app/slothday/og.jpg",
    "more": [
+    {
+     "slug": "slothday",
+     "title": "樹懶的慢慢生存術",
+     "code": "198",
+     "url": "https://lab.kidsci.app/slothday/"
+    },
+    {
+     "slug": "crop",
+     "title": "臭臭鳥麝雉求生記",
+     "code": "213",
+     "url": "https://lab.kidsci.app/crop/"
+    },
+    {
+     "slug": "antfarm",
+     "title": "切葉蟻的真菌農場",
+     "code": "237",
+     "url": "https://lab.kidsci.app/antfarm/"
+    },
+    {
+     "slug": "pipaback",
+     "title": "負子蟾的河底埋伏",
+     "code": "s43",
+     "url": "https://lab.kidsci.app/pipaback/"
+    },
     {
      "slug": "toucan",
      "title": "巨嘴鳥的大嘴冷氣機",
