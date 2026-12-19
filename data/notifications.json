@@ -1,15 +1,39 @@
 {
  "items": [
   {
-   "id": "games:2026-12-19:8",
+   "id": "games:2026-12-19:12",
    "type": "game",
-   "at": "2026-12-18T23:36:35Z",
-   "code": "198",
-   "title": "樹懶的慢慢生存術",
-   "ep": "從巨獸到隱士",
-   "url": "https://lab.kidsci.app/slothday/",
-   "img": "https://lab.kidsci.app/slothday/og.jpg",
+   "at": "2026-12-19T02:41:48Z",
+   "code": "205",
+   "title": "蝙蝠的夜空聲納戰",
+   "ep": "夜空中的「重金屬」搖滾巨星",
+   "url": "https://lab.kidsci.app/batecho/",
+   "img": "https://lab.kidsci.app/batecho/og.jpg",
    "more": [
+    {
+     "slug": "batecho",
+     "title": "蝙蝠的夜空聲納戰",
+     "code": "205",
+     "url": "https://lab.kidsci.app/batecho/"
+    },
+    {
+     "slug": "kiwitip",
+     "title": "奇異鳥的喙尖雷達",
+     "code": "226",
+     "url": "https://lab.kidsci.app/kiwitip/"
+    },
+    {
+     "slug": "wingcol",
+     "title": "雨林搶陽光大作戰",
+     "code": "238",
+     "url": "https://lab.kidsci.app/wingcol/"
+    },
+    {
+     "slug": "birdtime",
+     "title": "候鳥的萬里長征",
+     "code": "192",
+     "url": "https://lab.kidsci.app/birdtime/"
+    },
     {
      "slug": "slothday",
      "title": "樹懶的慢慢生存術",

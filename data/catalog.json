@@ -2827,10 +2827,10 @@
    "labs": [
     {
      "id": "H03",
-     "title": "候鳥與食物高峰",
-     "question": "鳥到了，毛毛蟲也正多嗎？",
+     "title": "候鳥的萬里長征",
+     "question": "候鳥飛越大海前要先吃胖：脂肪就是燃料！搭順風、躲雷雨雲，海鳥還會喝海水、貼著浪滑翔。最重要的是時間：寶寶孵出來那天，毛毛蟲要正多。當一隻候鳥，追上被氣候變遷提早的食物高峰，重現 2022 年斑尾鷸 B6 不停歇 11 天的紀錄；再到研究站比蛋的大小、看梨形蛋為什麼不會滾下懸崖。",
      "url": "https://lab.kidsci.app/birdtime/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/6deee326cc9dbdde60ee.jpg"
@@ -3165,17 +3165,10 @@
    "labs": [
     {
      "id": "C01",
-     "title": "蝙蝠回聲測距",
-     "question": "聲音飛出去又回來，要花多久？",
+     "title": "蝙蝠的夜空聲納戰",
+     "question": "黑漆漆的夜裡，蝙蝠怎麼抓到蛾？叫一聲，聲音飛出去又彈回來，回聲越快回來就越近！可是回聲還沒回來就再叫，回聲會亂掉；有的蛾聽到就俯衝，虎蛾還會卡嗒卡嗒，讓你把距離算錯。聽到一聲響，一定是自己的回聲嗎？當一隻蝙蝠，重現 2009 年虎蛾干擾聲納的實驗；再到研究站看長鼻蝠和龍舌蘭、死亡金屬般的低吼、帶病毒不生病和會發光的翅膀。",
      "url": "https://lab.kidsci.app/batecho/",
-     "game": false
-    },
-    {
-     "id": "C02",
-     "title": "蝙蝠與蛾：回聲被打亂",
-     "question": "聽到一聲響，就一定是自己的回聲嗎？",
-     "url": "https://lab.kidsci.app/mothjam/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/b90ba8a9b066c2ea259e.jpg"
@@ -3718,10 +3711,10 @@
    "labs": [
     {
      "id": "C09",
-     "title": "奇異鳥：喙尖探探看",
-     "question": "看不到地下，還能找到線索嗎？",
+     "title": "奇異鳥的喙尖雷達",
+     "question": "地底下看不到，奇異鳥怎麼找到蟲？當一隻奇異鳥在漆黑的紐西蘭森林裡找宵夜：用長在喙尖的鼻孔聞，再用喙尖的感覺小窩感覺蟲在土裡動的震動，左右比一比，對準了才戳下去！小心樹根、雨滴的假震動、肚子裡越長越大的巨蛋，還有外來的白鼬。再到研究站比一比蛋有多大、認識一出生就會自己找吃的早成鳥寶寶。",
      "url": "https://lab.kidsci.app/kiwitip/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/eaf5d8574ba618be3a3f.jpg"
@@ -4014,10 +4007,10 @@
    "labs": [
     {
      "id": "E11",
-     "title": "蝴蝶翅膀的角度變色",
-     "question": "翅片不換材料，只轉一個角度，反射峰會去哪裡？",
+     "title": "雨林搶陽光大作戰",
+     "question": "雨林的地面好暗，只有大約 2% 的陽光！當一棵小樹苗，等大樹倒下開出「光洞」，按住往上長、放開讓樹幹長粗，躲開號角樹的影子；變成藤蔓一路抓著別的樹往上爬；當吉貝木棉衝出樹冠、長板根擋風；最後從 2005 年亞馬遜大風暴之後長到突出層。再到樹冠研究站：轉動藍閃蝶的翅膀，看反射峰跑去哪裡；讓吼猴的吼聲傳到 3 公里外；量量雨林四個樓層。",
      "url": "https://lab.kidsci.app/wingcol/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/ad28a10dcddfb8c0024b.jpg"
