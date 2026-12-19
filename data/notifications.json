@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "ep:hd12",
+   "type": "ep",
+   "at": "2026-12-19T09:20:40Z",
+   "code": "hd12",
+   "isle": "dino",
+   "title": "暴龍長大了：救回蜻蜻、短手之謎和矮暴龍的真面目",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/6e23e75d273d2eda3342.jpg"
+  },
+  {
    "id": "games:2026-12-19:20",
    "type": "game",
    "at": "2026-12-19T07:12:00Z",
