@@ -1,15 +1,39 @@
 {
  "items": [
   {
-   "id": "games:2026-12-19:16",
+   "id": "games:2026-12-19:20",
    "type": "game",
-   "at": "2026-12-19T04:36:57Z",
-   "code": "233",
-   "title": "雪山幽靈：雪豹的大腳掌和長尾巴",
-   "ep": "雪山之鬼",
-   "url": "https://lab.kidsci.app/snowpaw/",
-   "img": "https://lab.kidsci.app/snowpaw/og.jpg",
+   "at": "2026-12-19T07:12:00Z",
+   "code": "c5",
+   "title": "獵豹追擊：極速奧運會",
+   "ep": "極速奧運會",
+   "url": "https://lab.kidsci.app/claw/",
+   "img": "https://lab.kidsci.app/claw/og.jpg",
    "more": [
+    {
+     "slug": "claw",
+     "title": "獵豹追擊：極速奧運會",
+     "code": "c5",
+     "url": "https://lab.kidsci.app/claw/"
+    },
+    {
+     "slug": "footpad",
+     "title": "象群的大遷徙：大耳朵、氣墊腳和地底電話",
+     "code": "217",
+     "url": "https://lab.kidsci.app/footpad/"
+    },
+    {
+     "slug": "stridel",
+     "title": "鴕鳥草原快跑：步幅×步頻",
+     "code": "223",
+     "url": "https://lab.kidsci.app/stridel/"
+    },
+    {
+     "slug": "headpres",
+     "title": "長頸鹿的血壓挑戰",
+     "code": "211",
+     "url": "https://lab.kidsci.app/headpres/"
+    },
     {
      "slug": "snowpaw",
      "title": "雪山幽靈：雪豹的大腳掌和長尾巴",

@@ -714,31 +714,10 @@
    "labs": [
     {
      "id": "A01",
-     "title": "獵豹的釘鞋",
-     "question": "爪子伸出去，就一定抓得住嗎？",
+     "title": "獵豹追擊：極速奧運會",
+     "question": "當一隻獵豹追瞪羚！脊椎像彈簧要照節奏跑、爪子像釘鞋抓地、急轉彎前先煞車、甩尾巴讓身體轉向，在衝刺力用完前抓到牠。再到極速研究站：遊隼收翅變水滴俯衝、旗魚收起背鰭變魚雷，誰的減阻祕密最厲害？",
      "url": "https://lab.kidsci.app/claw/",
-     "game": false
-    },
-    {
-     "id": "A02",
-     "title": "獵豹急轉彎",
-     "question": "同一個彎道，為什麼放慢就能轉過去？",
-     "url": "https://lab.kidsci.app/turnlab/",
-     "game": false
-    },
-    {
-     "id": "A03",
-     "title": "獵豹尾巴反向旋轉",
-     "question": "尾巴轉了，身體和整體重心會怎麼動？",
-     "url": "https://lab.kidsci.app/tailspin/",
-     "game": false
-    },
-    {
-     "id": "X01",
-     "title": "獵豹的脊椎與步幅",
-     "question": "背部會彎，腳印一定更遠嗎？",
-     "url": "https://lab.kidsci.app/backrun/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/baa94e65b70a58c127f7.jpg"
@@ -3328,10 +3307,10 @@
    "labs": [
     {
      "id": "X07",
-     "title": "長頸鹿低頭的壓力",
-     "question": "頭比心臟低時，液柱壓差往哪邊變？",
+     "title": "長頸鹿的血壓挑戰",
+     "question": "長頸鹿的頭比心臟高 2 公尺，血怎麼送得上去？低頭喝水時，血又為什麼不會全衝進腦袋？當長頸鹿的心臟和血管指揮官：抬頭吃樹頂的葉子要慢慢來，心臟才跟得上；頭一低過心臟，液柱的壓力就反過來往腦袋壓，要打開護腦網（奇蹟網和瓣膜）；一邊喝水一邊防獅子、比一場脖擊，最後重現 2025 年的長頸鹿喝水血壓研究。再到研究站算液柱壓力、用藍黑舌頭繞過刺、穿上天然抗荷服、認出四種長頸鹿和侏儒長頸鹿。",
      "url": "https://lab.kidsci.app/headpres/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/8ad5ec779f1eddd02375.jpg"
@@ -3484,17 +3463,10 @@
    "labs": [
     {
      "id": "A11",
-     "title": "大象腳掌緩衝墊",
-     "question": "腳墊越軟，就一定越能緩衝嗎？",
+     "title": "象群的大遷徙：大耳朵、氣墊腳和地底電話",
+     "question": "非洲象怎麼在大太陽下的莽原找到水？當象群的女族長，帶全家去水塘：一下一下搧大耳朵散熱（搧太快不行，空氣比體溫熱時搧了反而更熱，要找樹蔭和泥巴），岔路靠記憶，忘了就站著不動用腳掌「聽」地面傳來的隆隆聲，貪玩的小象要用牠的「名字」叫回來！再到大象研究站：腳墊越軟越好嗎？搧耳朵越快越涼嗎？還有輸送帶換牙、萬能象鼻和蜂巢頭骨。",
      "url": "https://lab.kidsci.app/footpad/",
-     "game": false
-    },
-    {
-     "id": "D02",
-     "title": "大象搧耳：熱往哪裡走？",
-     "question": "搧得更快，一定能帶走更多熱嗎？",
-     "url": "https://lab.kidsci.app/earfan/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/29adc1c7b3a908475699.jpg"
@@ -3636,10 +3608,10 @@
    "labs": [
     {
      "id": "A12",
-     "title": "鴕鳥快跑：兩腳的節奏",
-     "question": "一步走更遠，或每秒多走幾步，速度會怎麼變？",
+     "title": "鴕鳥草原快跑：步幅×步頻",
+     "question": "一步跨更遠，或每秒多踩幾步，速度會怎麼變？當一隻被獅子追的鴕鳥：左腳、右腳踩著節奏逃跑（速度＝步幅 × 步頻，踩太快會腳打結、一直衝最快會累），獅子撲過來時張開翅膀急轉彎，用高高的大眼睛先發現躲在草裡的獅子，在沙地上小步快跑；再當鴕鳥媽媽，把自己的蛋放在一窩蛋的中間、看準了再踢走胡狼和鬣狗；最後挑戰真實的時速 70 公里。再到研究站調步幅和步頻、做鴕鳥抗體口罩、破解「頭埋進沙子」、認識索馬利鴕鳥。",
      "url": "https://lab.kidsci.app/stridel/",
-     "game": false
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/b17cf042fa3c1684a930.jpg"
