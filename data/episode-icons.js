@@ -1386,6 +1386,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "icon": "🦖",
     "subject": "暴龍的聽覺、叫聲和母暴龍骨頭裡的髓質骨"
   },
+  "hd12": {
+    "title": "暴龍長大了：救回蜻蜻、短手之謎和矮暴龍的真面目",
+    "contentKey": "226:f9d9ee16",
+    "icon": "🦖",
+    "subject": "年輕暴龍的成長、短手和矮暴龍之謎"
+  },
   "hs1": {
     "title": "好奇號發射！從太空看我們的藍色彈珠——地球",
     "contentKey": "104:634509d8",
