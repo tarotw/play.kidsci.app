@@ -230,8 +230,7 @@
   "episodes": [
    "246"
   ],
-  "game": true,
-  "vip": true
+  "game": true
  },
  {
   "id": "F09",
@@ -290,7 +289,8 @@
   "episodes": [
    "227"
   ],
-  "game": true
+  "game": true,
+  "vip": true
  },
  {
   "id": "A07",
@@ -548,7 +548,8 @@
   "episodes": [
    "213"
   ],
-  "game": true
+  "game": true,
+  "vip": true
  },
  {
   "id": "D12",
@@ -1804,7 +1805,8 @@
    "59",
    "54"
   ],
-  "game": true
+  "game": true,
+  "vip": true
  },
  {
   "id": "I19",
@@ -1884,7 +1886,8 @@
    "154",
    "155"
   ],
-  "game": true
+  "game": true,
+  "vip": true
  },
  {
   "id": "B24",
@@ -1988,8 +1991,7 @@
    "239",
    "240"
   ],
-  "game": true,
-  "vip": true
+  "game": true
  },
  {
   "id": "B33",
@@ -2001,8 +2003,7 @@
   "episodes": [
    "222"
   ],
-  "game": true,
-  "vip": true
+  "game": true
  },
  {
   "id": "B34",
@@ -2305,7 +2306,8 @@
   "episodes": [
    "c31"
   ],
-  "game": true
+  "game": true,
+  "vip": true
  },
  {
   "id": "B42",
@@ -2317,8 +2319,7 @@
   "episodes": [
    "s62"
   ],
-  "game": true,
-  "vip": true
+  "game": true
  },
  {
   "id": "B43",
@@ -2415,7 +2416,6 @@
   "episodes": [
    "c29"
   ],
-  "game": true,
-  "vip": true
+  "game": true
  }
 ]

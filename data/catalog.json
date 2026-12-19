@@ -475,8 +475,7 @@
      "title": "心導管大冒險",
      "question": "1929 年，年輕醫師福斯曼把一根細細的管子從手肘的靜脈一路推進心臟！管子要怎麼轉彎、不戳到血管壁、在分岔路口選對路，最後停在右心房？再帶小紅血球走一圈心臟的四個房間。",
      "url": "https://lab.kidsci.app/heartpath/",
-     "game": true,
-     "vip": true
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/d01af98b10b3a0c38062.jpg"
@@ -528,7 +527,8 @@
      "title": "荒漠極速走鵑",
      "question": "有翅膀卻不愛飛、不喝水、還敢吃響尾蛇的走鵑，怎麼在滾燙的沙漠活下來？當一隻走鵑：按住跑、抓時機跳，早上曬背上的黑皮膚充電，靠食物得到水、用眼睛前面的鹽腺排鹽，跳開響尾蛇的攻擊再啄牠的頭！",
      "url": "https://lab.kidsci.app/roadrunner/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/d8cd07d3ea1f5472a1ef.jpg"
@@ -1586,8 +1586,7 @@
      "title": "鱷雀鱔河底埋伏",
      "question": "鱷雀鱔怎麼抓魚、在缺氧的死水裡怎麼呼吸、披著什麼樣的盔甲？當一條鱷雀鱔，像枯木一樣不動埋伏、抓時機側甩頭咬，氧氣快用完就游上水面用魚鰾吸空氣，用硬鱗擋住短吻鱷，再趁洪水到淹水的草地產卵！最後坐上 DNA 時光機，看看為什麼分家一億年的雀鱔還能生寶寶。",
      "url": "https://lab.kidsci.app/gararmor/",
-     "game": true,
-     "vip": true
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/b4c7d9e13a915d22fcec.jpg"
@@ -2497,7 +2496,8 @@
      "title": "當一隻雷克斯暴龍：埋伏狩獵和恐龍末日",
      "question": "暴龍跑不快，要怎麼抓到埃德蒙頓龍和三角龍？用超強的鼻子、耳朵和眼睛，躲在下風處、靠近再撲咬！再當恐龍末日偵探：小行星撞擊以後，誰撐得過又冷又暗的冬天？",
      "url": "https://lab.kidsci.app/rexhunt/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/7d156a2cdd0cd479a28d.jpg"
@@ -2523,7 +2523,8 @@
      "title": "當一隻雷克斯暴龍：埋伏狩獵和恐龍末日",
      "question": "暴龍跑不快，要怎麼抓到埃德蒙頓龍和三角龍？用超強的鼻子、耳朵和眼睛，躲在下風處、靠近再撲咬！再當恐龍末日偵探：小行星撞擊以後，誰撐得過又冷又暗的冬天？",
      "url": "https://lab.kidsci.app/rexhunt/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/56c864c276f5daa65bfd.jpg"
@@ -2549,7 +2550,8 @@
      "title": "當一隻雷克斯暴龍：埋伏狩獵和恐龍末日",
      "question": "暴龍跑不快，要怎麼抓到埃德蒙頓龍和三角龍？用超強的鼻子、耳朵和眼睛，躲在下風處、靠近再撲咬！再當恐龍末日偵探：小行星撞擊以後，誰撐得過又冷又暗的冬天？",
      "url": "https://lab.kidsci.app/rexhunt/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/3f9c82f96d09b8a059a7.jpg"
@@ -3362,7 +3364,8 @@
      "title": "臭臭鳥麝雉求生記",
      "question": "麝雉寶寶翅膀上長著爪子，遇到蛇和猴子就跳進河裡，再用爪子和腳爬回巢！長大以後牠只吃樹葉，在大大的嗉囊裡像牛一樣發酵，臭得像牛糞，可是嗉囊太滿就飛不起來。當一隻麝雉，跳水、爬樹、吃葉子、躲老鷹，最後坐著植物筏漂過大西洋；再到研究站比比牛和麝雉、讓嗉囊和飛行肌搶空間、坐時光機找演化樹上的孤兒、看化石地圖。",
      "url": "https://lab.kidsci.app/crop/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/2b89bf0a423e1dd33a8e.jpg"
@@ -3585,8 +3588,7 @@
      "title": "當一天蜂鳥",
      "question": "蜂鳥能停在空中吸花蜜，可是能量燒得超快！記住哪朵花補好了、趕走來搶的蜂鳥，天黑前存夠能量再「蟄伏」過夜。再用蜂鳥的眼睛，找出人眼看不出來的顏色！",
      "url": "https://lab.kidsci.app/hoverbird/",
-     "game": true,
-     "vip": true
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/26cc42703e3509011ab6.jpg"
@@ -3711,7 +3713,8 @@
      "title": "飛鼠夜空滑翔",
      "question": "飛鼠沒有翅膀，怎麼從一棵樹滑到另一棵？當一隻台灣的大赤鼯鼠：爬到高處、跳出去張開飛膜，高度就是燃料，爬得越高滑得越遠！用尾巴抬頭閃過樹枝，快到樹幹時抬頭張大飛膜剎車，四腳抓住樹。小心山風、路燈和手電筒的強光，最後挑戰 450 公尺的紀錄大滑翔。再到研究站看飛鼠在紫外線下發出粉紅螢光、和人類的飛鼠裝比一比，留下枯立木當飛鼠的家。",
      "url": "https://lab.kidsci.app/glide/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/0cd5c4f3dd9734b83b0a.jpg"
@@ -3993,8 +3996,7 @@
      "title": "斑點鬣狗家族：長跑追獵和螞蟻保鑣樹",
      "question": "鬣狗不是只會撿剩菜的壞蛋！帶著斑點鬣狗家族穩穩長跑，追到角馬累了再咬；叫來夠多的同伴把獅子趕走，照女王家族的順序吃飯，連骨頭都咬碎。再當一棵哨刺金合歡，派螞蟻軍團趕走長頸鹿和大象，撐過乾季！",
      "url": "https://lab.kidsci.app/hyenaclan/",
-     "game": true,
-     "vip": true
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/dfb8665b5ba30d404fa8.jpg"
@@ -4019,8 +4021,7 @@
      "title": "斑點鬣狗家族：長跑追獵和螞蟻保鑣樹",
      "question": "鬣狗不是只會撿剩菜的壞蛋！帶著斑點鬣狗家族穩穩長跑，追到角馬累了再咬；叫來夠多的同伴把獅子趕走，照女王家族的順序吃飯，連骨頭都咬碎。再當一棵哨刺金合歡，派螞蟻軍團趕走長頸鹿和大象，撐過乾季！",
      "url": "https://lab.kidsci.app/hyenaclan/",
-     "game": true,
-     "vip": true
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/5d81908345c7a376a297.jpg"
@@ -4146,8 +4147,7 @@
      "title": "斑點鬣狗家族：長跑追獵和螞蟻保鑣樹",
      "question": "鬣狗不是只會撿剩菜的壞蛋！帶著斑點鬣狗家族穩穩長跑，追到角馬累了再咬；叫來夠多的同伴把獅子趕走，照女王家族的順序吃飯，連骨頭都咬碎。再當一棵哨刺金合歡，派螞蟻軍團趕走長頸鹿和大象，撐過乾季！",
      "url": "https://lab.kidsci.app/hyenaclan/",
-     "game": true,
-     "vip": true
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/71087bd95f317bc52c6b.jpg"
@@ -4172,8 +4172,7 @@
      "title": "糞金龜的星空導航",
      "question": "糞金龜倒著推糞球、看不到前面，怎麼滾出一條直線？牠先爬上球跳舞，把天空「拍」下來，再看太陽、月光的偏振條紋，甚至銀河認方向！當一隻糞金龜甩掉搶球的小偷，重現 2013 年南非天文館的銀河實驗；再到研究站看寶石光、讓氮點搬家，還有學糞金龜的無人機。",
      "url": "https://lab.kidsci.app/dungnav/",
-     "game": true,
-     "vip": true
+     "game": true
     }
    ],
    "artworkLocal": "assets/episode-covers/9a99b318907c7ae0f013.jpg"
@@ -4638,7 +4637,8 @@
      "title": "煙火師的化學密碼",
      "question": "觀眾要紅色、紫色，還是綠加藍？把對的金屬「星火球」裝進煙火彈、按住點引信，在炸開區按「炸開！」。再當變身偵探：這是換衣服，還是變成別人？",
      "url": "https://lab.kidsci.app/fireworks/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/f30798d47592b6542932.jpg"
@@ -4767,7 +4767,8 @@
      "title": "煙火師的化學密碼",
      "question": "觀眾要紅色、紫色，還是綠加藍？把對的金屬「星火球」裝進煙火彈、按住點引信，在炸開區按「炸開！」。再當變身偵探：這是換衣服，還是變成別人？",
      "url": "https://lab.kidsci.app/fireworks/",
-     "game": true
+     "game": true,
+     "vip": true
     }
    ],
    "artworkLocal": "assets/episode-covers/87bd4195bb425a7e4c05.jpg"
