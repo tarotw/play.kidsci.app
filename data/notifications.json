@@ -1,15 +1,39 @@
 {
  "items": [
   {
-   "id": "games:2026-12-19:12",
+   "id": "games:2026-12-19:16",
    "type": "game",
-   "at": "2026-12-19T02:41:48Z",
-   "code": "205",
-   "title": "蝙蝠的夜空聲納戰",
-   "ep": "夜空中的「重金屬」搖滾巨星",
-   "url": "https://lab.kidsci.app/batecho/",
-   "img": "https://lab.kidsci.app/batecho/og.jpg",
+   "at": "2026-12-19T04:36:57Z",
+   "code": "233",
+   "title": "雪山幽靈：雪豹的大腳掌和長尾巴",
+   "ep": "雪山之鬼",
+   "url": "https://lab.kidsci.app/snowpaw/",
+   "img": "https://lab.kidsci.app/snowpaw/og.jpg",
    "more": [
+    {
+     "slug": "snowpaw",
+     "title": "雪山幽靈：雪豹的大腳掌和長尾巴",
+     "code": "233",
+     "url": "https://lab.kidsci.app/snowpaw/"
+    },
+    {
+     "slug": "pengheat",
+     "title": "企鵝的南極冬天",
+     "code": "228",
+     "url": "https://lab.kidsci.app/pengheat/"
+    },
+    {
+     "slug": "glide",
+     "title": "飛鼠夜空滑翔",
+     "code": "227",
+     "url": "https://lab.kidsci.app/glide/"
+    },
+    {
+     "slug": "ensolab",
+     "title": "太平洋大怒神：聖嬰與反聖嬰",
+     "code": "c17",
+     "url": "https://lab.kidsci.app/ensolab/"
+    },
     {
      "slug": "batecho",
      "title": "蝙蝠的夜空聲納戰",
