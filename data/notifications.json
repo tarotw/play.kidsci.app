@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "ep:c38",
+   "type": "ep",
+   "at": "2026-12-20T22:00:00Z",
+   "code": "c38",
+   "isle": "ocean",
+   "title": "直擊廟會「鯊魚劍」的真面目！小可小博追蹤拿著電鋸的魟魚：鋸鰩",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/b82349375afff466889a.jpg"
+  },
+  {
    "id": "ep:hd12",
    "type": "ep",
    "at": "2026-12-19T09:20:40Z",
@@ -1016,7 +1027,7 @@
     {
      "slug": "sawfish",
      "title": "鯊魚劍不是鯊魚！拿著鋸子的魟魚",
-     "code": null,
+     "code": "c38",
      "url": "https://lab.kidsci.app/sawfish/"
     },
     {
@@ -1545,17 +1556,6 @@
    "state": "public",
    "show": null,
    "img": "assets/episode-covers/d678ed826affffcc3476.jpg"
-  },
-  {
-   "id": "ep:117",
-   "type": "ep",
-   "at": "2026-10-21T22:02:10Z",
-   "code": "117",
-   "isle": "moon",
-   "title": "登月大冒險：阿波羅 11 號、史上最強火箭與人類的一大步",
-   "state": "public",
-   "show": null,
-   "img": "assets/episode-covers/50ddfa093197d7d0b355.jpg"
   }
  ]
 }

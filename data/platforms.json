@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T02:22:49Z",
+ "generated": "2026-12-21T02:39:50Z",
  "firstory": {
   "https://open.firstory.fm/story/cmdpx4cur00cq01xld19aha50": {
    "spotify": "https://open.spotify.com/episode/3LeJFdsCDBCpJGKXBftJ8v",
@@ -759,7 +759,7 @@
  },
  "apple": {
   "show": "https://podcasts.apple.com/tw/podcast/%E7%A7%91%E5%AD%B8%E5%A5%BD%E5%A5%BD%E8%81%BD/id1812447277",
-  "total": 238,
+  "total": 239,
   "episodes": [
    {
     "title": "〈登月大冒險：阿波羅 11 號、史上最強火箭與人類的一大步｜EP.117〉",
@@ -3104,6 +3104,15 @@
     "intro": "跟著小可和小博跳進零下一點九度的南極冰海！這裡住著全世界唯一血液裡沒有血紅素的脊椎動物——冰魚，牠的血幾乎是透明的，鰓還是白色的！沒有紅血球怎麼送氧氣？為什麼在冰水裡不會凍成冰棒？還有海底一口氣冒出 6,000 萬個魚巢，超市裡的「圓鱈」竟然是牠的親戚！快來聽南極最酷的生存祕密吧！",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/fa/bd/c0/fabdc070-9155-02f6-ca75-ccbdff2c48d4/35fa555b-be34-4a4f-8984-4df66d8d4670.jpg/600x600bb.jpg",
     "sub": true
+   },
+   {
+    "title": "〈直擊廟會「鯊魚劍」的真面目！小可小博追蹤拿著電鋸的魟魚：鋸鰩｜VIP.38〉",
+    "url": "https://podcasts.apple.com/tw/podcast/%E7%9B%B4%E6%93%8A%E5%BB%9F%E6%9C%83-%E9%AF%8A%E9%AD%9A%E5%8A%8D-%E7%9A%84%E7%9C%9F%E9%9D%A2%E7%9B%AE-%E5%B0%8F%E5%8F%AF%E5%B0%8F%E5%8D%9A%E8%BF%BD%E8%B9%A4%E6%8B%BF%E8%91%97%E9%9B%BB%E9%8B%B8%E7%9A%84%E9%AD%9F%E9%AD%9A-%E9%8B%B8%E9%B0%A9-vip-38/id1812447277?i=1000808501276",
+    "guid": "cmxvomq5g06e401rwesq1dplq",
+    "date": "2026-12-20T22:00:00Z",
+    "intro": "小可和小博從台灣廟會出發，直擊乩童手上的「鯊魚劍」：它根本不是鯊魚，而是一種魟魚「鋸鰩」的鼻子！他們一路追到澳洲的研究水池和佛羅里達的紅樹林，看鋸鰩用鼻子感應電、像劍客一樣揮砍，還發現鋸鰩寶寶出生時鋸子套著「刀套」。最後回到基隆和廟會，看看台灣能為鋸鰩做什麼！",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/a7/17/2b/a7172b29-2034-3254-e5e9-fe82af56d185/ace60029-7f72-4499-af07-e412435cd7cd.jpg/600x600bb.jpg",
+    "sub": true
    }
   ],
   "searched": {
@@ -3180,6 +3189,11 @@
   "show": "https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv",
   "source": "api",
   "episodes": [
+   {
+    "title": "〈直擊廟會「鯊魚劍」的真面目！小可小博追蹤拿著電鋸的魟魚：鋸鰩｜VIP.38〉",
+    "url": "https://open.spotify.com/episode/7gfZnQfEqrTp2dkuCw9jui",
+    "date": "2026-12-20"
+   },
    {
     "title": "〈跳進南極冰海！現場直擊流著透明血液的冰魚｜SP.67〉",
     "url": "https://open.spotify.com/episode/6zNaffXKEPxsrGk2yBfWyl",
@@ -4399,10 +4413,10 @@
  },
  "log": [
   "Firstory 單集頁：這次看了 0 頁；151 集裡有 Spotify 連結 151 集、Apple 連結 94 集",
-  "Apple：節目共 238 集；Lookup 拿到 154 集",
-  "Apple 網頁：全部 235 集，其中訂閱者專屬 78 集",
-  "Apple：一集一集搜尋 0 集；全部共 236 集（之前 236 集）",
+  "Apple：節目共 239 集；Lookup 拿到 154 集",
+  "Apple 網頁：全部 236 集，其中訂閱者專屬 79 集",
+  "Apple：一集一集搜尋 0 集；全部共 237 集（之前 236 集）",
   "Spotify 節目 ID：1eyISRdcgDTwZqIqrP1qKv",
-  "Spotify API：243 集"
+  "Spotify API：244 集"
  ]
 }

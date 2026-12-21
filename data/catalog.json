@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T02:22:48Z",
+ "generated": "2026-12-21T02:39:50Z",
  "shows": {
   "curiosity": {
    "name": "科學好好聽：好奇號・宇宙大冒險",
@@ -669,6 +669,32 @@
     }
    ],
    "artworkLocal": "assets/episode-covers/de2ab739073b43e70207.jpg"
+  },
+  {
+   "code": "c38",
+   "title": "直擊廟會「鯊魚劍」的真面目！小可小博追蹤拿著電鋸的魟魚：鋸鰩",
+   "home": "l03",
+   "zone": "海洋與深海",
+   "also": [],
+   "state": "subscriber",
+   "listen": {
+    "apple": "https://podcasts.apple.com/tw/podcast/%E7%9B%B4%E6%93%8A%E5%BB%9F%E6%9C%83-%E9%AF%8A%E9%AD%9A%E5%8A%8D-%E7%9A%84%E7%9C%9F%E9%9D%A2%E7%9B%AE-%E5%B0%8F%E5%8F%AF%E5%B0%8F%E5%8D%9A%E8%BF%BD%E8%B9%A4%E6%8B%BF%E8%91%97%E9%9B%BB%E9%8B%B8%E7%9A%84%E9%AD%9F%E9%AD%9A-%E9%8B%B8%E9%B0%A9-vip-38/id1812447277?i=1000808501276",
+    "spotify": "https://open.spotify.com/episode/7gfZnQfEqrTp2dkuCw9jui",
+    "pubDate": "2026-12-20T22:00:00Z"
+   },
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/a7/17/2b/a7172b29-2034-3254-e5e9-fe82af56d185/ace60029-7f72-4499-af07-e412435cd7cd.jpg/600x600bb.jpg",
+   "intro": "小可和小博從台灣廟會出發，直擊乩童手上的「鯊魚劍」：它根本不是鯊魚，而是一種魟魚「鋸鰩」的鼻子！他們一路追到澳洲的研究水池和佛羅里達的紅樹林，看鋸鰩用鼻子感應電、像劍客一樣揮砍，還發現鋸鰩寶寶出生時鋸子套著「刀套」。最後回到基隆和廟會，看看台灣能為鋸鰩做什麼！",
+   "labs": [
+    {
+     "id": "B16",
+     "title": "鯊魚劍不是鯊魚！拿著鋸子的魟魚",
+     "question": "廟會的鯊魚劍，其實是誰的鼻子？先把鯊魚和魟魚分清楚，再當一隻鋸鰩，用會感應電的鋸子在混濁的河口找晚餐！",
+     "url": "https://lab.kidsci.app/sawfish/",
+     "game": true
+    }
+   ],
+   "autoPlaced": true,
+   "artworkLocal": "assets/episode-covers/b82349375afff466889a.jpg"
   },
   {
    "code": "c39",
