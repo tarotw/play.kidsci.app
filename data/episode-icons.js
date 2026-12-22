@@ -1062,6 +1062,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "icon": "🚀",
     "subject": "星艦 Starship 被發射塔夾住回收"
   },
+  "c38": {
+    "title": "直擊廟會「鯊魚劍」的真面目！小可小博追蹤拿著電鋸的魟魚：鋸鰩",
+    "contentKey": "130:e6a26d94",
+    "icon": "animal:ray",
+    "subject": "鋸鰩（鋸子鼻的魟魚）"
+  },
   "c39": {
     "title": "地球偷偷多了一顆月亮！迷你月亮十二月就要說再見",
     "contentKey": "160:d1b1712e",
