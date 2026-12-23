@@ -906,6 +906,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "icon": "🕷️",
     "subject": "蜘蛛怎麼結網、蜘蛛絲的強度和人造蜘蛛絲"
   },
+  "266": {
+    "title": "消失的海洋公車：斯特拉海牛的悲歌與啟示",
+    "contentKey": "81:656a27b4",
+    "icon": "animal:manatee",
+    "subject": "斯特拉海牛（大海牛）的滅絕"
+  },
   "c10": {
     "title": "懸掛在 508 公尺高的極限科學：艾力克斯攀登台北 101 的技術真相",
     "contentKey": "84:bd2a64cf",
