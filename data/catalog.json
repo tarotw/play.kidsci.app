@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T04:13:26Z",
+ "generated": "2026-12-23T00:30:42Z",
  "shows": {
   "curiosity": {
    "name": "科學好好聽：好奇號・宇宙大冒險",
@@ -4597,6 +4597,31 @@
     }
    ],
    "artworkLocal": "assets/episode-covers/073cf19155a0f89dcdbf.jpg"
+  },
+  {
+   "code": "266",
+   "title": "消失的海洋公車：斯特拉海牛的悲歌與啟示",
+   "home": "l03",
+   "zone": "海洋與深海",
+   "also": [],
+   "state": "subscriber",
+   "listen": {
+    "apple": "https://podcasts.apple.com/tw/podcast/%E6%B6%88%E5%A4%B1%E7%9A%84%E6%B5%B7%E6%B4%8B%E5%85%AC%E8%BB%8A-%E6%96%AF%E7%89%B9%E6%8B%89%E6%B5%B7%E7%89%9B%E7%9A%84%E6%82%B2%E6%AD%8C%E8%88%87%E5%95%9F%E7%A4%BA-ep-266/id1812447277?i=1000808503354",
+    "spotify": "https://open.spotify.com/episode/5kKCf43lXJCxSlhnA7K9Cb",
+    "pubDate": "2026-12-22T22:00:00Z"
+   },
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/d9/3e/58/d93e582e-bfa6-57fc-42c9-086c468db9ed/25e3e977-3336-40e6-98cf-29555cc3735b.jpg/600x600bb.jpg",
+   "intro": "想像一下像公車一樣巨大的海牛！溫柔的斯特拉海牛在被人類發現後，竟然在短短27年內就徹底消失。讓我們一起回到 1741 年的寒冷北極，解開這個溫柔巨獸的悲傷謎團吧！",
+   "labs": [
+    {
+     "id": "H12",
+     "title": "海牛與海藻林的連鎖效應",
+     "question": "海獺少了，海牛也會立刻變少嗎？",
+     "url": "https://lab.kidsci.app/kelpweb/",
+     "game": false
+    }
+   ],
+   "artworkLocal": "assets/episode-covers/f52b8d87a1d9be6fc331.jpg"
   },
   {
    "code": "50",
