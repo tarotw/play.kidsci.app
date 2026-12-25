@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T03:42:31Z",
+ "generated": "2026-12-25T01:29:55Z",
  "shows": {
   "curiosity": {
    "name": "科學好好聽：好奇號・宇宙大冒險",
@@ -2421,6 +2421,24 @@
     }
    ],
    "artworkLocal": "assets/episode-covers/13b57cb8ec801d0e30e2.jpg"
+  },
+  {
+   "code": "130",
+   "title": "地球大寶箱：閃亮寶石與用不完的能量",
+   "home": "l05",
+   "zone": "岩石礦物",
+   "also": [],
+   "state": "public",
+   "listen": {
+    "apple": "https://podcasts.apple.com/tw/podcast/%E5%9C%B0%E7%90%83%E5%A4%A7%E5%AF%B6%E7%AE%B1-%E9%96%83%E4%BA%AE%E5%AF%B6%E7%9F%B3%E8%88%87%E7%94%A8%E4%B8%8D%E5%AE%8C%E7%9A%84%E8%83%BD%E9%87%8F-ep-130/id1812447277?i=1000809300391",
+    "spotify": "https://open.spotify.com/episode/2xECr95yCctbpR0XMT3huZ",
+    "duration": 1181,
+    "pubDate": "2026-12-24T22:02:02Z"
+   },
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bb/38/ba/bb38bac0-83f6-bd48-85ae-be91c0f5f701/mza_14508333623203403461.jpg/600x600bb.jpg",
+   "intro": "地球就像一個超級巨大的藏寶箱，裡面不只有蓋房子的岩石和閃亮奪目的寶石，地底下竟然還鎖著幾億年前微小海洋生物留下的能量！石油真的不是恐龍變成的嗎？一片風力發電機葉片竟然比波音 747 飛機的翅膀還長？快跟著科學隊長和浩奇博士打開地球大寶箱，探索從閃亮鑽石到未來潔淨能源的超級奧秘！",
+   "labs": [],
+   "artworkLocal": "assets/episode-covers/cdc7118c158c1cdb46c6.jpg"
   },
   {
    "code": "150",
@@ -6011,6 +6029,26 @@
    "show": "curiosity",
    "series": "恐龍探險系列",
    "artworkLocal": "assets/episode-covers/6e23e75d273d2eda3342.jpg"
+  },
+  {
+   "code": "hd13",
+   "title": "六千六百萬年前的春天：天上掉下玻璃珠的那一天",
+   "home": "era:life",
+   "zone": null,
+   "also": [],
+   "state": "public",
+   "listen": {
+    "apple": "https://podcasts.apple.com/tw/podcast/%E7%AC%AC%E5%8D%81%E4%B8%89%E9%9B%86-%E6%81%90%E9%BE%8D%E6%8E%A2%E9%9A%AA%E7%B3%BB%E5%88%97-%E5%85%AD%E5%8D%83%E5%85%AD%E7%99%BE%E8%90%AC%E5%B9%B4%E5%89%8D%E7%9A%84%E6%98%A5%E5%A4%A9-%E5%A4%A9%E4%B8%8A%E6%8E%89%E4%B8%8B%E7%8E%BB%E7%92%83%E7%8F%A0%E7%9A%84%E9%82%A3%E4%B8%80%E5%A4%A9/id6829081115?i=1000809250725",
+    "spotify": "https://open.spotify.com/episode/5IPnhxJJQTa3YIIVWGS3Vp",
+    "duration": 834,
+    "pubDate": "Thu, 24 Dec 2026 14:25:55 GMT"
+   },
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/49/d8/ff/49d8ff68-3823-25ec-1cc7-f1b3c54734eb/mza_14032458851373763247.jpg/600x600bb.jpg",
+   "intro": "好奇號・恐龍時光大冒險第十三集，也是最安靜的一集。小可和小博來到六千六百萬年前、今天美國北達科他州的塔尼斯：河邊開著花，遠處有三角龍低頭吃植物，這是恐龍時代最後一個春天。空氣品嚐機發現這裡的空氣比較暖、二氧化碳比較多，原來在很遠的印度，火山已經時噴時停幾十萬年。接著，一顆大約十公里大的小行星撞進猶加敦半島一帶的淺海。十幾分鐘後，塔尼斯的地面開始搖晃，天上下起玻璃珠，河裡的鱘魚把玻璃珠吸進了鰓裡。魚骨頭裡像年輪一樣的紋路，告訴科學家這一天是春天。離開前，幾隻有羽毛的小動物躲進了地上的洞裡……小博的手放在回家鈕上：「還沒有。我們要知道誰活下來了。」",
+   "labs": [],
+   "show": "curiosity",
+   "series": "恐龍探險系列",
+   "artworkLocal": "assets/episode-covers/5a2842fdfb93accec96d.jpg"
   },
   {
    "code": "hs1",

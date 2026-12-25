@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "ep:130",
+   "type": "ep",
+   "at": "2026-12-24T22:02:02Z",
+   "code": "130",
+   "isle": "volcano",
+   "title": "地球大寶箱：閃亮寶石與用不完的能量",
+   "state": "public",
+   "show": null,
+   "img": "assets/episode-covers/cdc7118c158c1cdb46c6.jpg"
+  },
+  {
+   "id": "ep:hd13",
+   "type": "ep",
+   "at": "2026-12-24T14:25:55Z",
+   "code": "hd13",
+   "isle": "dino",
+   "title": "六千六百萬年前的春天：天上掉下玻璃珠的那一天",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/5a2842fdfb93accec96d.jpg"
+  },
+  {
    "id": "ep:266",
    "type": "ep",
    "at": "2026-12-22T22:00:00Z",
