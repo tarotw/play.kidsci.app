@@ -138,6 +138,9 @@ def zh_number(s: str) -> int | None:
 def curiosity_code(title: str, guid: str | None) -> tuple[str, str, str]:
     """〈第六集｜太陽系系列｜好奇號登火星！…〉 → ("hs6", "太陽系系列", "好奇號登火星！…")"""
     t = title.strip().strip("〈〉").strip()
+    k = re.search(r"(?<![A-Za-z0-9])K\.?\s?(\d{3})(?!\d)", t)
+    if k and "好奇課堂" in t:  # K 系列「好奇課堂」如果放在這個節目，也用 k305 這種代碼
+        return f"k{k.group(1)}", "好奇課堂", re.sub(r"^好奇課堂\s*(?:EP\.)?K\.?\s?\d{3}\s*[｜|]\s*", "", t)
     m = re.match(r"第([零一二兩三四五六七八九十\d]+)集\s*[｜|]\s*([^｜|]+?)\s*[｜|]\s*(.+)$", t)
     if m and m.group(2) in CURIOSITY_SERIES and zh_number(m.group(1)):
         return f"{CURIOSITY_SERIES[m.group(2)]}{zh_number(m.group(1))}", m.group(2), m.group(3).strip()

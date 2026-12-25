@@ -28,13 +28,16 @@ LISTENSCI_RAW = "https://raw.githubusercontent.com/tarotw/listensci/main"
 
 # 標題裡的節目代碼 → Drive 資料夾代碼
 CODE_PATTERNS = [
+    # K 系列「好奇課堂」（2026-12-27 起每週日）：〈好奇課堂 K305｜…〉、K.305、EP.K305 → k305。
+    # 前後不能接英數字，避免吃到別的字串；放最前面，免得標題相似度把它對到別集。
+    (re.compile(r"(?<![A-Za-z0-9])K\.?\s?(\d{3})(?!\d)"), "k{}"),
     (re.compile(r"SP\.(\d+)"), "s{}"),
     (re.compile(r"VIP\.(\d+)"), "c{}"),
     (re.compile(r"[｜|]C(\d+)〉"), "c{}"),
     (re.compile(r"EP\.(\d+)"), "{}"),
 ]
 # 去掉這些前綴後再拿標題跟 Drive 比對
-TITLE_NOISE = re.compile(r"〈|〉|公開｜|熱門回顧-|[^｜]*專輯[^｜]*｜|[^｜]*特輯[^｜]*｜|[^｜]*企劃[^｜]*｜|[^｜]*特別節目[^｜]*｜|[｜|](EP|SP|VIP|C|P)\.?\d+|EP\.\d+｜|SP\.\d+｜|VIP\.\d+｜")
+TITLE_NOISE = re.compile(r"〈|〉|公開｜|熱門回顧-|好奇課堂\s*(?:EP\.)?K\.?\s?\d{3}\s*[｜|]|[^｜]*專輯[^｜]*｜|[^｜]*特輯[^｜]*｜|[^｜]*企劃[^｜]*｜|[^｜]*特別節目[^｜]*｜|[｜|](EP|SP|VIP|C|P)\.?\d+|[｜|](?:EP\.)?K\.?\d{3}(?!\d)|EP\.\d+｜|SP\.\d+｜|VIP\.\d+｜")
 
 
 def expected_access(code: str) -> str:
