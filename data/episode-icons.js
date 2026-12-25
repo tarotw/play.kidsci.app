@@ -402,6 +402,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "icon": "〰️",
     "subject": "地震波（P 波、S 波）、地球內部和規模與震度"
   },
+  "130": {
+    "title": "地球大寶箱：閃亮寶石與用不完的能量",
+    "contentKey": "139:c517d0ef",
+    "icon": "💎",
+    "subject": "地球的資源：岩石、寶石與能源（化石燃料到潔淨能源）"
+  },
   "150": {
     "title": "生物演化歷程：從單細胞到恐龍霸主 (上集)",
     "contentKey": "233:77545205",
@@ -1403,6 +1409,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "contentKey": "226:f9d9ee16",
     "icon": "🦖",
     "subject": "年輕暴龍的成長、短手和矮暴龍之謎"
+  },
+  "hd13": {
+    "title": "六千六百萬年前的春天：天上掉下玻璃珠的那一天",
+    "contentKey": "275:c56c481f",
+    "icon": "☄️",
+    "subject": "六千六百萬年前小行星撞地球的那一天（塔尼斯）"
   },
   "hs1": {
     "title": "好奇號發射！從太空看我們的藍色彈珠——地球",
