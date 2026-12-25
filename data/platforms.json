@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T01:52:33Z",
+ "generated": "2026-12-25T03:22:52Z",
  "firstory": {
   "https://open.firstory.fm/story/cmdpx4cur00cq01xld19aha50": {
    "spotify": "https://open.spotify.com/episode/3LeJFdsCDBCpJGKXBftJ8v",
@@ -755,11 +755,16 @@
    "spotify": "https://open.spotify.com/episode/2KyNUvXgvEB2kbFdaz5wee",
    "apple": "https://podcasts.apple.com/tw/podcast/id1812447277?i=1000807724029",
    "checked": "2026-12-16"
+  },
+  "https://open.firstory.fm/story/cmxvopxys09ba01v88osz6xmn": {
+   "spotify": "https://open.spotify.com/episode/2xECr95yCctbpR0XMT3huZ",
+   "apple": "https://podcasts.apple.com/tw/podcast/id1812447277?i=1000809300391",
+   "checked": "2026-12-25"
   }
  },
  "apple": {
   "show": "https://podcasts.apple.com/tw/podcast/%E7%A7%91%E5%AD%B8%E5%A5%BD%E5%A5%BD%E8%81%BD/id1812447277",
-  "total": 240,
+  "total": 242,
   "episodes": [
    {
     "title": "〈登月大冒險：阿波羅 11 號、史上最強火箭與人類的一大步｜EP.117〉",
@@ -4456,8 +4461,8 @@
   ]
  },
  "log": [
-  "Firstory 單集頁：這次看了 0 頁；151 集裡有 Spotify 連結 151 集、Apple 連結 94 集",
-  "Apple：節目共 240 集；Lookup 拿到 154 集",
+  "Firstory 單集頁：這次看了 1 頁；152 集裡有 Spotify 連結 152 集、Apple 連結 95 集",
+  "Apple：節目共 242 集；Lookup 拿到 156 集",
   "Apple 網頁：全部 239 集，其中訂閱者專屬 80 集",
   "Apple：一集一集搜尋 0 集；全部共 240 集（之前 240 集）",
   "Spotify 節目 ID：1eyISRdcgDTwZqIqrP1qKv",

@@ -1,7 +1,29 @@
 {
- "generated": "2026-12-25T01:52:33Z",
+ "generated": "2026-12-25T03:22:52Z",
  "spotifyChecked": true,
  "episodes": {
+  "130": [
+   {
+    "guid": "cmxvopxys09ba01v88osz6xmn",
+    "title": "〈地球大寶箱：閃亮寶石與用不完的能量｜EP.130〉",
+    "link": "https://open.firstory.fm/story/cmxvopxys09ba01v88osz6xmn",
+    "pubDate": "Thu, 24 Dec 2026 22:02:02 GMT",
+    "audio": "https://m.cdn.firstory.me/track/cmdpx4cs200ax01xldg5ta89p/cmxvopxys09ba01v88osz6xmn/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmdpx4cs200ax01xldg5ta89p%2Fcmxvopxys09bb01v8bcna6rlj.mp3?v=1797761445478",
+    "duration": 1181,
+    "episodeType": "full",
+    "artwork": "https://image.firstory-cdn.me/Image/cmdpx4cs200ax01xldg5ta89p/l89zvh5YFbwbUTPL-Mhux.jpg",
+    "artworkIsEpisode": true,
+    "intro": "地球就像一個超級巨大的藏寶箱，裡面不只有蓋房子的岩石和閃亮奪目的寶石，地底下竟然還鎖著幾億年前微小海洋生物留下的能量！石油真的不是恐龍變成的嗎？一片風力發電機葉片竟然比波音 747 飛機的翅膀還長？快跟著科學隊長和浩奇博士打開地球大寶箱，探索從閃亮鑽石到未來潔淨能源的超級奧秘！",
+    "matchedBy": "code",
+    "labeledPublic": false,
+    "trailerOnly": false,
+    "apple": {
+     "trackId": 1000809300391,
+     "url": "https://podcasts.apple.com/tw/podcast/%E5%9C%B0%E7%90%83%E5%A4%A7%E5%AF%B6%E7%AE%B1-%E9%96%83%E4%BA%AE%E5%AF%B6%E7%9F%B3%E8%88%87%E7%94%A8%E4%B8%8D%E5%AE%8C%E7%9A%84%E8%83%BD%E9%87%8F-ep-130/id1812447277?i=1000809300391&uo=4"
+    },
+    "spotify": true
+   }
+  ],
   "129": [
    {
     "guid": "cmxkg3mp9057x01w1evcf85s3",
@@ -3310,6 +3332,26 @@
   ]
  },
  "unmatched": [
+  {
+   "guid": "cmy0xuv21059g01yeabdq4yp9",
+   "title": "〈消失的Apple年訂閱：退費與繼續收聽的方法｜重要說明〉",
+   "link": "https://open.firstory.fm/story/cmy0xuv21059g01yeabdq4yp9",
+   "pubDate": "Thu, 24 Dec 2026 03:53:18 GMT",
+   "audio": "https://m.cdn.firstory.me/track/cmdpx4cs200ax01xldg5ta89p/cmy0xuv21059g01yeabdq4yp9/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmdpx4cs200ax01xldg5ta89p%2Fcmy0xuv21059h01ye48dl7hbz.mp3?v=1798085651605",
+   "duration": 149,
+   "episodeType": "bonus",
+   "artwork": "https://image.firstory-cdn.me/Image/cmdpx4cs200ax01xldg5ta89p/CRZZx7C84bE1goaZVlhPd.jpg",
+   "artworkIsEpisode": true,
+   "intro": "給 Apple Podcasts 年訂閱家長的重要說明。月訂閱不受影響。",
+   "matchedBy": "none",
+   "labeledPublic": false,
+   "trailerOnly": false,
+   "apple": {
+    "trackId": 1000809180470,
+    "url": "https://podcasts.apple.com/tw/podcast/%E6%B6%88%E5%A4%B1%E7%9A%84apple%E5%B9%B4%E8%A8%82%E9%96%B1-%E9%80%80%E8%B2%BB%E8%88%87%E7%B9%BC%E7%BA%8C%E6%94%B6%E8%81%BD%E7%9A%84%E6%96%B9%E6%B3%95-%E9%87%8D%E8%A6%81%E8%AA%AA%E6%98%8E/id1812447277?i=1000809180470&uo=4"
+   },
+   "spotify": true
+  },
   {
    "guid": "cmw1gl5yd05030109ge951yzi",
    "title": "〈上船囉！科學好好聽：好奇號・宇宙大冒險 頻道介紹〉",
