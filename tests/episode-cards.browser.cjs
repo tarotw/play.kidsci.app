@@ -27,7 +27,7 @@ for(const e of episodes){
  await p.evaluate(code=>window.__channels.openChannel(code),e.code);
  await p.locator('.episode-cover').evaluate(i=>i.decode());
  assert.equal(await p.locator('.episode-cover').getAttribute('src'),e.artworkLocal,e.code);
- assert.equal(await p.locator('.episode-player .embed iframe').count(),e.state==='public'?1:0,e.code);
+ assert.equal(await p.locator('.episode-player .embed iframe').count(),e.state==='public'&&e.listen?.apple?1:0,e.code);
  assert.equal(await p.locator('.episode-player').evaluate(el=>el.nextElementSibling.classList.contains('captain-intro')),true);
  checked++;if(checked%40===0)console.log('Cards checked',checked);
 }

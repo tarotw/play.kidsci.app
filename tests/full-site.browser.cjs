@@ -23,7 +23,7 @@ const report = { base, completed: false, islands: [], checks: [], errors: [] };
   const check=(name)=>{report.checks.push(name);console.log('PASS:',name)};
   await page.goto(base);await ready();
   assert.equal(await page.locator('#guide').getAttribute('data-page'),'1');assert.ok(await silent());
-  const definitions=await page.evaluate(()=>window.__isles.isles.map(x=>({def:x.def,eps:x.eps.map(e=>({code:e.code,title:e.title,icon:e.icon,state:e.state}))})));
+  const definitions=await page.evaluate(()=>window.__isles.isles.map(x=>({def:x.def,eps:x.eps.map(e=>({code:e.code,title:e.title,icon:e.icon,state:e.state,apple:!!e.listen?.apple}))})));
   assert.ok(definitions.length>=20,String(definitions.length));check('cold entry starts the silent mother-island tutorial');
   // Every destination uses real station clicks and the real flight; do not teleport.
   const destinations=[...definitions.filter(x=>x.def.id!=='studio'),definitions.find(x=>x.def.id==='studio')];
@@ -54,7 +54,7 @@ const report = { base, completed: false, islands: [], checks: [], errors: [] };
     await page.locator(`#people [data-ep="${eps[0].code}"] .tt`).tap();
     await page.waitForSelector('#channel[open]');
     assert.equal(await page.locator('#ch-title').innerText(),eps[0].title);
-    assert.equal(await page.locator('.embed iframe').count(),eps[0].state==='public'?1:0);
+    assert.equal(await page.locator('.embed iframe').count(),eps[0].state==='public'&&eps[0].apple?1:0);
     await page.locator('.episode-cover').evaluate(i=>i.decode());
     await close('channel');
     assert.equal(new URL(page.url()).searchParams.has('ch'),false);
