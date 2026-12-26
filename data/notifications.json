@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "ep:hd15",
+   "type": "ep",
+   "at": "2026-12-25T22:02:10Z",
+   "code": "hd15",
+   "isle": "dino",
+   "title": "黑暗之後：誰活下來了？熱感應眼鏡和撐過大滅絕的倖存者",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/a49466a7214e22841321.jpg"
+  },
+  {
+   "id": "ep:hd14",
+   "type": "ep",
+   "at": "2026-12-25T12:24:46Z",
+   "code": "hd14",
+   "isle": "dino",
+   "title": "黑暗之後：誰活下來了？熱感應眼鏡和撐過大滅絕的倖存者",
+   "state": "public",
+   "show": "curiosity",
+   "img": "assets/episode-covers/46a8214b29286ee58de5.jpg"
+  },
+  {
    "id": "ep:130",
    "type": "ep",
    "at": "2026-12-24T22:02:02Z",
@@ -1578,17 +1600,6 @@
    "state": "public",
    "show": null,
    "img": "assets/episode-covers/56b82616cc90b378e7ba.jpg"
-  },
-  {
-   "id": "ep:118",
-   "type": "ep",
-   "at": "2026-10-26T22:02:01Z",
-   "code": "118",
-   "isle": "moon",
-   "title": "登月全紀錄：40 萬公里的太空芭蕾與月球上的 382 公斤寶藏",
-   "state": "public",
-   "show": null,
-   "img": "assets/episode-covers/d678ed826affffcc3476.jpg"
   }
  ]
 }

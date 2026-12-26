@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T03:22:52Z",
+ "generated": "2026-12-26T00:30:21Z",
  "shows": {
   "curiosity": {
    "name": "科學好好聽：好奇號・宇宙大冒險",
@@ -6049,6 +6049,44 @@
    "show": "curiosity",
    "series": "恐龍探險系列",
    "artworkLocal": "assets/episode-covers/5a2842fdfb93accec96d.jpg"
+  },
+  {
+   "code": "hd14",
+   "title": "黑暗之後：誰活下來了？熱感應眼鏡和撐過大滅絕的倖存者",
+   "home": "era:life",
+   "zone": null,
+   "also": [],
+   "state": "public",
+   "listen": {
+    "spotify": "https://open.spotify.com/episode/5q1P5xCCR7shBLsCUzSNvm",
+    "duration": 801,
+    "pubDate": "Fri, 25 Dec 2026 12:24:46 GMT"
+   },
+   "artwork": "https://image.firstory-cdn.me/Image/cmvvmudw302dy01z7eo8vai9j/18p0-IAmoheCRrjRBzC3U.jpg",
+   "intro": "好奇號・恐龍時光大冒險第十四集！小行星撞擊後一年，天色昏暗、空氣很冷，森林幾乎都死掉了。黑暗裡有東西在動……是大恐龍還活著嗎？小可和小博戴上熱感應眼鏡，看到地洞口有老鼠大小的哺乳類探出頭。水邊的鱷魚和烏龜像開了省電模式，地上還有幾隻沒有牙齒、只有喙的鳥在啄種子，住在樹上的鳥卻都不見了。按下時光快轉鈕，蕨類最早長回來。一百萬年後，美國科羅拉多州的化石告訴我們，森林回來了，哺乳類也從老鼠大小變成跟狼差不多大。十四個恐龍線索全部到齊，最後一站：回到我們的時代！",
+   "labs": [],
+   "show": "curiosity",
+   "series": "恐龍探險系列",
+   "artworkLocal": "assets/episode-covers/46a8214b29286ee58de5.jpg"
+  },
+  {
+   "code": "hd15",
+   "title": "黑暗之後：誰活下來了？熱感應眼鏡和撐過大滅絕的倖存者",
+   "home": "era:life",
+   "zone": null,
+   "also": [],
+   "state": "public",
+   "listen": {
+    "spotify": "https://open.spotify.com/episode/19Q6en6L34wRJOJ8FT1ZcP",
+    "duration": 972,
+    "pubDate": "Fri, 25 Dec 2026 22:02:10 GMT"
+   },
+   "artwork": "https://image.firstory-cdn.me/Image/cmvvmudw302dy01z7eo8vai9j/-RySVCYWft5PmCI8sZSYq.jpg",
+   "intro": "好奇號・恐龍時光大冒險完結篇！時間轉盤轉回現代，小可和小博要找出畢業考的答案。亞馬遜河邊，麝雉寶寶跳進河裡躲危險，再用翅膀上的小爪子爬回巢；草原上，鴕鳥只用兩根腳趾，最快一小時跑七十公里，迅猛龍走路也只用兩根腳趾著地；河邊的鱷魚，其實是恐龍的表親，不是後代。回到台灣，窗外的麻雀一蹦一跳的，線索簿從第 1 號念到第 14 號，答案終於揭曉。台灣為什麼挖不到恐龍化石？其實台灣也有一件「恐龍化石」！拿到時光駕照的那一刻，時間儀表又閃了一下……",
+   "labs": [],
+   "show": "curiosity",
+   "series": "恐龍探險系列",
+   "artworkLocal": "assets/episode-covers/a49466a7214e22841321.jpg"
   },
   {
    "code": "hs1",
