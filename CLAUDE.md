@@ -56,6 +56,11 @@
 - 放島和選圖示跟一般集數一樣，**照每一集的主題**放（例如 k305 水蜘蛛 → 淡水濕地島 `l03` 的「淡水與濕地」）；還沒有「好奇課堂」專屬的島，要不要開由使用者決定，不要自己開。
 - 每日排程的 `feed_check.py` 看到標題有「好奇課堂」卻解析不出代碼時會算「缺」並通知，不會當成公告跳過。
 
+### 平台標題貼錯（data/title_fixes.json）
+- Firstory 上某集標題貼錯（例如 2026-12-26 hd15 誤貼成 hd14 的標題）時，在 `data/title_fixes.json` 加一筆 `{code, wrong, title}`：平台標題仍等於 wrong 才顯示 title。正確標題取自 Drive `listensci/<集>/metadata.md`。
+- 平台改好之後，代碼不變，所以還是同一集，網站自動改用平台的新標題，不會蓋回舊的。build_catalog 會印「這一筆可以刪掉」，看到就刪掉那一筆。新標題跟 episode-icon-review.json 對不上時，只更新那一集的 title，不算新集數。
+- 好奇號三個平台（RSS、Apple、Spotify）是用代碼對起來的，不用標題，所以標題改了 Apple 連結照樣接得上。Apple 還沒上架的集數由每日排程 feed_check 列出來，滿 7 天還沒有的，每集報 gx10-orchestrator 一次。
+
 ### 判斷規則（已經定案，不用再問）
 - **免費或 VIP 以 Apple Podcasts 為準**（`build_catalog.py` 自動處理）；網站只放 Apple 或 Firstory 公開 RSS 上找得到的集數，預告片和找不到的都不放。
 - **沒有任何集數的島不會出現**，第一集上架就會自動出現（火山島在 EP.122 上架時第一次出現；目前每座有 sources 的島都有集數，只有冰雪島沒有 sources）。

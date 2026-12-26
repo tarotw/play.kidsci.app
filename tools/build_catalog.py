@@ -154,12 +154,20 @@ def curiosity_episodes(placements: dict, rules: list, levels: dict, labs_by_code
         return None, []
     data = json.loads(path.read_text(encoding="utf-8"))
     show = {k: data.get("show", {}).get(k) for k in ("name", "apple", "spotify", "artwork")}
-    apple = {(e.get("title") or "").strip(): e for e in data.get("apple", [])}
-    spotify = {(e.get("title") or "").strip(): e for e in data.get("spotify", [])}
-    rss = {(e.get("title") or "").strip(): e for e in data.get("rss", []) if e.get("episodeType") != "trailer"}
+    # 三個平台用「代碼」對起來，不用標題：Firstory 改了標題、Apple 或 Spotify 還沒跟上時，
+    # 同一集也不會變成兩集，Apple／Spotify 連結也照樣接得上（例如 hd15 標題貼錯、之後改正）
+    def by_code(rows: list[dict]) -> dict[str, dict]:
+        got: dict[str, dict] = {}
+        for e in rows:
+            t = (e.get("title") or "").strip()
+            got.setdefault(curiosity_code(t, e.get("guid"))[0], e)  # 同一代碼有兩筆時留第一筆（平台都是新的排前面）
+        return got
+    rss = by_code([e for e in data.get("rss", []) if e.get("episodeType") != "trailer"])
+    apple, spotify = by_code(data.get("apple", [])), by_code(data.get("spotify", []))
     out = []
-    for raw in sorted(set(rss) | {t for t, e in apple.items() if t not in rss}):
-        r, a, sp = rss.get(raw), apple.get(raw, {}), spotify.get(raw, {})
+    for code in sorted(set(rss) | set(apple)):
+        r, a, sp = rss.get(code), apple.get(code, {}), spotify.get(code, {})
+        raw = ((r or a).get("title") or "").strip()  # 標題以 Firstory 為準，Firstory 沒有才用 Apple 的
         code, series, title = curiosity_code(raw, (r or a).get("guid"))
         placement = placements.get(code)
         if placement is None:
@@ -192,6 +200,25 @@ def curiosity_episodes(placements: dict, rules: list, levels: dict, labs_by_code
         out.append(entry)
     out.sort(key=lambda e: (e["code"][:2], int(re.sub(r"\D", "", e["code"]) or 0) if e["code"][:2] != "hx" else 0, e["code"]))
     return show, out
+
+
+def apply_title_fixes(episodes: list[dict]) -> None:
+    """data/title_fixes.json：平台上的標題貼錯時的暫時修正。
+    只有平台標題「仍然等於 wrong」才換成 title；平台改好之後標題不再是 wrong，就自動用平台的新標題，
+    不會又蓋回舊標題，代碼也不變（不會變成新的一集）。改好後這一筆可以刪掉。"""
+    path = DATA / "title_fixes.json"
+    if not path.exists():
+        return
+    by_code = {e["code"]: e for e in episodes}
+    for fix in json.loads(path.read_text(encoding="utf-8")).get("fixes", []):
+        e = by_code.get(fix["code"])
+        if e is None:
+            continue
+        if e["title"] == fix["wrong"]:
+            e["title"] = fix["title"]
+            print(f"標題暫時修正：{fix['code']} 平台標題仍是貼錯的，網站顯示「{fix['title']}」")
+        else:
+            print(f"標題暫時修正：{fix['code']} 平台標題已經改了（現在是「{e['title']}」），title_fixes.json 這一筆可以刪掉")
 
 
 def main() -> None:
@@ -287,6 +314,7 @@ def main() -> None:
 
     curiosity, more = curiosity_episodes(placements, rules, levels, labs_by_code)
     episodes += more
+    apply_title_fixes(episodes)
     # 動畫島：有 YouTube 動畫的集數（tools/animations_feed.py 抓的 data/animations.json）
     if (DATA / "animations.json").exists():
         by_code = {e["code"]: e for e in episodes}
