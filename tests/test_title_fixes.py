@@ -1,4 +1,6 @@
 """標題貼錯的暫時修正（data/title_fixes.json）與好奇號三個平台用代碼對起來。"""
+import contextlib
+import io
 import json
 import sys
 import tempfile
@@ -22,9 +24,12 @@ class TempData:
         for name, data in self.files.items():
             (d / name).write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
         self.old, build_catalog.DATA = build_catalog.DATA, d
+        self.quiet = contextlib.redirect_stdout(io.StringIO())  # 測試時不印，免得被當成建置印出的「可以刪掉」
+        self.quiet.__enter__()
         return d
 
     def __exit__(self, *exc):
+        self.quiet.__exit__(*exc)
         build_catalog.DATA = self.old
         self.tmp.cleanup()
 
