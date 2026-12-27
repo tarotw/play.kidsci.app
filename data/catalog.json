@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T03:22:24Z",
+ "generated": "2026-12-27T00:30:25Z",
  "shows": {
   "curiosity": {
    "name": "科學好好聽：好奇號・宇宙大冒險",
@@ -841,6 +841,23 @@
     }
    ],
    "artworkLocal": "assets/episode-covers/840bd3f7607ebde3487d.jpg"
+  },
+  {
+   "code": "k305",
+   "title": "水蜘蛛搬家了！牠怎麼把一間空氣屋搬到池底？",
+   "home": "l03",
+   "zone": "淡水與濕地",
+   "also": [],
+   "state": "subscriber",
+   "listen": {
+    "apple": "https://podcasts.apple.com/tw/podcast/%E5%A5%BD%E5%A5%87%E8%AA%B2%E5%A0%82-k305-%E6%B0%B4%E8%9C%98%E8%9B%9B%E6%90%AC%E5%AE%B6%E4%BA%86-%E7%89%A0%E6%80%8E%E9%BA%BC%E6%8A%8A%E4%B8%80%E9%96%93%E7%A9%BA%E6%B0%A3%E5%B1%8B%E6%90%AC%E5%88%B0%E6%B1%A0%E5%BA%95/id1812447277?i=1000809181500",
+    "spotify": "https://open.spotify.com/episode/2p2JiISX5SBv6MPukOuGTA",
+    "pubDate": "2026-12-26T22:00:00Z"
+   },
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/3f/f0/413ff073-a7c5-b6a0-8286-3f3dbf061111/mza_1220969070254895353.jpeg/600x600bb.jpg",
+   "intro": "池塘裡一顆顆銀色珍珠往下沉，竟然是一隻蜘蛛在搬空氣！水蜘蛛沒有鰓，卻用肚子上的防水細毛把空氣帶下水，在水草間蓋出一間「空氣屋」，而且這間房子還會自己從水裡補氧氣。跟著科學隊長和好奇博士一起解謎，認識空氣透明、占空間、會流動、有重量的祕密，最後換你用倒扣杯子和三百多年前的潛水鐘當偵探！",
+   "labs": [],
+   "artworkLocal": "assets/episode-covers/3eed6f5eba7b1e707c88.jpg"
   },
   {
    "code": "s23",
@@ -6078,7 +6095,7 @@
    "also": [],
    "state": "public",
    "listen": {
-    "apple": "https://podcasts.apple.com/tw/podcast/%E7%AC%AC%E5%8D%81%E4%BA%94%E9%9B%86-%E6%81%90%E9%BE%8D%E6%8E%A2%E9%9A%AA%E7%B3%BB%E5%88%97-%E9%BB%91%E6%9A%97%E4%B9%8B%E5%BE%8C-%E8%AA%B0%E6%B4%BB%E4%B8%8B%E4%BE%86%E4%BA%86-%E7%86%B1%E6%84%9F%E6%87%89%E7%9C%BC%E9%8F%A1%E5%92%8C%E6%92%90%E9%81%8E%E5%A4%A7%E6%BB%85%E7%B5%95%E7%9A%84%E5%80%96%E5%AD%98%E8%80%85/id6829081115?i=1000809428914",
+    "apple": "https://podcasts.apple.com/tw/podcast/%E7%AC%AC%E5%8D%81%E4%BA%94%E9%9B%86-%E6%81%90%E9%BE%8D%E6%8E%A2%E9%9A%AA%E7%B3%BB%E5%88%97-%E7%95%A2%E6%A5%AD%E8%80%83%E6%8F%AD%E6%9B%89-%E6%81%90%E9%BE%8D%E9%82%84%E5%9C%A8%E6%88%91%E5%80%91%E8%BA%AB%E9%82%8A-%E9%BA%9D%E9%9B%89%E5%AF%B6%E5%AF%B6%E7%9A%84%E7%BF%85%E8%86%80%E7%88%AA-%E9%B4%95%E9%B3%A5%E7%9A%84%E5%85%A9%E6%A0%B9%E8%85%B3%E8%B6%BE%E5%92%8C%E7%AA%97%E5%A4%96%E7%9A%84%E9%BA%BB%E9%9B%80/id6829081115?i=1000809428914",
     "spotify": "https://open.spotify.com/episode/19Q6en6L34wRJOJ8FT1ZcP",
     "duration": 972,
     "pubDate": "Fri, 25 Dec 2026 22:02:10 GMT"

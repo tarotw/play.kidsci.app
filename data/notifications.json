@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "ep:k305",
+   "type": "ep",
+   "at": "2026-12-26T22:00:00Z",
+   "code": "k305",
+   "isle": "wetland",
+   "title": "水蜘蛛搬家了！牠怎麼把一間空氣屋搬到池底？",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/3eed6f5eba7b1e707c88.jpg"
+  },
+  {
    "id": "ep:hd15",
    "type": "ep",
    "at": "2026-12-25T22:02:10Z",
@@ -1589,17 +1600,6 @@
    "state": "public",
    "show": null,
    "img": "assets/episode-covers/2b266d6f37e79b3ed625.jpg"
-  },
-  {
-   "id": "ep:s63",
-   "type": "ep",
-   "at": "2026-10-27T22:01:59Z",
-   "code": "s63",
-   "isle": "dino",
-   "title": "穿越六千萬年的綠色夢魘：解密「泰坦巨蟒」的絞殺神力",
-   "state": "public",
-   "show": null,
-   "img": "assets/episode-covers/56b82616cc90b378e7ba.jpg"
   }
  ]
 }

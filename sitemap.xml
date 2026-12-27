@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://play.kidsci.app/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://play.kidsci.app/</loc><lastmod>2026-12-27</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://play.kidsci.app/isle/anim/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://play.kidsci.app/isle/rainforest/</loc><lastmod>2026-07-20</lastmod></url>
   <url><loc>https://play.kidsci.app/isle/savanna/</loc><lastmod>2026-10-29</lastmod></url>
   <url><loc>https://play.kidsci.app/isle/desert/</loc><lastmod>2026-10-05</lastmod></url>
-  <url><loc>https://play.kidsci.app/isle/wetland/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://play.kidsci.app/isle/wetland/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://play.kidsci.app/isle/zoo/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://play.kidsci.app/isle/ocean/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://play.kidsci.app/isle/sky/</loc><lastmod>2026-12-17</lastmod></url>
@@ -57,6 +57,7 @@
   <url><loc>https://play.kidsci.app/ep/236/</loc><lastmod>2026-07-06</lastmod></url>
   <url><loc>https://play.kidsci.app/ep/243/</loc><lastmod>2026-08-13</lastmod></url>
   <url><loc>https://play.kidsci.app/ep/c19/</loc><lastmod>2026-07-16</lastmod></url>
+  <url><loc>https://play.kidsci.app/ep/k305/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://play.kidsci.app/ep/s44/</loc><lastmod>2026-05-07</lastmod></url>
   <url><loc>https://play.kidsci.app/ep/s45/</loc><lastmod>2026-05-10</lastmod></url>
   <url><loc>https://play.kidsci.app/ep/s62/</loc><lastmod>2026-10-20</lastmod></url>
