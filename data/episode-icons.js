@@ -1116,6 +1116,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "icon": "🧠",
     "subject": "大腦連結與AI的對照"
   },
+  "k305": {
+    "title": "水蜘蛛搬家了！牠怎麼把一間空氣屋搬到池底？",
+    "contentKey": "142:bffb35a",
+    "icon": "🕷️",
+    "subject": "水蜘蛛搬空氣屋"
+  },
   "s23": {
     "title": "冥王星的復仇：我才不是死掉的石頭！",
     "contentKey": "128:f0222f2f",
