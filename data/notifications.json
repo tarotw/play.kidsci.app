@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "ep:267",
+   "type": "ep",
+   "at": "2026-12-27T22:00:00Z",
+   "code": "267",
+   "isle": "ocean",
+   "title": "海洋中的小丑工程師：海鸚的潛水神技與生存大挑戰",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/75e8d7e5eb80926ee7f8.jpg"
+  },
+  {
    "id": "ep:k305",
    "type": "ep",
    "at": "2026-12-26T22:00:00Z",
@@ -9,7 +20,7 @@
    "title": "水蜘蛛搬家了！牠怎麼把一間空氣屋搬到池底？",
    "state": "subscriber",
    "show": null,
-   "img": "assets/episode-covers/3eed6f5eba7b1e707c88.jpg"
+   "img": "assets/episode-covers/074949dcf64f3cd4dfd2.jpg"
   },
   {
    "id": "ep:hd15",
@@ -1589,17 +1600,6 @@
    "state": "subscriber",
    "show": null,
    "img": "assets/episode-covers/61261d5db9a22222f779.jpg"
-  },
-  {
-   "id": "ep:119",
-   "type": "ep",
-   "at": "2026-10-28T22:02:01Z",
-   "code": "119",
-   "isle": "stars",
-   "title": "穿越光年的對話：從哥白尼到哈伯，揭開宇宙的「時光膠囊」",
-   "state": "public",
-   "show": null,
-   "img": "assets/episode-covers/2b266d6f37e79b3ed625.jpg"
   }
  ]
 }

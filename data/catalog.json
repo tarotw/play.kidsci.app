@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T02:51:11Z",
+ "generated": "2026-12-28T00:30:28Z",
  "shows": {
   "curiosity": {
    "name": "科學好好聽：好奇號・宇宙大冒險",
@@ -854,10 +854,10 @@
     "spotify": "https://open.spotify.com/episode/2p2JiISX5SBv6MPukOuGTA",
     "pubDate": "2026-12-26T22:00:00Z"
    },
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/3f/f0/413ff073-a7c5-b6a0-8286-3f3dbf061111/mza_1220969070254895353.jpeg/600x600bb.jpg",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/0c/d8/5d/0cd85d1e-c41d-1ee8-afd6-3bdf96688bae/4b2f26ba-e0ce-41e7-82c1-7c29962057f9.jpg/600x600bb.jpg",
    "intro": "池塘裡一顆顆銀色珍珠往下沉，竟然是一隻蜘蛛在搬空氣！水蜘蛛沒有鰓，卻用肚子上的防水細毛把空氣帶下水，在水草間蓋出一間「空氣屋」，而且這間房子還會自己從水裡補氧氣。跟著科學隊長和好奇博士一起解謎，認識空氣透明、占空間、會流動、有重量的祕密，最後換你用倒扣杯子和三百多年前的潛水鐘當偵探！",
    "labs": [],
-   "artworkLocal": "assets/episode-covers/3eed6f5eba7b1e707c88.jpg"
+   "artworkLocal": "assets/episode-covers/074949dcf64f3cd4dfd2.jpg"
   },
   {
    "code": "s23",
@@ -4657,6 +4657,31 @@
     }
    ],
    "artworkLocal": "assets/episode-covers/f52b8d87a1d9be6fc331.jpg"
+  },
+  {
+   "code": "267",
+   "title": "海洋中的小丑工程師：海鸚的潛水神技與生存大挑戰",
+   "home": "l03",
+   "zone": "海洋與深海",
+   "also": [],
+   "state": "subscriber",
+   "listen": {
+    "apple": "https://podcasts.apple.com/tw/podcast/%E6%B5%B7%E6%B4%8B%E4%B8%AD%E7%9A%84%E5%B0%8F%E4%B8%91%E5%B7%A5%E7%A8%8B%E5%B8%AB-%E6%B5%B7%E9%B8%9A%E7%9A%84%E6%BD%9B%E6%B0%B4%E7%A5%9E%E6%8A%80%E8%88%87%E7%94%9F%E5%AD%98%E5%A4%A7%E6%8C%91%E6%88%B0-ep-267/id1812447277?i=1000809618394",
+    "spotify": "https://open.spotify.com/episode/6zE3y7iE1CposBdBr0mFqx",
+    "pubDate": "2026-12-27T22:00:00Z"
+   },
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/df/71/17/df711741-e464-e60b-ef78-c5c4e4daf3c0/167e890d-1ec7-4f88-a33e-51f6e312f369.jpg/600x600bb.jpg",
+   "intro": "你聽過「海洋小丑」嗎？牠們有彩虹般的鳥喙(huì)，不僅拍翅飛快，還是潛水深度達 60 公尺的運動健將！最厲害的是，牠們能一口氣叼住 83 條魚帶回家餵寶寶。快來聽聽海鸚在北大西洋的冒險故事與牠們正面臨的生存挑戰吧！",
+   "labs": [
+    {
+     "id": "H04",
+     "title": "海鸚的夜航燈光圖",
+     "question": "關掉港口燈，路徑會往哪裡變？",
+     "url": "https://lab.kidsci.app/puflight/",
+     "game": false
+    }
+   ],
+   "artworkLocal": "assets/episode-covers/75e8d7e5eb80926ee7f8.jpg"
   },
   {
    "code": "50",

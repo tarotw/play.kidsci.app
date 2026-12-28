@@ -1,6 +1,6 @@
 # 科學好好聽-宇宙島
 
-> 《科學好好聽》是台灣的繁體中文兒童科普 Podcast，給 4 到 12 歲的孩子和家長。宇宙島（https://play.kidsci.app/）把 251 集科學故事變成住在 3D 浮空島上的小居民：一座島一個主題（恐龍、動物、深海、太空、人體、物理、科技…），每一集都有自己的介紹頁，可以連到 Apple Podcasts、Spotify 收聽（170 集免費）。
+> 《科學好好聽》是台灣的繁體中文兒童科普 Podcast，給 4 到 12 歲的孩子和家長。宇宙島（https://play.kidsci.app/）把 252 集科學故事變成住在 3D 浮空島上的小居民：一座島一個主題（恐龍、動物、深海、太空、人體、物理、科技…），每一集都有自己的介紹頁，可以連到 Apple Podcasts、Spotify 收聽（170 集免費）。
 
 - 收聽：[Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1812447277)、[Spotify](https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv)
 - 每一集的介紹頁：https://play.kidsci.app/ep/<集數代碼>/（例如 https://play.kidsci.app/ep/117/）
@@ -416,10 +416,16 @@
 - 介紹：如果你以為爬行動物只是冷冰冰的怪獸，那你就大錯錯啦！它們可是地球上最強的「生存大師」，不用吃太多、曬曬太陽就能充電，連皮膚都像穿了防水潛水衣！快來聽聽這群三億年前就存在的活化石，到底藏了多少超能力吧！
 - 實驗遊戲：[曬太陽的蜥蜴](https://lab.kidsci.app/reptilesun/)
 
-## 🐋 深海島（27 集）
+## 🐋 深海島（28 集）
 
 整座島都是一個大大的海洋！鯨魚、鯊魚、章魚和珊瑚都游來游去。
 島的頁面：https://play.kidsci.app/isle/ocean/
+
+### 海洋中的小丑工程師：海鸚的潛水神技與生存大挑戰
+- 介紹頁：https://play.kidsci.app/ep/267/
+- 2026-12-27、VIP 訂閱集數
+- 介紹：你聽過「海洋小丑」嗎？牠們有彩虹般的鳥喙(huì)，不僅拍翅飛快，還是潛水深度達 60 公尺的運動健將！最厲害的是，牠們能一口氣叼住 83 條魚帶回家餵寶寶。快來聽聽海鸚在北大西洋的冒險故事與牠們正面臨的生存挑戰吧！
+- 實驗遊戲：[海鸚的夜航燈光圖](https://lab.kidsci.app/puflight/)
 
 ### 消失的海洋公車：斯特拉海牛的悲歌與啟示
 - 介紹頁：https://play.kidsci.app/ep/266/
