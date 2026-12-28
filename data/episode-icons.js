@@ -918,6 +918,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "icon": "animal:manatee",
     "subject": "斯特拉海牛（大海牛）的滅絕"
   },
+  "267": {
+    "title": "海洋中的小丑工程師：海鸚的潛水神技與生存大挑戰",
+    "contentKey": "108:71275ad9",
+    "icon": "🐦",
+    "subject": "海鸚"
+  },
   "c10": {
     "title": "懸掛在 508 公尺高的極限科學：艾力克斯攀登台北 101 的技術真相",
     "contentKey": "84:bd2a64cf",
