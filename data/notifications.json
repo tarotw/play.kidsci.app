@@ -1589,17 +1589,6 @@
    "state": "public",
    "show": "curiosity",
    "img": "assets/episode-covers/be2156bf16782dbc85b3.jpg"
-  },
-  {
-   "id": "ep:253",
-   "type": "ep",
-   "at": "2026-10-29T22:00:00Z",
-   "code": "253",
-   "isle": "savanna",
-   "title": "狂野草原謎團！斑馬為什麼不能像馬一樣被我們騎？",
-   "state": "subscriber",
-   "show": null,
-   "img": "assets/episode-covers/61261d5db9a22222f779.jpg"
   }
  ]
 }
