@@ -408,6 +408,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "icon": "💎",
     "subject": "地球的資源：岩石、寶石與能源（化石燃料到潔淨能源）"
   },
+  "131": {
+    "title": "地球資源保衛戰：吃喝玩樂也要愛地球！",
+    "contentKey": "140:b14c977d",
+    "icon": "🌍",
+    "subject": "地球資源"
+  },
   "150": {
     "title": "生物演化歷程：從單細胞到恐龍霸主 (上集)",
     "contentKey": "233:77545205",
