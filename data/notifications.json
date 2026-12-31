@@ -1556,50 +1556,6 @@
    "state": "public",
    "show": "curiosity",
    "img": "assets/episode-covers/6145967bc43243bad60f.jpg"
-  },
-  {
-   "id": "ep:hs4",
-   "type": "ep",
-   "at": "2026-10-31T14:07:52Z",
-   "code": "hs4",
-   "isle": "planets",
-   "title": "好奇號闖水星！最近卻最難到的小不點，和它藏起來的冰與鑽石",
-   "state": "public",
-   "show": "curiosity",
-   "img": "assets/episode-covers/c2829e36770e3a7c41c6.jpg"
-  },
-  {
-   "id": "ep:hs3",
-   "type": "ep",
-   "at": "2026-10-31T07:58:10Z",
-   "code": "hs3",
-   "isle": "planets",
-   "title": "好奇號直擊太陽！宇宙大廚的火熱廚房和壞脾氣",
-   "state": "public",
-   "show": "curiosity",
-   "img": "assets/episode-covers/1b3ce22b454f68f05d87.jpg"
-  },
-  {
-   "id": "ep:hs2",
-   "type": "ep",
-   "at": "2026-10-31T07:29:08Z",
-   "code": "hs2",
-   "isle": "moon",
-   "title": "好奇號登月！月亮的身世、變臉秀和離家出走的秘密",
-   "state": "public",
-   "show": "curiosity",
-   "img": "assets/episode-covers/862b253eb8125ecee633.jpg"
-  },
-  {
-   "id": "ep:hs1",
-   "type": "ep",
-   "at": "2026-10-31T04:15:09Z",
-   "code": "hs1",
-   "isle": "planets",
-   "title": "好奇號發射！從太空看我們的藍色彈珠——地球",
-   "state": "public",
-   "show": "curiosity",
-   "img": "assets/episode-covers/be2156bf16782dbc85b3.jpg"
   }
  ]
 }
