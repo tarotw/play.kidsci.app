@@ -1098,6 +1098,12 @@ export const REVIEWED_EPISODE_ICONS = {
     "icon": "🪨",
     "subject": "暫時繞地球的迷你月亮"
   },
+  "c40": {
+    "title": "氣炸鍋沒有油炸，為什麼還能炸出酥脆薯條？從熱風對流到旋風烤箱的廚房科學",
+    "contentKey": "170:e9e5bd86",
+    "icon": "🍟",
+    "subject": "氣炸鍋與熱風對流"
+  },
   "c5": {
     "title": "極速奧運會：獵豹、遊隼與旗魚的物理戰",
     "contentKey": "112:1f0864a",

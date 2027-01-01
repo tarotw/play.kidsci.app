@@ -30,7 +30,7 @@
 ## 🔬 科學群島
 
 - [⚛️ 原子實驗島](https://play.kidsci.app/isle/atom/)：超大的原子模型在轉！這裡有元素、寶石和煙火的故事。（11 集）
-- [🏋️ 力與能量島](https://play.kidsci.app/isle/force/)：推一推、拉一拉、燒一燒！看不見的力量和能量都在這座島上。（13 集）
+- [🏋️ 力與能量島](https://play.kidsci.app/isle/force/)：推一推、拉一拉、燒一燒！看不見的力量和能量都在這座島上。（14 集）
 - [⚡ 光與電島](https://play.kidsci.app/isle/lightning/)：滋滋滋！閃電、磁鐵、彩虹和光速的故事都在這裡。（11 集）
 - [🫀 身體樂園島](https://play.kidsci.app/isle/body/)：撲通撲通！這是身體樂園，骨頭、肌肉、細胞和大腦都在這裡。（7 集）
 - [🍎 科學家小鎮](https://play.kidsci.app/isle/scientists/)：牛頓的蘋果樹在這裡！小鎮上住著好多科學家的故事。（6 集）
