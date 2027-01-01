@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T03:52:50Z",
+ "generated": "2027-01-01T00:30:22Z",
  "shows": {
   "curiosity": {
    "name": "科學好好聽：好奇號・宇宙大冒險",
@@ -720,6 +720,24 @@
     }
    ],
    "artworkLocal": "assets/episode-covers/3fda3b27277afc6bf8b2.jpg"
+  },
+  {
+   "code": "c40",
+   "title": "氣炸鍋沒有油炸，為什麼還能炸出酥脆薯條？從熱風對流到旋風烤箱的廚房科學",
+   "home": "studio",
+   "zone": null,
+   "also": [],
+   "state": "subscriber",
+   "listen": {
+    "apple": "https://podcasts.apple.com/tw/podcast/%E6%B0%A3%E7%82%B8%E9%8D%8B%E6%B2%92%E6%9C%89%E6%B2%B9%E7%82%B8-%E7%82%BA%E4%BB%80%E9%BA%BC%E9%82%84%E8%83%BD%E7%82%B8%E5%87%BA%E9%85%A5%E8%84%86%E8%96%AF%E6%A2%9D-%E5%BE%9E%E7%86%B1%E9%A2%A8%E5%B0%8D%E6%B5%81%E5%88%B0%E6%97%8B%E9%A2%A8%E7%83%A4%E7%AE%B1%E7%9A%84%E5%BB%9A%E6%88%BF%E7%A7%91%E5%AD%B8-vip-40/id1812447277?i=1000809621596",
+    "spotify": "https://open.spotify.com/episode/0T784EYhQ8FZxgdpaEJJjA",
+    "pubDate": "2026-12-31T22:00:00Z"
+   },
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/04/de/06/04de0685-dcbd-d05f-0b38-82d54739097d/955cbb17-3cc5-4f7e-8745-e1ce49efb520.jpg/600x600bb.jpg",
+   "intro": "你有沒有想過：氣炸鍋裡根本沒有一鍋油，為什麼還能做出金黃酥脆的薯條？秘密就在高速流動的熱空氣！加熱管把空氣燒熱，風扇把熱風一圈一圈吹過食物，把表面吹乾，再讓它變成又香又脆的金黃色。快來聽聽氣炸鍋是誰發明的、它和旋風烤箱、油炸有什麼不一樣，油炸時為什麼會冒泡、酥脆是怎麼來的，連熱氣球也是在用熱空氣！還有小朋友使用氣炸鍋一定要記住的安全提醒！",
+   "labs": [],
+   "autoPlaced": true,
+   "artworkLocal": "assets/episode-covers/082322ef9db3907ea924.jpg"
   },
   {
    "code": "c5",

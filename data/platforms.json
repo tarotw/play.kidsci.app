@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T03:52:51Z",
+ "generated": "2027-01-01T00:30:22Z",
  "firstory": {
   "https://open.firstory.fm/story/cmdpx4cur00cq01xld19aha50": {
    "spotify": "https://open.spotify.com/episode/3LeJFdsCDBCpJGKXBftJ8v",
@@ -3180,6 +3180,15 @@
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1a/37/a3/1a37a390-b9fc-3ad8-42c8-13130fdeb914/mza_2567707321959052520.jpg/600x600bb.jpg",
     "sub": false,
     "intro": "全球人口已經突破 80 億，我們每天吃的米飯、寫的紙張、吃的海鮮，到底是怎麼來的？原來全世界竟然有三分之一的食物被浪費掉，而海裡的「底拖網」就像海底推土機一樣可怕！快跟著科學隊長和浩奇博士展開地球資源保衛戰，認識高科技農業、永續森林和超酷的「循環經濟」，一起變身守護地球的小超人！"
+   },
+   {
+    "title": "〈氣炸鍋沒有油炸，為什麼還能炸出酥脆薯條？從熱風對流到旋風烤箱的廚房科學｜VIP.40〉",
+    "url": "https://podcasts.apple.com/tw/podcast/%E6%B0%A3%E7%82%B8%E9%8D%8B%E6%B2%92%E6%9C%89%E6%B2%B9%E7%82%B8-%E7%82%BA%E4%BB%80%E9%BA%BC%E9%82%84%E8%83%BD%E7%82%B8%E5%87%BA%E9%85%A5%E8%84%86%E8%96%AF%E6%A2%9D-%E5%BE%9E%E7%86%B1%E9%A2%A8%E5%B0%8D%E6%B5%81%E5%88%B0%E6%97%8B%E9%A2%A8%E7%83%A4%E7%AE%B1%E7%9A%84%E5%BB%9A%E6%88%BF%E7%A7%91%E5%AD%B8-vip-40/id1812447277?i=1000809621596",
+    "guid": "cmy5xk6300alj01uw7gkw8t8a",
+    "date": "2026-12-31T22:00:00Z",
+    "intro": "你有沒有想過：氣炸鍋裡根本沒有一鍋油，為什麼還能做出金黃酥脆的薯條？秘密就在高速流動的熱空氣！加熱管把空氣燒熱，風扇把熱風一圈一圈吹過食物，把表面吹乾，再讓它變成又香又脆的金黃色。快來聽聽氣炸鍋是誰發明的、它和旋風烤箱、油炸有什麼不一樣，油炸時為什麼會冒泡、酥脆是怎麼來的，連熱氣球也是在用熱空氣！還有小朋友使用氣炸鍋一定要記住的安全提醒！",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/04/de/06/04de0685-dcbd-d05f-0b38-82d54739097d/955cbb17-3cc5-4f7e-8745-e1ce49efb520.jpg/600x600bb.jpg",
+    "sub": true
    }
   ],
   "searched": {
@@ -3258,6 +3267,11 @@
   "show": "https://open.spotify.com/show/1eyISRdcgDTwZqIqrP1qKv",
   "source": "api",
   "episodes": [
+   {
+    "title": "〈氣炸鍋沒有油炸，為什麼還能炸出酥脆薯條？從熱風對流到旋風烤箱的廚房科學｜VIP.40〉",
+    "url": "https://open.spotify.com/episode/0T784EYhQ8FZxgdpaEJJjA",
+    "date": "2026-12-31"
+   },
    {
     "title": "〈地球資源保衛戰：吃喝玩樂也要愛地球！｜EP.131〉",
     "url": "https://open.spotify.com/episode/5ZIFSRo41rUj1k0cOhS8TG",
@@ -4513,9 +4527,9 @@
  "log": [
   "Firstory 單集頁：這次看了 0 頁；153 集裡有 Spotify 連結 153 集、Apple 連結 96 集",
   "Apple：節目共 245 集；Lookup 拿到 157 集",
-  "Apple 網頁：全部 242 集，其中訂閱者專屬 82 集",
-  "Apple：一集一集搜尋 0 集；全部共 243 集（之前 243 集）",
+  "Apple 網頁：全部 243 集，其中訂閱者專屬 83 集",
+  "Apple：一集一集搜尋 0 集；全部共 244 集（之前 243 集）",
   "Spotify 節目 ID：1eyISRdcgDTwZqIqrP1qKv",
-  "Spotify API：250 集"
+  "Spotify API：251 集"
  ]
 }

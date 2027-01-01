@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "ep:c40",
+   "type": "ep",
+   "at": "2026-12-31T22:00:00Z",
+   "code": "c40",
+   "isle": "studio",
+   "title": "氣炸鍋沒有油炸，為什麼還能炸出酥脆薯條？從熱風對流到旋風烤箱的廚房科學",
+   "state": "subscriber",
+   "show": null,
+   "img": "assets/episode-covers/082322ef9db3907ea924.jpg"
+  },
+  {
    "id": "ep:131",
    "type": "ep",
    "at": "2026-12-29T22:02:11Z",
@@ -1523,39 +1534,6 @@
    "state": "public",
    "show": "curiosity",
    "img": "assets/episode-covers/6f930a0cd72d974190f7.jpg"
-  },
-  {
-   "id": "ep:c35",
-   "type": "ep",
-   "at": "2026-11-01T22:02:01Z",
-   "code": "c35",
-   "isle": "ocean",
-   "title": "深海霸主帝王蟹(上)：披著鎧甲的「假螃蟹」",
-   "state": "public",
-   "show": null,
-   "img": "assets/episode-covers/203fd38a4d34d3527b8c.jpg"
-  },
-  {
-   "id": "ep:hs6",
-   "type": "ep",
-   "at": "2026-11-01T14:00:57Z",
-   "code": "hs6",
-   "isle": "planets",
-   "title": "好奇號登火星！生鏽的紅色星球、豹紋石頭和機器人探險隊",
-   "state": "public",
-   "show": "curiosity",
-   "img": "assets/episode-covers/51b19a56fbe0d4824fb5.jpg"
-  },
-  {
-   "id": "ep:hs5",
-   "type": "ep",
-   "at": "2026-11-01T05:07:20Z",
-   "code": "hs5",
-   "isle": "planets",
-   "title": "好奇號探金星！地球的雙胞胎，竟然是會飆車的火山女王",
-   "state": "public",
-   "show": "curiosity",
-   "img": "assets/episode-covers/6145967bc43243bad60f.jpg"
   }
  ]
 }
