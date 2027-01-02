@@ -1490,50 +1490,6 @@
    "state": "public",
    "show": "curiosity",
    "img": "assets/episode-covers/c1457a9416cd98916fef.jpg"
-  },
-  {
-   "id": "ep:c36",
-   "type": "ep",
-   "at": "2026-11-02T22:00:00Z",
-   "code": "c36",
-   "isle": "ocean",
-   "title": "深海霸主帝王蟹(下)：與死神共舞的白令海捕蟹人",
-   "state": "subscriber",
-   "show": null,
-   "img": "assets/episode-covers/55edd5cfb68b512196ad.jpg"
-  },
-  {
-   "id": "ep:hs9",
-   "type": "ep",
-   "at": "2026-11-02T13:47:20Z",
-   "code": "hs9",
-   "isle": "planets",
-   "title": "好奇號拜訪天王星！躺著走路，還偷偷放熱的藍色怪咖",
-   "state": "public",
-   "show": "curiosity",
-   "img": "assets/episode-covers/a554f6de717099fa6ea8.jpg"
-  },
-  {
-   "id": "ep:hs8",
-   "type": "ep",
-   "at": "2026-11-02T13:36:06Z",
-   "code": "hs8",
-   "isle": "planets",
-   "title": "好奇號訪土星！會下雨的呼拉圈，降落甲烷湖邊的泰坦",
-   "state": "public",
-   "show": "curiosity",
-   "img": "assets/episode-covers/efe17d3a14f52aa81cab.jpg"
-  },
-  {
-   "id": "ep:hs7",
-   "type": "ep",
-   "at": "2026-11-02T13:25:02Z",
-   "code": "hs7",
-   "isle": "planets",
-   "title": "好奇號闖木星！窗外空空的小行星帶，和一片鬆餅大紅斑",
-   "state": "public",
-   "show": "curiosity",
-   "img": "assets/episode-covers/6f930a0cd72d974190f7.jpg"
   }
  ]
 }
